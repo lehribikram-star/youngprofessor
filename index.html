@@ -960,8 +960,8 @@ body.menu-open{overflow:hidden}
 /* My book (25 Dec 2026): cover + buy links only, never any inside pages */
 .bk{scroll-margin-top:24px;padding-block:96px;background:radial-gradient(620px 420px at 22% 50%,rgba(227,22,30,.13),transparent 70%),var(--bg2);border-block:1px solid var(--line)}
 .bk .wrap{display:grid;grid-template-columns:minmax(0,340px) minmax(0,1fr);gap:clamp(40px,7vw,96px);align-items:center}
-.bk-cover{display:block;border-radius:3px 8px 8px 3px;overflow:hidden;box-shadow:0 34px 60px -22px rgba(0,0,0,.85),0 0 0 1px rgba(255,255,255,.07);transition:transform .5s var(--ease)}
-.bk-cover:hover{transform:translateY(-6px)}
+.bk-cover{display:block;border-radius:3px 8px 8px 3px;overflow:hidden;border:2px solid var(--red);outline:1px solid rgba(255,59,66,.5);outline-offset:9px;box-shadow:0 0 46px -4px var(--redglow),0 34px 60px -22px rgba(0,0,0,.85);transition:transform .5s var(--ease),box-shadow .5s var(--ease)}
+.bk-cover:hover{transform:translateY(-6px);box-shadow:0 0 64px 2px var(--redglow),0 34px 60px -22px rgba(0,0,0,.85)}
 .bk-cover img{width:100%;height:auto}
 .bk h2{margin-bottom:14px}
 .bk-sub{font-family:var(--serif);font-style:italic;font-size:clamp(20px,2.2vw,25px);line-height:1.4;margin:0 0 10px;color:var(--ink)}
@@ -983,7 +983,20 @@ body.menu-open{overflow:hidden}
 .bk-eb{display:flex;align-items:center;justify-content:space-between;gap:20px;max-width:620px;margin-top:14px;padding:16px 20px;border:1px solid var(--line2);border-radius:14px;text-decoration:none;color:var(--muted);font-size:15px;line-height:1.45;transition:border-color .3s}
 .bk-eb b{display:block;color:var(--ink)}.bk-eb .bk-go{color:var(--red2)}
 .bk-eb:hover{border-color:var(--red)}
-@media(max-width:1120px){.menu{gap:0}.menu a{padding:8px 6px;font-size:13px}.menu a.sz-pill{padding:8px 12px}}
+/* glittering My Book link */
+.bk-gl,.menu a.bk-gl{position:relative;display:block;padding:7px 14px;margin-inline:5px;border:1px solid rgba(245,185,66,.55);border-radius:999px;font-size:14px;font-weight:800;white-space:nowrap;text-decoration:none;color:#F5B942;background:rgba(245,185,66,.08);animation:bkpulse 2.6s ease-in-out infinite}
+.menu a.bk-gl::after{display:none}
+.bk-gl b{font-weight:800;background:linear-gradient(100deg,#F5B942 35%,#FFFBEA 50%,#F5B942 65%) 100% 0/260% 100%;-webkit-background-clip:text;background-clip:text;color:transparent;animation:bkshine 2.6s linear infinite}
+.bk-tw i{position:absolute;font-style:normal;font-size:12px;line-height:1;color:#FFE7A8;text-shadow:0 0 8px #F5B942;opacity:0;pointer-events:none;animation:bktw 2.1s ease-in-out infinite}
+.bk-tw i:nth-child(1){top:-7px;left:9px}.bk-tw i:nth-child(2){top:-6px;right:7px;font-size:15px;animation-delay:.7s}.bk-tw i:nth-child(3){bottom:-6px;left:54%;font-size:10px;animation-delay:1.4s}
+@keyframes bkshine{to{background-position:-60% 0}}
+@keyframes bktw{0%,100%{opacity:0;transform:scale(.3) rotate(0)}50%{opacity:1;transform:scale(1.1) rotate(45deg)}}
+@keyframes bkpulse{0%,100%{box-shadow:0 0 0 0 rgba(245,185,66,0)}50%{box-shadow:0 0 18px 1px rgba(245,185,66,.42)}}
+.bk-chip{display:none;margin-left:auto;margin-inline-end:0;font-size:13px;padding:7px 12px}
+@media(max-width:1000px){.bk-chip{display:block}.nav .wrap{gap:12px}}
+@media(max-width:380px){.nav .wrap{padding-inline:14px;gap:8px}.nav .logo{font-size:17px;gap:7px}.bk-chip{padding:6px 9px;font-size:12px}}
+@media(prefers-reduced-motion:reduce){.bk-gl,.bk-gl b,.bk-tw i{animation:none}.bk-tw i{opacity:1}}
+@media(max-width:1120px){.menu a.bk-gl{padding:6px 10px;margin-inline:3px;font-size:13px}.menu{gap:0}.menu a{padding:8px 6px;font-size:13px}.menu a.sz-pill{padding:8px 12px}}
 @media(max-width:760px){.bk{padding-block:64px}.bk .wrap{grid-template-columns:1fr;gap:36px}.bk-cover{width:min(250px,70vw);margin-inline:auto}.bk-stores{grid-template-columns:1fr;gap:12px}.bk-st{flex-direction:row;align-items:stretch}.bk-lg{min-height:72px;justify-content:flex-start;padding:0 18px}.bk-st .bk-go{display:flex;align-items:center;gap:7px;padding:0 18px}.bk-eb{flex-direction:column;align-items:flex-start;gap:8px}}
 </style>
 </head>
@@ -1025,7 +1038,7 @@ if(d.readyState==='loading')d.addEventListener('DOMContentLoaded',start);else st
     <a class="logo" href="#top" aria-label="youngprofessor.in home"><img class="lmark" src="logo-mark.webp" alt="" width="40" height="40"><span>young<em>professor</em>.in</span></a>
     <ul class="menu">
       <li><a href="#about">About</a></li>
-      <li><a href="#book">My Book</a></li>
+      <li><a class="bk-gl" href="#book"><b>My Book</b><span class="bk-tw" aria-hidden="true"><i>✦</i><i>✦</i><i>✦</i></span></a></li>
       <li><a href="#expertise">Specialisations</a></li>
       <li><a href="#journey">Journey</a></li>
       <li><a href="#research">Research</a></li>
@@ -1034,6 +1047,7 @@ if(d.readyState==='loading')d.addEventListener('DOMContentLoaded',start);else st
       <li><a href="#contact">Contact</a></li>
       <li><a class="sz-pill" href="student.html">Student Zone</a></li>
     </ul>
+    <a class="bk-gl bk-chip" href="#book"><b>My Book</b><span class="bk-tw" aria-hidden="true"><i>✦</i><i>✦</i><i>✦</i></span></a>
     <button class="burger" id="burger" aria-label="Open menu" aria-expanded="false"><i></i><i></i><i></i></button>
   </div>
 </nav>
