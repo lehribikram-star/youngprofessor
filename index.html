@@ -963,7 +963,9 @@ body.menu-open{overflow:hidden}
 .bk-cover{display:block;border-radius:3px 8px 8px 3px;overflow:hidden;border:2px solid var(--red);outline:1px solid rgba(255,59,66,.5);outline-offset:9px;box-shadow:0 0 46px -4px var(--redglow),0 34px 60px -22px rgba(0,0,0,.85);transition:transform .5s var(--ease),box-shadow .5s var(--ease)}
 .bk-cover:hover{transform:translateY(-6px);box-shadow:0 0 64px 2px var(--redglow),0 34px 60px -22px rgba(0,0,0,.85)}
 .bk-cover img{width:100%;height:auto}
-.bk h2{margin-bottom:14px}
+.bk-head{max-width:1180px;margin:0 auto 52px;padding-inline:24px}.bk-head h2{margin:0}
+.bk #book{scroll-margin-top:100px}
+.bk-t{font-family:var(--serif);font-weight:400;font-size:clamp(28px,3.6vw,46px);line-height:1.12;margin:0 0 14px}.bk-t em{color:var(--red);font-style:italic}
 .bk-sub{font-family:var(--serif);font-style:italic;font-size:clamp(20px,2.2vw,25px);line-height:1.4;margin:0 0 10px;color:var(--ink)}
 .bk-by{color:var(--muted);margin:0 0 26px}
 .bk-k{font-weight:700;font-size:15px;margin:0 0 12px}
@@ -992,12 +994,10 @@ body.menu-open{overflow:hidden}
 @keyframes bkshine{to{background-position:-60% 0}}
 @keyframes bktw{0%,100%{opacity:0;transform:scale(.3) rotate(0)}50%{opacity:1;transform:scale(1.1) rotate(45deg)}}
 @keyframes bkpulse{0%,100%{box-shadow:0 0 0 0 rgba(245,185,66,0)}50%{box-shadow:0 0 18px 1px rgba(245,185,66,.42)}}
-.bk-chip{display:none;margin-left:auto;margin-inline-end:0;font-size:13px;padding:7px 12px}
-@media(max-width:1000px){.bk-chip{display:block}.nav .wrap{gap:12px}}
-@media(max-width:380px){.nav .wrap{padding-inline:14px;gap:8px}.nav .logo{font-size:17px;gap:7px}.bk-chip{padding:6px 9px;font-size:12px}}
+.drawer .dz-links a.dz-bk{color:#F5B942;border-color:rgba(245,185,66,.55);box-shadow:0 0 18px -2px rgba(245,185,66,.35)}
 @media(prefers-reduced-motion:reduce){.bk-gl,.bk-gl b,.bk-tw i{animation:none}.bk-tw i{opacity:1}}
 @media(max-width:1120px){.menu a.bk-gl{padding:6px 10px;margin-inline:3px;font-size:13px}.menu{gap:0}.menu a{padding:8px 6px;font-size:13px}.menu a.sz-pill{padding:8px 12px}}
-@media(max-width:760px){.bk{padding-block:64px}.bk .wrap{grid-template-columns:1fr;gap:36px}.bk-cover{width:min(250px,70vw);margin-inline:auto}.bk-stores{grid-template-columns:1fr;gap:12px}.bk-st{flex-direction:row;align-items:stretch}.bk-lg{min-height:72px;justify-content:flex-start;padding:0 18px}.bk-st .bk-go{display:flex;align-items:center;gap:7px;padding:0 18px}.bk-eb{flex-direction:column;align-items:flex-start;gap:8px}}
+@media(max-width:760px){.bk{padding-block:64px}.bk-head{padding-inline:18px;margin-bottom:40px}.bk .wrap{grid-template-columns:1fr;gap:36px}.bk-cover{width:min(250px,70vw);margin-inline:auto}.bk-stores{grid-template-columns:1fr;gap:12px}.bk-st{flex-direction:row;align-items:stretch}.bk-lg{min-height:72px;justify-content:flex-start;padding:0 18px}.bk-st .bk-go{display:flex;align-items:center;gap:7px;padding:0 18px}.bk-eb{flex-direction:column;align-items:flex-start;gap:8px}}
 </style>
 </head>
 <body>
@@ -1038,16 +1038,14 @@ if(d.readyState==='loading')d.addEventListener('DOMContentLoaded',start);else st
     <a class="logo" href="#top" aria-label="youngprofessor.in home"><img class="lmark" src="logo-mark.webp" alt="" width="40" height="40"><span>young<em>professor</em>.in</span></a>
     <ul class="menu">
       <li><a href="#about">About</a></li>
-      <li><a class="bk-gl" href="#book"><b>My Book</b><span class="bk-tw" aria-hidden="true"><i>✦</i><i>✦</i><i>✦</i></span></a></li>
       <li><a href="#expertise">Specialisations</a></li>
       <li><a href="#journey">Journey</a></li>
       <li><a href="#research">Research</a></li>
-      <li><a href="#recognition">Recognition</a></li>
+      <li><a class="bk-gl" href="#beyond"><b>Beyond Academics</b><span class="bk-tw" aria-hidden="true"><i>✦</i><i>✦</i><i>✦</i></span></a></li>
       <li><a href="circle.html">Push Circle<sup class="newtag" data-until="2026-12-01">NEW</sup></a></li>
       <li><a href="#contact">Contact</a></li>
       <li><a class="sz-pill" href="student.html">Student Zone</a></li>
     </ul>
-    <a class="bk-gl bk-chip" href="#book"><b>My Book</b><span class="bk-tw" aria-hidden="true"><i>✦</i><i>✦</i><i>✦</i></span></a>
     <button class="burger" id="burger" aria-label="Open menu" aria-expanded="false"><i></i><i></i><i></i></button>
   </div>
 </nav>
@@ -1059,12 +1057,11 @@ if(d.readyState==='loading')d.addEventListener('DOMContentLoaded',start);else st
     <a href="placement.html"><b>📄 Placement Prep</b><span>LinkedIn, CV, interviews, offers</span></a>
   </div>
   <nav class="dz-links" aria-label="Sections">
-    <a href="#book">My Book</a>
     <a href="#about">About</a>
     <a href="#expertise">Specialisations</a>
     <a href="#journey">Journey</a>
     <a href="#research">Research</a>
-    <a href="#recognition">Recognition</a>
+    <a class="dz-bk" href="#beyond">✦ Beyond Academics</a>
     <a href="#contact">Contact</a>
   </nav>
   <div class="dz-foot"><a href="mailto:singhbikrampaul@gmail.com">singhbikrampaul@gmail.com</a><span><a href="https://www.linkedin.com/in/drbikrampaulsingh" target="_blank" rel="noopener">LinkedIn</a> · <a href="https://www.instagram.com/bikrampaul.s/" target="_blank" rel="noopener">Instagram</a></span></div>
@@ -1112,26 +1109,6 @@ if(d.readyState==='loading')d.addEventListener('DOMContentLoaded',start);else st
 </div>
 
 <main>
-<section class="bk" id="book" aria-labelledby="bk-t">
-  <div class="wrap">
-    <a class="bk-cover rv" href="https://amzn.in/d/02ydqUqM" target="_blank" rel="noopener" aria-label="Buy Choose Your Side, Darling on Amazon"><picture><source srcset="book-cover.webp" type="image/webp"><img src="book-cover.jpg" alt="Front cover of Choose Your Side, Darling by Dr. Bikram Paul" width="800" height="1136" loading="lazy"></picture></a>
-    <div class="rv d2">
-      <p class="label">My first book</p>
-      <h2 id="bk-t">Choose Your Side, <em>Darling</em></h2>
-      <p class="bk-sub">A short story about choosing between the heart and the mind.</p>
-      <p class="bk-by">By Dr. Bikram Paul</p>
-      <p class="bk-hook">For everyone who was ever called “too much.”</p>
-      <p class="bk-pitch">Ten short scenes. One sitting. You will finish it in an evening, and I hope it stays with you much longer.</p>
-      <p class="bk-k">Get your copy. Tap a store to buy:</p>
-      <div class="bk-stores">
-        <a class="bk-st amz" href="https://amzn.in/d/02ydqUqM" target="_blank" rel="noopener" aria-label="Buy the paperback on Amazon"><span class="bk-lg"><img src="store-amazon.webp" alt="" width="420" height="127"></span><span class="bk-go">Buy now <i aria-hidden="true">→</i></span></a>
-        <a class="bk-st fk" href="https://dl.flipkart.com/s/cwhQCZNNNN" target="_blank" rel="noopener" aria-label="Buy the paperback on Flipkart"><span class="bk-lg"><img src="store-flipkart.webp" alt="" width="205" height="70"></span><span class="bk-go">Buy now <i aria-hidden="true">→</i></span></a>
-        <a class="bk-st np" href="https://notionpress.com/in/read/choose-your-side-darling" target="_blank" rel="noopener" aria-label="Buy the paperback on Notion Press"><span class="bk-lg"><img src="store-notionpress.webp" alt="" width="160" height="160"><b>Notion Press</b></span><span class="bk-go">Buy now <i aria-hidden="true">→</i></span></a>
-      </div>
-      <a class="bk-eb" href="https://payhip.com/b/D1ICU" target="_blank" rel="noopener"><span><b>Want to start reading today?</b>Get the e-book and download it right away.</span><span class="bk-go">Buy the e-book <i aria-hidden="true">→</i></span></a>
-    </div>
-  </div>
-</section>
 <section class="sec" id="about">
   <div class="wrap">
     <div class="stats rv">
@@ -1483,10 +1460,30 @@ if(d.readyState==='loading')d.addEventListener('DOMContentLoaded',start);else st
   </div>
 </div>
 
-<section class="sec" id="beyond" style="padding-top:0">
+<section class="bk" id="beyond" aria-labelledby="by-t">
+  <div class="bk-head rv"><h2 id="by-t">Beyond <em>Academics</em></h2></div>
+  <div class="wrap" id="book">
+    <a class="bk-cover rv" href="https://amzn.in/d/02ydqUqM" target="_blank" rel="noopener" aria-label="Buy Choose Your Side, Darling on Amazon"><picture><source srcset="book-cover.webp" type="image/webp"><img src="book-cover.jpg" alt="Front cover of Choose Your Side, Darling by Dr. Bikram Paul" width="800" height="1136" loading="lazy"></picture></a>
+    <div class="rv d2">
+      <p class="label">My first book</p>
+      <h3 class="bk-t">Choose Your Side, <em>Darling</em></h3>
+      <p class="bk-sub">A short story about choosing between the heart and the mind.</p>
+      <p class="bk-by">By Dr. Bikram Paul</p>
+      <p class="bk-hook">For everyone who was ever called “too much.”</p>
+      <p class="bk-pitch">Ten short scenes. One sitting. You will finish it in an evening, and I hope it stays with you much longer.</p>
+      <p class="bk-k">Get your copy. Tap a store to buy:</p>
+      <div class="bk-stores">
+        <a class="bk-st amz" href="https://amzn.in/d/02ydqUqM" target="_blank" rel="noopener" aria-label="Buy the paperback on Amazon"><span class="bk-lg"><img src="store-amazon.webp" alt="" width="420" height="127"></span><span class="bk-go">Buy now <i aria-hidden="true">→</i></span></a>
+        <a class="bk-st fk" href="https://dl.flipkart.com/s/cwhQCZNNNN" target="_blank" rel="noopener" aria-label="Buy the paperback on Flipkart"><span class="bk-lg"><img src="store-flipkart.webp" alt="" width="205" height="70"></span><span class="bk-go">Buy now <i aria-hidden="true">→</i></span></a>
+        <a class="bk-st np" href="https://notionpress.com/in/read/choose-your-side-darling" target="_blank" rel="noopener" aria-label="Buy the paperback on Notion Press"><span class="bk-lg"><img src="store-notionpress.webp" alt="" width="160" height="160"><b>Notion Press</b></span><span class="bk-go">Buy now <i aria-hidden="true">→</i></span></a>
+      </div>
+      <a class="bk-eb" href="https://payhip.com/b/D1ICU" target="_blank" rel="noopener"><span><b>Want to start reading today?</b>Get the e-book and download it right away.</span><span class="bk-go">Buy the e-book <i aria-hidden="true">→</i></span></a>
+    </div>
+  </div>
+</section>
+<section class="sec" id="person">
   <div class="wrap beyond">
     <div class="rv">
-      <p class="label">Beyond academics</p>
       <h2>The person behind the <em>podium.</em></h2>
       <p class="lead">An Associate Professor with a musical flair. I won the singing category at CU’s Got Talent (Staff Edition) in 2025. Music and writing add a creative side to my work and help me connect with learners, and mentoring students is the part of this job I enjoy most.</p>
       <div class="langs"><span><b>English</b>C1</span><span><b>Hindi</b>C1</span><span><b>Punjabi</b>C1</span></div>
