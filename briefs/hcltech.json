@@ -1,0 +1,903 @@
+{
+ "id": "hcltech",
+ "name": "HCLTech",
+ "short": "HT",
+ "color": "#0F5FDC",
+ "line": "Noida technology company strong in engineering services, cloud, AI and its own software products",
+ "sector": "IT services",
+ "hq": "Noida, Uttar Pradesh",
+ "listed": "NSE: HCLTECH · BSE: 532281",
+ "website": "https://www.hcltech.com",
+ "news_query": "HCLTech",
+ "src": {
+  "q2": {
+   "label": "Q2 FY27 results (Free Press Journal)",
+   "url": "https://www.freepressjournal.in/business/hcltech-net-profit-rises-21-to-5132-crore-in-q2-fy27-revenue-up-115"
+  },
+  "q2b": {
+   "label": "Q2 FY27 results (Upstox)",
+   "url": "https://upstox.com/news/market-news/earnings/hcltech-q2-results-net-profit-soars-11-percent-revenue-jumps-3-percent-dividend-declared/article-201706/"
+  },
+  "q2c": {
+   "label": "Q2 FY27: record deals, 6,136 freshers (HCLTech, official)",
+   "url": "https://www.hcltech.com/en-us/press-releases/hcltech-delivers-strong-q2-led-record-deal-bookings-33-billion"
+  },
+  "fy": {
+   "label": "FY26 results (HCLTech, official)",
+   "url": "https://www.hcltech.com/en-us/press-releases/hcltech-fy26-revenue-39-led-increasing-demand-advanced-ai"
+  },
+  "fyb": {
+   "label": "FY26 profit and revenue (Deccan Herald)",
+   "url": "https://www.deccanherald.com/business/companies/hcltech-q4-net-profit-up-4-to-rs-4488-crore-3975947"
+  },
+  "ceo": {
+   "label": "CEO C Vijayakumar in the FY26 annual report (People Matters)",
+   "url": "https://www.peoplematters.in/news/compensation-benefits/hcltech-ceo-earns-indian-rupee175-crore-in-fy26-as-pay-rises-67percent-50950"
+  },
+  "hr": {
+   "label": "IT hiring compared, Q2 FY27 (People Matters)",
+   "url": "https://www.peoplematters.in/news/business/indian-it-hiring-in-q2-hcltech-adds-6450-employees-as-wipro-loses-6716-52954"
+  },
+  "wiki": {
+   "label": "Wikipedia (with citations)",
+   "url": "https://en.wikipedia.org/wiki/HCLTech"
+  }
+ },
+ "tiles": [
+  {
+   "v": 130144,
+   "fmt": "cr",
+   "label": "Revenue FY26",
+   "sub": "Year to Mar 2026 · +11.2%",
+   "term": "Revenue"
+  },
+  {
+   "v": 16642,
+   "fmt": "cr",
+   "label": "Net profit FY26",
+   "sub": "Year to Mar 2026 · −4.3%",
+   "term": "Net profit"
+  },
+  {
+   "v": 230339,
+   "fmt": "num",
+   "label": "Employees",
+   "sub": "30 September 2026",
+   "term": "Headcount"
+  }
+ ],
+ "kpis": [
+  {
+   "v": "₹35,620 cr",
+   "k": "Revenue Q2 FY27",
+   "s": "+11.5%"
+  },
+  {
+   "v": "₹5,132 cr",
+   "k": "Net profit Q2 FY27",
+   "s": "+21.2%"
+  },
+  {
+   "v": "18.2%",
+   "k": "EBIT margin",
+   "s": "Q2 FY27"
+  },
+  {
+   "v": "6,136",
+   "k": "Freshers added",
+   "s": "Q2 FY27"
+  }
+ ],
+ "brief": [
+  {
+   "t": "Shiv Nadar founded the company, and his daughter Roshni Nadar Malhotra is Chairperson.",
+   "s": [
+    "wiki"
+   ]
+  },
+  {
+   "t": "C Vijayakumar is CEO & MD.",
+   "s": [
+    "fy",
+    "ceo"
+   ]
+  },
+  {
+   "t": "Q2 FY27 profit rose 21% to ₹5,132 crore on revenue of ₹35,620 crore.",
+   "s": [
+    "q2",
+    "q2b"
+   ]
+  },
+  {
+   "t": "FY26 revenue crossed ₹1.3 lakh crore, but profit fell 4.3% to ₹16,642 crore because of one-time costs.",
+   "s": [
+    "fy",
+    "fyb"
+   ]
+  },
+  {
+   "t": "AI work is growing fast, and it hired over 6,000 freshers last quarter.",
+   "s": [
+    "q2b",
+    "q2c"
+   ]
+  }
+ ],
+ "timeline": [
+  {
+   "y": "1991",
+   "t": "The company is set up in November.",
+   "s": [
+    "wiki"
+   ]
+  },
+  {
+   "y": "1999",
+   "t": "Takes the name HCL Technologies.",
+   "s": [
+    "wiki"
+   ]
+  },
+  {
+   "y": "Jan 2000",
+   "t": "Sells shares to the public.",
+   "s": [
+    "wiki"
+   ]
+  },
+  {
+   "y": "2008",
+   "t": "Buys UK consultancy Axon.",
+   "s": [
+    "wiki"
+   ]
+  },
+  {
+   "y": "Apr 2026",
+   "t": "FY26 revenue reaches ₹1,30,144 crore.",
+   "s": [
+    "fy",
+    "fyb"
+   ]
+  },
+  {
+   "y": "Oct 2026",
+   "t": "Q2 FY27 profit rises 21%.",
+   "s": [
+    "q2",
+    "q2c"
+   ]
+  }
+ ],
+ "model": {
+  "how": "HCLTech runs technology for global clients, helps them design products such as cars and chips, and sells its own software. Engineering services and software make it a little different from other Indian IT companies.",
+  "flow": [
+   "Wins IT, engineering and software work",
+   "Teams in India and abroad deliver",
+   "Earns fees and software subscriptions",
+   "Profit after salaries and technology costs"
+  ],
+  "facts": [
+   {
+    "k": "New deals FY26",
+    "v": "$9.3 bn",
+    "term": "TCV",
+    "s": [
+     "fy"
+    ]
+   },
+   {
+    "k": "Engineering services growth FY26",
+    "v": "+9.8%",
+    "term": "Constant currency",
+    "s": [
+     "fy"
+    ]
+   }
+  ]
+ },
+ "industry": {
+  "regulator": "No single regulator; MeitY (IT and data rules), data-protection law, and SEBI for the listed company",
+  "points": [
+   "Generative AI is the big change: clients want faster work at a lower price, but also new AI projects.",
+   "Growth in constant currency has been slow, so rupee growth can look better than the real picture.",
+   "HCLTech grew 3.9% in constant currency in FY26, faster than many large Indian rivals."
+  ],
+  "s": [
+   "fy"
+  ]
+ },
+ "people": [
+  {
+   "ini": "CV",
+   "name": "C Vijayakumar",
+   "role": "CEO & Managing Director",
+   "since": "",
+   "note": "Has led the company through its AI shift.",
+   "s": [
+    "fy",
+    "ceo"
+   ]
+  },
+  {
+   "ini": "RN",
+   "name": "Roshni Nadar Malhotra",
+   "role": "Chairperson",
+   "since": "",
+   "note": "Daughter of founder Shiv Nadar.",
+   "s": [
+    "wiki"
+   ]
+  },
+  {
+   "ini": "SW",
+   "name": "Shiv Walia",
+   "role": "Chief Financial Officer",
+   "since": "",
+   "note": "Heads finance.",
+   "s": [
+    "fy"
+   ]
+  }
+ ],
+ "people_changes": [],
+ "numbers": {
+  "fy": "FY 2025-26 (year to 31 Mar 2026, consolidated)",
+  "rows": [
+   {
+    "k": "Revenue FY26",
+    "v": "₹1,30,144 cr (+11.2%)",
+    "term": "Revenue",
+    "s": [
+     "fy",
+     "fyb"
+    ]
+   },
+   {
+    "k": "Net profit FY26",
+    "v": "₹16,642 cr (−4.3%)",
+    "term": "Net profit",
+    "s": [
+     "fyb"
+    ]
+   },
+   {
+    "k": "Dividend FY26",
+    "v": "₹60 per share",
+    "term": "Dividend",
+    "s": [
+     "fy"
+    ]
+   },
+   {
+    "k": "Revenue Q2 FY27",
+    "v": "₹35,620 cr (+11.5%)",
+    "term": "Revenue",
+    "s": [
+     "q2",
+     "q2b"
+    ]
+   },
+   {
+    "k": "Net profit Q2 FY27",
+    "v": "₹5,132 cr (+21.2%)",
+    "term": "Net profit",
+    "s": [
+     "q2",
+     "q2b"
+    ]
+   }
+  ],
+  "latest": {
+   "label": "Latest quarter: Q2 FY27 (Jul–Sep 2026, consolidated)",
+   "points": [
+    {
+     "t": "Profit rose 21.2% to ₹5,132 crore; revenue rose 11.5% to ₹35,620 crore.",
+     "s": [
+      "q2",
+      "q2c"
+     ],
+     "term": "Net profit"
+    },
+    {
+     "t": "Employees reached 2,30,339, with 6,136 freshers added.",
+     "s": [
+      "q2c",
+      "hr"
+     ],
+     "term": "Headcount"
+    },
+    {
+     "t": "An interim dividend of ₹12 per share was declared.",
+     "s": [
+      "q2b"
+     ],
+     "term": "Dividend"
+    }
+   ]
+  },
+  "say": "HCLTech's profit rose 21% last quarter, and it added more than 6,000 freshers while its AI work grew."
+ },
+ "rivals": {
+  "metric": "Main competitors",
+  "names": [
+   "TCS",
+   "Infosys",
+   "Wipro",
+   "Accenture",
+   "LTIMindtree"
+  ],
+  "note": "Engineering services specialists such as LTTS and Tata Elxsi also compete."
+ },
+ "network": {
+  "rows": [
+   {
+    "k": "Employees (Sep 2026)",
+    "v": "2,30,339"
+   },
+   {
+    "k": "Attrition FY26",
+    "v": "12.5%"
+   },
+   {
+    "k": "Head office",
+    "v": "Noida"
+   }
+  ],
+  "local": "Head office is in Noida, within easy reach of Punjab. HCLTech also trains and hires people in smaller cities such as Lucknow.",
+  "s": [
+   "hr",
+   "fy"
+  ]
+ },
+ "employer": {
+  "rows": [
+   {
+    "k": "Employees (Sep 2026)",
+    "v": "2,30,339"
+   },
+   {
+    "k": "Freshers added in Q2 FY27",
+    "v": "6,136"
+   }
+  ],
+  "note": "From Q2 FY27 results."
+ },
+ "csr": {
+  "t": "We have not yet confirmed this company's CSR projects with two trusted sources, so we have left them out. Read the CSR section of its latest annual report before your interview.",
+  "s": []
+ },
+ "swot": {
+  "s": [
+   {
+    "t": "Strong in engineering services and software",
+    "s": [
+     "fy"
+    ]
+   },
+   {
+    "t": "Good growth among large Indian IT firms",
+    "s": [
+     "fy"
+    ]
+   }
+  ],
+  "w": [
+   {
+    "t": "FY26 profit fell due to one-time costs",
+    "s": [
+     "fyb"
+    ]
+   },
+   {
+    "t": "Software revenue has been weak",
+    "s": [
+     "fy"
+    ]
+   }
+  ],
+  "o": [
+   {
+    "t": "Advanced AI services growing quickly",
+    "s": [
+     "fy",
+     "q2b"
+    ]
+   },
+   {
+    "t": "Smaller-city talent centres",
+    "s": [
+     "fy"
+    ]
+   }
+  ],
+  "t": [
+   {
+    "t": "Clients reducing technology budgets",
+    "s": [
+     "fy"
+    ]
+   },
+   {
+    "t": "AI cutting prices of old services",
+    "s": [
+     "fy"
+    ]
+   }
+  ]
+ },
+ "bcg": null,
+ "bcg_note": "A BCG matrix needs share and growth for each service line from one official source, so we don't plot one. In interviews, compare AI work, cloud, consulting and older maintenance work.",
+ "frameworks": {
+  "porter": [
+   {
+    "k": "Rivalry",
+    "v": "Very high. Indian and global IT firms bid for the same contracts."
+   },
+   {
+    "k": "New entrants",
+    "v": "Medium. Starting is easy, but winning large global clients is hard."
+   },
+   {
+    "k": "Substitutes",
+    "v": "Rising. Clients' own centres in India and AI tools."
+   },
+   {
+    "k": "Buyer power",
+    "v": "High. Big clients negotiate hard on price."
+   },
+   {
+    "k": "Supplier power",
+    "v": "Medium. Skilled people and cloud partners matter most."
+   }
+  ],
+  "pestle": [
+   {
+    "k": "Political",
+    "v": "US visa and trade rules."
+   },
+   {
+    "k": "Economic",
+    "v": "Client budgets fall when the US or Europe slows."
+   },
+   {
+    "k": "Social",
+    "v": "Demand for new skills and flexible work."
+   },
+   {
+    "k": "Technological",
+    "v": "Generative AI, cloud and cyber security."
+   },
+   {
+    "k": "Legal",
+    "v": "Data privacy, contracts and AI rules."
+   },
+   {
+    "k": "Environmental",
+    "v": "Green data centres and net-zero targets."
+   }
+  ],
+  "fourp": [
+   {
+    "k": "Product",
+    "v": "Software services, cloud, AI, consulting, engineering and platforms."
+   },
+   {
+    "k": "Price",
+    "v": "Per person, fixed price or outcome-based."
+   },
+   {
+    "k": "Place",
+    "v": "Delivery centres in India and offices near clients."
+   },
+   {
+    "k": "Promotion",
+    "v": "Client events, analyst ratings and case studies."
+   }
+  ],
+  "ansoff": [
+   {
+    "k": "Market penetration",
+    "v": "More work from current clients."
+   },
+   {
+    "k": "Market development",
+    "v": "New countries and mid-size clients."
+   },
+   {
+    "k": "Product development",
+    "v": "AI services and platforms."
+   },
+   {
+    "k": "Diversification",
+    "v": "Data centres, chips or software products."
+   }
+  ],
+  "note": "Framework views are analysis built from the verified facts on this page, not company statements."
+ },
+ "glossary": {
+  "Revenue": "Total money earned from the business in a period, before costs.",
+  "Net profit": "What is left after all costs and taxes. The company's final earnings.",
+  "Consolidated": "Figures for the company together with its subsidiaries. 'Standalone' means the parent company alone.",
+  "EBITDA margin": "Operating profit before interest, tax and depreciation, as a % of sales. Shows how efficiently the core business runs.",
+  "Market share": "A company's sales as a % of the total sales of its industry.",
+  "Dividend": "Part of the profit paid to shareholders, per share.",
+  "Exceptional items": "One-time gains or costs, like selling a business. Remove them to see how the normal business is doing.",
+  "Attrition": "The % of employees who leave in a year. Also called employee turnover.",
+  "Volume growth": "Growth in the number of units sold, not just higher prices. The best sign of real demand.",
+  "Input costs": "What the company pays for raw materials, packing and fuel. When these rise faster than prices, margins fall.",
+  "Demerger": "Separating one business into a new, independent company.",
+  "BRSR": "Business Responsibility and Sustainability Report: an official yearly report on people, environment and governance that big listed companies must publish.",
+  "TCV": "Total Contract Value: the full value of deals signed in a period. It shows future work.",
+  "Constant currency": "Growth after removing the effect of exchange rates. It shows the real growth.",
+  "Operating margin": "Operating profit as a % of revenue. In IT, mainly decided by salaries, utilisation and pricing.",
+  "Utilisation": "The % of employees working on client projects at a time.",
+  "Bench": "Employees who are waiting for a project.",
+  "Guidance": "The company's own estimate of its growth for the coming quarter or year.",
+  "Headcount": "The total number of employees.",
+  "BFSI": "Banking, Financial Services and Insurance, the biggest client group for Indian IT.",
+  "GCC": "Global Capability Centre: an office a foreign company opens in India to do its own technology and business work.",
+  "Offshoring": "Doing a client's work from another country, such as India, at a lower cost.",
+  "Generative AI": "AI that creates text, code or images. It speeds up work and changes how IT projects are priced.",
+  "Buyback": "When a company buys its own shares from shareholders, returning cash to them."
+ },
+ "roles": {
+  "Finance": {
+   "measured": [
+    "Project margin",
+    "Billing on time",
+    "Forecast accuracy"
+   ],
+   "skills": [
+    "Excel",
+    "Revenue and margin analysis",
+    "Foreign-exchange basics"
+   ],
+   "tip": "Know revenue, margin and why constant-currency growth matters.",
+   "kv": [
+    {
+     "k": "Revenue Q2 FY27",
+     "v": "₹35,620 cr",
+     "term": "Revenue"
+    },
+    {
+     "k": "Net profit Q2 FY27",
+     "v": "₹5,132 cr",
+     "term": "Net profit"
+    },
+    {
+     "k": "EBIT margin",
+     "v": "18.2%",
+     "term": "Operating margin"
+    },
+    {
+     "k": "Freshers added",
+     "v": "6,136",
+     "term": "Headcount"
+    }
+   ]
+  },
+  "Marketing": {
+   "measured": [
+    "Qualified leads",
+    "Win support",
+    "Brand visibility"
+   ],
+   "skills": [
+    "B2B marketing",
+    "Content writing",
+    "Research"
+   ],
+   "tip": "Learn how business-to-business marketing differs from selling to consumers.",
+   "kv": [
+    {
+     "k": "Revenue Q2 FY27",
+     "v": "₹35,620 cr",
+     "term": "Revenue"
+    },
+    {
+     "k": "Net profit Q2 FY27",
+     "v": "₹5,132 cr",
+     "term": "Net profit"
+    },
+    {
+     "k": "EBIT margin",
+     "v": "18.2%",
+     "term": "Operating margin"
+    },
+    {
+     "k": "Freshers added",
+     "v": "6,136",
+     "term": "Headcount"
+    }
+   ]
+  },
+  "HR": {
+   "measured": [
+    "Time to hire",
+    "Attrition",
+    "Training completion"
+   ],
+   "skills": [
+    "Talent acquisition",
+    "HR analytics",
+    "Learning platforms"
+   ],
+   "tip": "Know headcount and attrition, and talk about re-skilling people for AI.",
+   "kv": [
+    {
+     "k": "Revenue Q2 FY27",
+     "v": "₹35,620 cr",
+     "term": "Revenue"
+    },
+    {
+     "k": "Leader",
+     "v": "C Vijayakumar"
+    },
+    {
+     "k": "HQ",
+     "v": "Noida"
+    },
+    {
+     "k": "Sector",
+     "v": "IT services"
+    }
+   ]
+  },
+  "Sales": {
+   "measured": [
+    "Deals won",
+    "Revenue per account",
+    "Pipeline"
+   ],
+   "skills": [
+    "Proposal writing",
+    "Presentation",
+    "Negotiation"
+   ],
+   "tip": "Non-tech graduates often start in pre-sales, inside sales or bid support. Know what an RFP is.",
+   "kv": [
+    {
+     "k": "Revenue Q2 FY27",
+     "v": "₹35,620 cr",
+     "term": "Revenue"
+    },
+    {
+     "k": "Leader",
+     "v": "C Vijayakumar"
+    },
+    {
+     "k": "HQ",
+     "v": "Noida"
+    },
+    {
+     "k": "Sector",
+     "v": "IT services"
+    }
+   ]
+  },
+  "Operations": {
+   "measured": [
+    "Service-level targets",
+    "Process accuracy",
+    "Automation savings"
+   ],
+   "skills": [
+    "Process mapping",
+    "Excel or Power BI",
+    "Project coordination"
+   ],
+   "tip": "Business-process, PMO and analyst roles suit Management Students. Give one process you improved.",
+   "kv": [
+    {
+     "k": "Revenue Q2 FY27",
+     "v": "₹35,620 cr",
+     "term": "Revenue"
+    },
+    {
+     "k": "Leader",
+     "v": "C Vijayakumar"
+    },
+    {
+     "k": "HQ",
+     "v": "Noida"
+    },
+    {
+     "k": "Sector",
+     "v": "IT services"
+    }
+   ]
+  },
+  "Other": {
+   "measured": [
+    "Depends on the role"
+   ],
+   "skills": [
+    "Business basics",
+    "Communication",
+    "Excel"
+   ],
+   "tip": "Pick a role above to see role-specific preparation.",
+   "kv": [
+    {
+     "k": "Revenue Q2 FY27",
+     "v": "₹35,620 cr",
+     "term": "Revenue"
+    },
+    {
+     "k": "Leader",
+     "v": "C Vijayakumar"
+    },
+    {
+     "k": "HQ",
+     "v": "Noida"
+    },
+    {
+     "k": "Sector",
+     "v": "IT services"
+    }
+   ]
+  }
+ },
+ "interview": {
+  "steps_label": "Commonly reported by students for campus hiring. Not published officially, so confirm with your placement cell.",
+  "steps": [
+   {
+    "t": "Online test",
+    "d": "Aptitude, reasoning and English"
+   },
+   {
+    "t": "Group discussion",
+    "d": "For some roles, such as management trainee"
+   },
+   {
+    "t": "Personal interview",
+    "d": "Role knowledge, the company and HR questions"
+   }
+  ],
+  "questions": {
+   "Finance": [
+    {
+     "q": "FY26 revenue rose 11% but profit fell 4%. Explain.",
+     "a": "The company had one-time restructuring costs, and the rupee helped revenue more than profit. In Q2 FY27 profit was up 21%."
+    },
+    {
+     "q": "What is EBIT margin?",
+     "a": "Profit before interest and tax as a % of revenue. HCLTech's was 18.2% in Q2 FY27."
+    }
+   ],
+   "Marketing": [
+    {
+     "q": "How would you explain engineering services to a non-technical person?",
+     "a": "The company helps others design and test products, for example the software inside a car or a medical device."
+    },
+    {
+     "q": "How would you promote HCLTech among students in small cities?",
+     "a": "Campus talks, local centres, real stories of employees from small towns and clear training steps."
+    }
+   ],
+   "HR": [
+    {
+     "q": "How would you re-skill employees for AI at HCLTech?",
+     "a": "Map current skills, set short learning paths, give real project practice and link certificates to better roles."
+    }
+   ],
+   "Sales": [
+    {
+     "q": "What is an RFP and what would you do when you receive one?",
+     "a": "A Request for Proposal is a client's written need. Read it, list questions, build a team, prepare solution and price, and submit before the deadline."
+    }
+   ],
+   "Operations": [
+    {
+     "q": "How would you improve a slow business process for a client?",
+     "a": "Map each step, find delays and rework, remove or automate steps, test with a small team and measure the time saved."
+    }
+   ],
+   "Other": [
+    {
+     "q": "What can Management Students do in an IT company?",
+     "a": "Business analyst, pre-sales, project support, HR, finance, marketing and process operations roles, all working with technical teams."
+    }
+   ],
+   "common": [
+    {
+     "q": "Who leads HCLTech?",
+     "a": "C Vijayakumar is CEO & Managing Director; Roshni Nadar Malhotra is Chairperson; Shiv Walia is Chief Financial Officer."
+    },
+    {
+     "q": "What recent news caught your attention?",
+     "a": "For example: Profit rose 21.2% to ₹5,132 crore; revenue rose 11.5% to ₹35,620 crore."
+    },
+    {
+     "q": "Why HCLTech?",
+     "a": "Use the 'Why us?' draft and add your own reason."
+    }
+   ]
+  },
+  "why_us": "HCLTech combines services, engineering and its own software, so there are many ways to learn. It added over 6,000 freshers last quarter and has a strong base in North India. I want to grow with it and contribute to [your role].",
+  "ask": [
+   "How do freshers from management courses move across teams here?",
+   "How is AI changing entry-level roles in your teams?",
+   "What does success look like for a new joiner in the first six months?"
+  ],
+  "gd": [
+   {
+    "t": "Will AI reduce IT jobs in India?",
+    "for": "Routine coding, testing and support can be automated.",
+    "against": "New work in AI, data, security and consulting will need trained people."
+   },
+   {
+    "t": "Work from office or hybrid work?",
+    "for": "Office helps freshers learn faster and build teams.",
+    "against": "Hybrid saves travel time and widens hiring to small towns."
+   }
+  ],
+  "avoid": [
+   "Don't call the company 'HCL Infosystems'; that was a different company.",
+   "Don't say Shiv Nadar is Chairman; Roshni Nadar Malhotra is Chairperson.",
+   "Don't quote the FY26 profit fall without explaining one-time costs."
+  ],
+  "night": [
+   "CEO & Managing Director: C Vijayakumar",
+   "HQ: Noida · NSE: HCLTECH",
+   "Revenue Q2 FY27: ₹35,620 cr (+11.5%)",
+   "Net profit Q2 FY27: ₹5,132 cr (+21.2%)",
+   "EBIT margin: 18.2% (Q2 FY27)",
+   "Rivals: TCS, Infosys, Wipro, Accenture",
+   "Read 2 headlines from the live news",
+   "Practise 'Why us?' in under 60 seconds",
+   "Keep 2 questions ready to ask them",
+   "Know your role's 3 key terms"
+  ]
+ },
+ "quiz": [
+  {
+   "q": "Who is Chairperson?",
+   "o": [
+    "Shiv Nadar",
+    "Roshni Nadar Malhotra",
+    "C Vijayakumar"
+   ],
+   "a": 1
+  },
+  {
+   "q": "Head office is in:",
+   "o": [
+    "Bengaluru",
+    "Chennai",
+    "Noida"
+   ],
+   "a": 2
+  },
+  {
+   "q": "Q2 FY27 profit growth was about:",
+   "o": [
+    "21%",
+    "2%",
+    "−21%"
+   ],
+   "a": 0
+  },
+  {
+   "q": "Who is CEO & MD?",
+   "o": [
+    "K. Krithivasan",
+    "C Vijayakumar",
+    "Srini Pallia"
+   ],
+   "a": 1
+  },
+  {
+   "q": "HCLTech is specially strong in:",
+   "o": [
+    "Airlines",
+    "Real estate",
+    "Engineering services"
+   ],
+   "a": 2
+  }
+ ],
+ "checked": "25 Dec 2026"
+}

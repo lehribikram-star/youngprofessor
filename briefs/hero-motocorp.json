@@ -1,0 +1,891 @@
+{
+ "id": "hero-motocorp",
+ "name": "Hero MotoCorp",
+ "short": "HM",
+ "color": "#D71920",
+ "line": "Two-wheeler maker behind Splendor, HF Deluxe, Xtreme and VIDA electric scooters",
+ "sector": "Automobiles",
+ "hq": "New Delhi",
+ "listed": "NSE: HEROMOTOCO · BSE: 500182",
+ "website": "https://www.heromotocorp.com",
+ "news_query": "Hero MotoCorp",
+ "src": {
+  "q2": {
+   "label": "Q2 FY27 results (Free Press Journal)",
+   "url": "https://www.freepressjournal.in/business/hero-motocorp-q2-results-net-profit-jumps-41-to-1861-crore-as-revenue-rises-23"
+  },
+  "q2b": {
+   "label": "Q2 FY27 results (Autocar Professional)",
+   "url": "https://www.autocarpro.in/news/hero-motocorp-q2-consolidated-net-profit-rises-41-percent-to-rs-1861-crore-135544"
+  },
+  "q2c": {
+   "label": "Growth to moderate in second half: CEO (Autocar Professional)",
+   "url": "https://www.autocarpro.in/news/hero-motocorp-expects-two-wheeler-industry-growth-to-moderate-in-h2-fy27-135551"
+  },
+  "ev": {
+   "label": "PLI benefit on VIDA EVs (Autocar Professional)",
+   "url": "https://www.autocarpro.in/news/hero-motocorp-eyes-13-percent-pli-benefit-on-vida-ev-revenue-136000"
+  },
+  "fy": {
+   "label": "FY26 results (AckoDrive)",
+   "url": "https://ackodrive.com/news/hero-moto-corp-sees-record-annual-revenue-of-46-830-crore-profit-touches-5-268-crore-in-fy-26/"
+  },
+  "fyb": {
+   "label": "FY26 results (Groww)",
+   "url": "https://groww.in/blog/hero-motocorp-fy26-results"
+  },
+  "capex": {
+   "label": "₹1,500 crore investment plan (Free Press Journal)",
+   "url": "https://www.freepressjournal.in/business/hero-motocorp-plans-1500-crore-capex-for-fy27-company-aims-to-double-scooter-production-capacity"
+  },
+  "csr": {
+   "label": "CSR report: Hero We Care (The CSR Journal)",
+   "url": "https://thecsrjournal.in/hero-motocorp-csr-report-india-auto"
+  },
+  "wiki": {
+   "label": "Wikipedia (with citations)",
+   "url": "https://en.wikipedia.org/wiki/Hero_MotoCorp"
+  }
+ },
+ "tiles": [
+  {
+   "v": 47411,
+   "fmt": "cr",
+   "label": "Revenue FY26",
+   "sub": "Year to Mar 2026 · +16%",
+   "term": "Revenue"
+  },
+  {
+   "v": 5776,
+   "fmt": "cr",
+   "label": "Net profit FY26",
+   "sub": "Year to Mar 2026 · +32%",
+   "term": "Net profit"
+  },
+  {
+   "v": 1861,
+   "fmt": "cr",
+   "label": "Net profit Q2 FY27",
+   "sub": "Jul–Sep 2026 · +41%",
+   "term": "Net profit"
+  }
+ ],
+ "kpis": [
+  {
+   "v": "₹14,971 cr",
+   "k": "Revenue Q2 FY27",
+   "s": "+23%"
+  },
+  {
+   "v": "₹1,861 cr",
+   "k": "Net profit Q2 FY27",
+   "s": "+41%, incl. ₹397 cr one-time gain"
+  },
+  {
+   "v": "64.69 lakh",
+   "k": "Vehicles sold FY26",
+   "s": "+10%"
+  },
+  {
+   "v": "₹185",
+   "k": "Dividend FY26",
+   "s": "per share, total"
+  }
+ ],
+ "brief": [
+  {
+   "t": "Started in 1984 as Hero Honda and led by the Munjal family; Honda left the partnership in 2010–11.",
+   "s": [
+    "wiki"
+   ]
+  },
+  {
+   "t": "Harshavardhan Chitale has been CEO since January 2026; Pawan Munjal is Executive Chairman.",
+   "s": [
+    "q2c",
+    "wiki"
+   ]
+  },
+  {
+   "t": "Q2 FY27 profit rose 41% to ₹1,861 crore, but ₹397 crore of it was a one-time gain. Without the group companies, profit rose 5%.",
+   "s": [
+    "q2",
+    "q2b"
+   ]
+  },
+  {
+   "t": "VIDA electric scooters are growing quickly and now qualify for the government's PLI benefit.",
+   "s": [
+    "ev"
+   ]
+  },
+  {
+   "t": "FY26 sales were 64.69 lakh vehicles, up 10%.",
+   "s": [
+    "fy"
+   ]
+  }
+ ],
+ "timeline": [
+  {
+   "y": "1984",
+   "t": "Hero Honda is set up.",
+   "s": [
+    "wiki"
+   ]
+  },
+  {
+   "y": "2010–11",
+   "t": "Honda exits; the company becomes Hero MotoCorp.",
+   "s": [
+    "wiki"
+   ]
+  },
+  {
+   "y": "Jan 2026",
+   "t": "Harshavardhan Chitale takes charge as CEO.",
+   "s": [
+    "q2c"
+   ]
+  },
+  {
+   "y": "May 2026",
+   "t": "Plans ₹1,500 crore investment, mostly for scooters and EVs.",
+   "s": [
+    "capex"
+   ]
+  },
+  {
+   "y": "Oct 2026",
+   "t": "Q2 FY27 revenue grows 23%.",
+   "s": [
+    "q2",
+    "q2b"
+   ]
+  }
+ ],
+ "model": {
+  "how": "Hero makes affordable motorcycles and scooters and sells them through dealers in cities and villages, and in other countries. It earns from very high volumes, spare parts and accessories, and is adding premium bikes and electric scooters.",
+  "flow": [
+   "Buys steel, aluminium and parts",
+   "Builds motorcycles, scooters and EVs",
+   "Sells through dealers across India and abroad",
+   "Profit from vehicles, parts and accessories"
+  ],
+  "facts": [
+   {
+    "k": "EV incentive booked in Q2 FY27",
+    "v": "₹63 cr",
+    "term": "PLI",
+    "s": [
+     "ev"
+    ]
+   },
+   {
+    "k": "Planned investment FY27",
+    "v": "₹1,500 cr",
+    "term": "Capex",
+    "s": [
+     "capex"
+    ]
+   }
+  ]
+ },
+ "industry": {
+  "regulator": "Ministry of Road Transport & Highways (safety and emission rules); SEBI for the listed company",
+  "points": [
+   "Lower GST from September 2025 made many vehicles cheaper and lifted demand.",
+   "Raw material costs rose in 2026, so many makers raised prices while margins came under pressure.",
+   "The CEO expects two-wheeler growth to slow to mid-to-high single digits in the second half of FY27."
+  ],
+  "s": [
+   "q2c"
+  ]
+ },
+ "people": [
+  {
+   "ini": "HC",
+   "name": "Harshavardhan Chitale",
+   "role": "Chief Executive Officer",
+   "since": "since Jan 2026",
+   "note": "Focus on scooters, premium bikes and EVs.",
+   "s": [
+    "q2c",
+    "capex"
+   ]
+  },
+  {
+   "ini": "PM",
+   "name": "Pawan Munjal",
+   "role": "Executive Chairman",
+   "since": "",
+   "note": "From the founding Munjal family.",
+   "s": [
+    "wiki"
+   ]
+  },
+  {
+   "ini": "VA",
+   "name": "Vivek Anand",
+   "role": "Chief Financial Officer",
+   "since": "",
+   "note": "Speaks to investors on results.",
+   "s": [
+    "ev"
+   ]
+  }
+ ],
+ "people_changes": [],
+ "numbers": {
+  "fy": "FY 2025-26 (year to 31 Mar 2026, consolidated)",
+  "rows": [
+   {
+    "k": "Revenue FY26",
+    "v": "₹47,411 cr (+16%)",
+    "term": "Revenue",
+    "s": [
+     "fyb"
+    ]
+   },
+   {
+    "k": "Net profit FY26",
+    "v": "₹5,776 cr (+32%)",
+    "term": "Net profit",
+    "s": [
+     "fyb"
+    ]
+   },
+   {
+    "k": "Vehicles sold FY26",
+    "v": "64.69 lakh (+10%)",
+    "term": "Wholesale",
+    "s": [
+     "fy"
+    ]
+   },
+   {
+    "k": "Revenue Q2 FY27",
+    "v": "₹14,971 cr (+23%)",
+    "term": "Revenue",
+    "s": [
+     "q2",
+     "q2b"
+    ]
+   },
+   {
+    "k": "Net profit Q2 FY27",
+    "v": "₹1,861 cr (+41%)",
+    "term": "Net profit",
+    "s": [
+     "q2",
+     "q2b"
+    ]
+   },
+   {
+    "k": "Standalone profit Q2 FY27",
+    "v": "₹1,456 cr (+5%)",
+    "term": "Consolidated",
+    "s": [
+     "q2",
+     "q2c"
+    ]
+   }
+  ],
+  "latest": {
+   "label": "Latest quarter: Q2 FY27 (Jul–Sep 2026, consolidated)",
+   "points": [
+    {
+     "t": "Profit rose 41% to ₹1,861 crore, including a ₹397 crore one-time gain linked to an associate company.",
+     "s": [
+      "q2"
+     ],
+     "term": "Exceptional items"
+    },
+    {
+     "t": "Revenue rose 23% to ₹14,971 crore.",
+     "s": [
+      "q2",
+      "q2b"
+     ],
+     "term": "Revenue"
+    },
+    {
+     "t": "Standalone profit rose 5% to ₹1,456 crore.",
+     "s": [
+      "q2",
+      "q2c"
+     ],
+     "term": "Consolidated"
+    }
+   ]
+  },
+  "say": "Hero's profit rose 41% last quarter, but ₹397 crore was a one-time gain; the main business profit grew about 5%."
+ },
+ "rivals": {
+  "metric": "Main competitors",
+  "names": [
+   "Honda Motorcycle & Scooter",
+   "TVS Motor",
+   "Bajaj Auto",
+   "Royal Enfield",
+   "Ather Energy"
+  ],
+  "note": "Honda and TVS lead in scooters; TVS, Bajaj and Ather in electric scooters."
+ },
+ "network": {
+  "rows": [
+   {
+    "k": "Vehicles sold FY26",
+    "v": "64.69 lakh"
+   },
+   {
+    "k": "Known for",
+    "v": "Splendor"
+   },
+   {
+    "k": "Head office",
+    "v": "New Delhi"
+   }
+  ],
+  "local": "Hero has deep roots in Punjab: the Munjal family's cycle business began in Ludhiana. Dealers across the region hire for sales and service.",
+  "s": [
+   "fy",
+   "wiki"
+  ]
+ },
+ "employer": null,
+ "csr": {
+  "t": "Hero We Care works on road safety, traffic parks, health care and basic needs in communities near its plants.",
+  "s": [
+   "csr"
+  ]
+ },
+ "swot": {
+  "s": [
+   {
+    "t": "Very large rural and small-town network",
+    "s": [
+     "wiki"
+    ]
+   },
+   {
+    "t": "Record FY26 revenue",
+    "s": [
+     "fy"
+    ]
+   }
+  ],
+  "w": [
+   {
+    "t": "Main business profit grew only 5% in Q2 FY27",
+    "s": [
+     "q2",
+     "q2c"
+    ]
+   },
+   {
+    "t": "Weaker in scooters and premium bikes",
+    "s": [
+     "capex"
+    ]
+   }
+  ],
+  "o": [
+   {
+    "t": "VIDA electric scooters with PLI support",
+    "s": [
+     "ev"
+    ]
+   },
+   {
+    "t": "Doubling scooter production capacity",
+    "s": [
+     "capex"
+    ]
+   }
+  ],
+  "t": [
+   {
+    "t": "Industry growth may slow",
+    "s": [
+     "q2c"
+    ]
+   },
+   {
+    "t": "Strong EV and scooter rivals",
+    "s": [
+     "q2c"
+    ]
+   }
+  ]
+ },
+ "bcg": null,
+ "bcg_note": "A BCG matrix needs growth and relative share for each vehicle segment from one official source, so we don't plot one. In interviews, compare which segment is growing fastest.",
+ "frameworks": {
+  "porter": [
+   {
+    "k": "Rivalry",
+    "v": "Very high. Many brands launch new models every year."
+   },
+   {
+    "k": "New entrants",
+    "v": "Medium. Factories and dealer networks cost a lot, but EV makers are entering."
+   },
+   {
+    "k": "Substitutes",
+    "v": "Medium. Used vehicles, public transport and cabs."
+   },
+   {
+    "k": "Buyer power",
+    "v": "High. Buyers compare price, mileage and offers online."
+   },
+   {
+    "k": "Supplier power",
+    "v": "Medium. Steel, batteries and chips can become costly or scarce."
+   }
+  ],
+  "pestle": [
+   {
+    "k": "Political",
+    "v": "GST rates, EV incentives and trade deals."
+   },
+   {
+    "k": "Economic",
+    "v": "Loan rates, fuel prices and incomes drive demand."
+   },
+   {
+    "k": "Social",
+    "v": "People prefer SUVs, premium bikes and connected features."
+   },
+   {
+    "k": "Technological",
+    "v": "EVs, hybrids, software and driver-assistance features."
+   },
+   {
+    "k": "Legal",
+    "v": "Emission, safety and recycling rules."
+   },
+   {
+    "k": "Environmental",
+    "v": "Pressure to cut pollution and use cleaner fuel."
+   }
+  ],
+  "fourp": [
+   {
+    "k": "Product",
+    "v": "Models for different budgets, with petrol, CNG, hybrid or electric options."
+   },
+   {
+    "k": "Price",
+    "v": "Entry to premium price points, plus finance and exchange offers."
+   },
+   {
+    "k": "Place",
+    "v": "Dealers, service centres and online booking."
+   },
+   {
+    "k": "Promotion",
+    "v": "Launch events, cricket, test drives and festive offers."
+   }
+  ],
+  "ansoff": [
+   {
+    "k": "Market penetration",
+    "v": "More dealers and better finance offers."
+   },
+   {
+    "k": "Market development",
+    "v": "Exports and small towns."
+   },
+   {
+    "k": "Product development",
+    "v": "New EVs, SUVs or premium models."
+   },
+   {
+    "k": "Diversification",
+    "v": "Finance, charging and used vehicles."
+   }
+  ],
+  "note": "Framework views are analysis built from the verified facts on this page, not company statements."
+ },
+ "glossary": {
+  "Revenue": "Total money earned from the business in a period, before costs.",
+  "Net profit": "What is left after all costs and taxes. The company's final earnings.",
+  "Consolidated": "Figures for the company together with its subsidiaries. 'Standalone' means the parent company alone.",
+  "EBITDA margin": "Operating profit before interest, tax and depreciation, as a % of sales. Shows how efficiently the core business runs.",
+  "Market share": "A company's sales as a % of the total sales of its industry.",
+  "Dividend": "Part of the profit paid to shareholders, per share.",
+  "Exceptional items": "One-time gains or costs, like selling a business. Remove them to see how the normal business is doing.",
+  "Attrition": "The % of employees who leave in a year. Also called employee turnover.",
+  "Volume growth": "Growth in the number of units sold, not just higher prices. The best sign of real demand.",
+  "Input costs": "What the company pays for raw materials, packing and fuel. When these rise faster than prices, margins fall.",
+  "Demerger": "Separating one business into a new, independent company.",
+  "BRSR": "Business Responsibility and Sustainability Report: an official yearly report on people, environment and governance that big listed companies must publish.",
+  "EV": "Electric vehicle: runs on a battery and motor instead of petrol or diesel.",
+  "SUV": "Sport Utility Vehicle: a taller car with higher ground clearance, now the most popular car type in India.",
+  "Wholesale": "Vehicles sent from the company to dealers. 'Retail' means vehicles sold to final customers.",
+  "PLI": "Production Linked Incentive: a government scheme that pays companies for making advanced products, such as EVs, in India.",
+  "Localisation": "Buying or making parts in India instead of importing them. It cuts cost and risk.",
+  "Capex": "Capital expenditure: money spent on factories, machines and new models.",
+  "Exports": "Vehicles or goods made in India and sold in other countries.",
+  "Operating margin": "Operating profit as a % of revenue."
+ },
+ "roles": {
+  "Finance": {
+   "measured": [
+    "Cost per vehicle",
+    "Budget accuracy",
+    "Working capital"
+   ],
+   "skills": [
+    "Costing",
+    "Excel",
+    "Reading a P&L"
+   ],
+   "tip": "Know revenue, profit and margin, and explain how steel and battery prices affect them.",
+   "kv": [
+    {
+     "k": "Revenue Q2 FY27",
+     "v": "₹14,971 cr",
+     "term": "Revenue"
+    },
+    {
+     "k": "Net profit Q2 FY27",
+     "v": "₹1,861 cr",
+     "term": "Net profit"
+    },
+    {
+     "k": "Vehicles sold FY26",
+     "v": "64.69 lakh",
+     "term": "Wholesale"
+    },
+    {
+     "k": "Dividend FY26",
+     "v": "₹185",
+     "term": "Dividend"
+    }
+   ]
+  },
+  "Marketing": {
+   "measured": [
+    "Enquiries and test drives",
+    "Market share",
+    "Launch success"
+   ],
+   "skills": [
+    "Customer segmentation",
+    "Digital campaigns",
+    "Product comparison"
+   ],
+   "tip": "Compare one model with its closest rival on three points.",
+   "kv": [
+    {
+     "k": "Revenue Q2 FY27",
+     "v": "₹14,971 cr",
+     "term": "Revenue"
+    },
+    {
+     "k": "Net profit Q2 FY27",
+     "v": "₹1,861 cr",
+     "term": "Net profit"
+    },
+    {
+     "k": "Vehicles sold FY26",
+     "v": "64.69 lakh",
+     "term": "Wholesale"
+    },
+    {
+     "k": "Dividend FY26",
+     "v": "₹185",
+     "term": "Dividend"
+    }
+   ]
+  },
+  "HR": {
+   "measured": [
+    "Hiring speed",
+    "Shop-floor safety and training",
+    "Attrition"
+   ],
+   "skills": [
+    "Labour laws basics",
+    "Talent acquisition",
+    "HR analytics"
+   ],
+   "tip": "Talk about re-skilling workers for EVs and about factory safety.",
+   "kv": [
+    {
+     "k": "Revenue Q2 FY27",
+     "v": "₹14,971 cr",
+     "term": "Revenue"
+    },
+    {
+     "k": "Leader",
+     "v": "Harshavardhan Chitale"
+    },
+    {
+     "k": "HQ",
+     "v": "New Delhi"
+    },
+    {
+     "k": "Sector",
+     "v": "Automobiles"
+    }
+   ]
+  },
+  "Sales": {
+   "measured": [
+    "Dealer sales targets",
+    "Dealer stock days",
+    "Customer satisfaction"
+   ],
+   "skills": [
+    "Dealer management",
+    "Negotiation",
+    "Basic vehicle finance"
+   ],
+   "tip": "Learn how a dealer earns: vehicle margin, finance, insurance, service and spares.",
+   "kv": [
+    {
+     "k": "Revenue Q2 FY27",
+     "v": "₹14,971 cr",
+     "term": "Revenue"
+    },
+    {
+     "k": "Leader",
+     "v": "Harshavardhan Chitale"
+    },
+    {
+     "k": "HQ",
+     "v": "New Delhi"
+    },
+    {
+     "k": "Sector",
+     "v": "Automobiles"
+    }
+   ]
+  },
+  "Operations": {
+   "measured": [
+    "Cost per unit",
+    "Defects",
+    "On-time production"
+   ],
+   "skills": [
+    "Lean and Kaizen basics",
+    "Supply chain",
+    "Excel"
+   ],
+   "tip": "Learn 5S, Kaizen and just-in-time in simple words.",
+   "kv": [
+    {
+     "k": "Revenue Q2 FY27",
+     "v": "₹14,971 cr",
+     "term": "Revenue"
+    },
+    {
+     "k": "Leader",
+     "v": "Harshavardhan Chitale"
+    },
+    {
+     "k": "HQ",
+     "v": "New Delhi"
+    },
+    {
+     "k": "Sector",
+     "v": "Automobiles"
+    }
+   ]
+  },
+  "Other": {
+   "measured": [
+    "Depends on the role"
+   ],
+   "skills": [
+    "Business basics",
+    "Communication",
+    "Excel"
+   ],
+   "tip": "Pick a role above to see role-specific preparation.",
+   "kv": [
+    {
+     "k": "Revenue Q2 FY27",
+     "v": "₹14,971 cr",
+     "term": "Revenue"
+    },
+    {
+     "k": "Leader",
+     "v": "Harshavardhan Chitale"
+    },
+    {
+     "k": "HQ",
+     "v": "New Delhi"
+    },
+    {
+     "k": "Sector",
+     "v": "Automobiles"
+    }
+   ]
+  }
+ },
+ "interview": {
+  "steps_label": "Commonly reported by students for campus hiring. Not published officially, so confirm with your placement cell.",
+  "steps": [
+   {
+    "t": "Online test",
+    "d": "Aptitude, reasoning and English"
+   },
+   {
+    "t": "Group discussion",
+    "d": "For some roles, such as management trainee"
+   },
+   {
+    "t": "Personal interview",
+    "d": "Role knowledge, the company and HR questions"
+   }
+  ],
+  "questions": {
+   "Finance": [
+    {
+     "q": "Is Hero's 41% profit growth as good as it looks?",
+     "a": "Only partly. ₹397 crore was a one-time gain. Standalone profit, the main business, grew 5%."
+    },
+    {
+     "q": "Revenue rose 21–23% but standalone profit only 5%. Why?",
+     "a": "Higher material costs and spending on EVs and new models reduced the margin."
+    }
+   ],
+   "Marketing": [
+    {
+     "q": "How would you make Hero attractive to college students?",
+     "a": "Show premium bikes like Xtreme and VIDA scooters through test-ride days, easy finance and riding clubs."
+    },
+    {
+     "q": "How would you sell an electric scooter in a small town?",
+     "a": "Explain running cost per day, home charging and service support, and let people try it for a day."
+    }
+   ],
+   "HR": [
+    {
+     "q": "How would you prepare factory workers for the move to EVs?",
+     "a": "Map the new skills, train in small batches with ITIs, certify people and give trained workers better roles."
+    }
+   ],
+   "Sales": [
+    {
+     "q": "A customer likes our vehicle but says the rival is cheaper. What do you say?",
+     "a": "Ask what matters most, compare total cost including fuel, service and resale, offer a test drive and explain finance options."
+    }
+   ],
+   "Operations": [
+    {
+     "q": "What does just-in-time mean and what is its risk?",
+     "a": "Parts arrive only when needed, so stock cost is low. The risk is that one delayed supplier can stop the line, so key parts need backup."
+    }
+   ],
+   "Other": [
+    {
+     "q": "What is the difference between wholesale and retail sales?",
+     "a": "Wholesale is vehicles sent to dealers; retail is vehicles sold to customers. A big gap means dealers are holding stock."
+    }
+   ],
+   "common": [
+    {
+     "q": "Who leads Hero MotoCorp?",
+     "a": "Harshavardhan Chitale is Chief Executive Officer; Pawan Munjal is Executive Chairman; Vivek Anand is Chief Financial Officer."
+    },
+    {
+     "q": "What recent news caught your attention?",
+     "a": "For example: Profit rose 41% to ₹1,861 crore, including a ₹397 crore one-time gain linked to an associate company."
+    },
+    {
+     "q": "Why Hero MotoCorp?",
+     "a": "Use the 'Why us?' draft and add your own reason."
+    }
+   ]
+  },
+  "why_us": "Hero has given millions of Indians their first two-wheeler and is now moving into electric and premium models under a new CEO. I want to work where I can meet real customers in towns and villages and help this change through [your role].",
+  "ask": [
+   "What will the new scooter and EV capacity mean for young managers?",
+   "How is the company balancing petrol, CNG, hybrid and electric models?",
+   "What does success look like for a new joiner in the first six months?"
+  ],
+  "gd": [
+   {
+    "t": "Is India ready for electric vehicles?",
+    "for": "Running cost is low, choices are growing and city charging is improving.",
+    "against": "Price, charging outside cities and battery worries still slow buyers."
+   },
+   {
+    "t": "Should old vehicles be banned after a fixed age?",
+    "for": "It cuts pollution and improves road safety.",
+    "against": "A fitness test is fairer than age, and many families cannot afford a new vehicle."
+   }
+  ],
+  "avoid": [
+   "Don't call it Hero Honda; that partnership ended long ago.",
+   "Don't confuse it with Hero FinCorp or Hero Cycles.",
+   "Don't quote 41% profit growth without the one-time gain."
+  ],
+  "night": [
+   "Chief Executive Officer: Harshavardhan Chitale",
+   "HQ: New Delhi · NSE: HEROMOTOCO",
+   "Revenue Q2 FY27: ₹14,971 cr (+23%)",
+   "Net profit Q2 FY27: ₹1,861 cr (+41%, incl. ₹397 cr one-time gain)",
+   "Vehicles sold FY26: 64.69 lakh (+10%)",
+   "Rivals: Honda Motorcycle & Scooter, TVS Motor, Bajaj Auto, Royal Enfield",
+   "Read 2 headlines from the live news",
+   "Practise 'Why us?' in under 60 seconds",
+   "Keep 2 questions ready to ask them",
+   "Know your role's 3 key terms"
+  ]
+ },
+ "quiz": [
+  {
+   "q": "Who is CEO?",
+   "o": [
+    "Pawan Munjal",
+    "Harshavardhan Chitale",
+    "Rajiv Bajaj"
+   ],
+   "a": 1
+  },
+  {
+   "q": "Hero's electric brand is:",
+   "o": [
+    "Chetak",
+    "iQube",
+    "VIDA"
+   ],
+   "a": 2
+  },
+  {
+   "q": "How much of Q2 FY27 profit was a one-time gain?",
+   "o": [
+    "₹397 crore",
+    "₹39 crore",
+    "₹1,397 crore"
+   ],
+   "a": 0
+  },
+  {
+   "q": "FY26 vehicle sales were about:",
+   "o": [
+    "6.4 lakh",
+    "64.69 lakh",
+    "2 crore"
+   ],
+   "a": 1
+  },
+  {
+   "q": "Its best-known motorcycle is:",
+   "o": [
+    "Pulsar",
+    "Bullet",
+    "Splendor"
+   ],
+   "a": 2
+  }
+ ],
+ "checked": "25 Dec 2026"
+}

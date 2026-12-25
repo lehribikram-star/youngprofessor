@@ -1,0 +1,867 @@
+{
+ "id": "asian-paints",
+ "name": "Asian Paints",
+ "short": "AP",
+ "color": "#6D2077",
+ "line": "Paint and home décor company with brands such as Royale, Apex and Tractor",
+ "sector": "Paints",
+ "hq": "Mumbai, Maharashtra",
+ "listed": "NSE: ASIANPAINT · BSE: 500820",
+ "website": "https://www.asianpaints.com",
+ "news_query": "Asian Paints",
+ "src": {
+  "q2": {
+   "label": "Q2 FY27 results (exchange4media)",
+   "url": "https://www.exchange4media.com/marketing-news/asian-paints-q2-net-profit-rises-75-to-rs-1068-crore-159639.html"
+  },
+  "q2b": {
+   "label": "Q2 FY27 results (HDFC Sky)",
+   "url": "https://hdfcsky.com/news/asian-paints-q2-profit-rises-7-5percent-raw-material-inflation-squeezes-margins"
+  },
+  "q2c": {
+   "label": "Q2 FY27 results (JM Financial)",
+   "url": "https://www.jmfinancialservices.in/market-news-and-insights/1741263"
+  },
+  "fy": {
+   "label": "FY26 results (Groww)",
+   "url": "https://groww.in/blog/asian-paints-q4-fy26-results"
+  },
+  "ceo": {
+   "label": "Amit Syngle on Q2 and the road ahead (Business Today TV)",
+   "url": "https://www.businesstoday.in/bt-tv/market-today/video/asian-paints-q2-fy27-revenue-growth-margin-and-the-road-ahead-exclusive-with-amit-syngle-564719-2026-10-30"
+  },
+  "comp": {
+   "label": "Competition still brutal: Syngle (Business Today TV)",
+   "url": "https://www.businesstoday.in/bt-tv/whats-hot/video/asian-paints-exclusive-b2b-growth-to-outpace-market-competition-still-brutal-546316-2026-07-30"
+  },
+  "hr": {
+   "label": "Wikipedia (with citations)",
+   "url": "https://en.wikipedia.org/wiki/Asian_Paints"
+  }
+ },
+ "tiles": [
+  {
+   "v": 35584,
+   "fmt": "cr",
+   "label": "Revenue FY26",
+   "sub": "Year to Mar 2026 · +5.1%",
+   "term": "Revenue"
+  },
+  {
+   "v": 4325,
+   "fmt": "cr",
+   "label": "Net profit FY26",
+   "sub": "Year to Mar 2026 · +17.9%",
+   "term": "Net profit"
+  },
+  {
+   "v": 1068,
+   "fmt": "cr",
+   "label": "Net profit Q2 FY27",
+   "sub": "Jul–Sep 2026 · +7.5%",
+   "term": "Net profit"
+  }
+ ],
+ "kpis": [
+  {
+   "v": "₹9,954 cr",
+   "k": "Net sales Q2 FY27",
+   "s": "+16.9%"
+  },
+  {
+   "v": "₹1,068 cr",
+   "k": "Net profit Q2 FY27",
+   "s": "+7.5%"
+  },
+  {
+   "v": "6.4%",
+   "k": "Decorative volume growth",
+   "s": "India, Q2 FY27"
+  },
+  {
+   "v": "₹5.75",
+   "k": "Interim dividend",
+   "s": "per share, Q2 FY27"
+  }
+ ],
+ "brief": [
+  {
+   "t": "Asian Paints was started in Mumbai in 1942 by four friends and has led India's paint market since 1967.",
+   "s": [
+    "hr"
+   ]
+  },
+  {
+   "t": "Amit Syngle is MD & CEO.",
+   "s": [
+    "ceo",
+    "comp"
+   ]
+  },
+  {
+   "t": "Q2 FY27 net sales rose 16.9% to ₹9,954 crore, but profit rose only 7.5% to ₹1,068 crore as raw materials got costlier.",
+   "s": [
+    "q2",
+    "q2b"
+   ]
+  },
+  {
+   "t": "Competition is tough because large new players have entered. Syngle called price pressure hard to ease in FY27.",
+   "s": [
+    "comp"
+   ]
+  },
+  {
+   "t": "FY26 revenue was ₹35,584 crore and profit ₹4,325 crore.",
+   "s": [
+    "fy"
+   ]
+  }
+ ],
+ "timeline": [
+  {
+   "y": "1942",
+   "t": "Four friends start the company in Mumbai.",
+   "s": [
+    "hr"
+   ]
+  },
+  {
+   "y": "1967",
+   "t": "Becomes India's leading paint maker.",
+   "s": [
+    "hr"
+   ]
+  },
+  {
+   "y": "1978",
+   "t": "Opens its first overseas business, in Fiji.",
+   "s": [
+    "hr"
+   ]
+  },
+  {
+   "y": "2020",
+   "t": "Launches Beautiful Homes design service.",
+   "s": [
+    "hr"
+   ]
+  },
+  {
+   "y": "Oct 2026",
+   "t": "Q2 FY27 net sales grow 16.9%.",
+   "s": [
+    "q2",
+    "q2b"
+   ]
+  }
+ ],
+ "model": {
+  "how": "Asian Paints makes paints, waterproofing and home décor products and sells mainly through dealers with tinting machines. It earns by supplying dealers often and quickly, offering paint for every budget and adding services for homes.",
+  "flow": [
+   "Buys pigments, resins and crude-linked materials",
+   "Makes paints and waterproofing products",
+   "Supplies dealers with tinting machines",
+   "Profit after costs, discounts and tax"
+  ],
+  "facts": [
+   {
+    "k": "Industrial coatings growth Q2 FY27",
+    "v": "+31.8%",
+    "s": [
+     "q2b"
+    ]
+   },
+   {
+    "k": "EBITDA margin target FY27",
+    "v": "18–20%",
+    "term": "EBITDA margin",
+    "s": [
+     "ceo"
+    ]
+   }
+  ]
+ },
+ "industry": {
+  "regulator": "BIS standards for products; SEBI for the listed company",
+  "points": [
+   "Costs depend on crude oil: when it rises, margins get squeezed and prices go up.",
+   "Contractors, painters and carpenters strongly influence which brand is bought.",
+   "The company raised prices in 2026 to cover costlier raw materials."
+  ],
+  "s": [
+   "q2",
+   "q2b"
+  ]
+ },
+ "people": [
+  {
+   "ini": "AS",
+   "name": "Amit Syngle",
+   "role": "MD & CEO",
+   "since": "",
+   "note": "Leads the company through a period of strong new competition.",
+   "s": [
+    "ceo",
+    "comp"
+   ]
+  },
+  {
+   "ini": "MC",
+   "name": "Manish Choksi",
+   "role": "Vice Chairman",
+   "since": "",
+   "note": "From one of the founding families.",
+   "s": [
+    "hr"
+   ]
+  }
+ ],
+ "people_changes": [],
+ "numbers": {
+  "fy": "FY 2025-26 (year to 31 Mar 2026, consolidated)",
+  "rows": [
+   {
+    "k": "Revenue FY26",
+    "v": "₹35,584 cr (+5.1%)",
+    "term": "Revenue",
+    "s": [
+     "fy"
+    ]
+   },
+   {
+    "k": "Net profit FY26",
+    "v": "₹4,325 cr (+17.9%)",
+    "term": "Net profit",
+    "s": [
+     "fy"
+    ]
+   },
+   {
+    "k": "Net sales Q2 FY27",
+    "v": "₹9,954 cr (+16.9%)",
+    "term": "Revenue",
+    "s": [
+     "q2",
+     "q2b"
+    ]
+   },
+   {
+    "k": "Net profit Q2 FY27",
+    "v": "₹1,068 cr (+7.5%)",
+    "term": "Net profit",
+    "s": [
+     "q2",
+     "q2b"
+    ]
+   }
+  ],
+  "latest": {
+   "label": "Latest quarter: Q2 FY27 (Jul–Sep 2026, consolidated)",
+   "points": [
+    {
+     "t": "Net sales rose 16.9% to ₹9,954 crore; profit rose 7.5% to ₹1,068 crore.",
+     "s": [
+      "q2",
+      "q2b"
+     ],
+     "term": "Net profit"
+    },
+    {
+     "t": "India decorative paint volumes grew 6.4%.",
+     "s": [
+      "q2c"
+     ],
+     "term": "Volume growth"
+    },
+    {
+     "t": "Raw material inflation squeezed margins.",
+     "s": [
+      "q2",
+      "q2b"
+     ],
+     "term": "Input costs"
+    }
+   ]
+  },
+  "say": "Asian Paints grew sales about 17% last quarter, but profit only 7.5%, because raw materials became costlier."
+ },
+ "rivals": {
+  "metric": "Main competitors",
+  "names": [
+   "Berger Paints",
+   "Kansai Nerolac",
+   "Birla Opus (Grasim)",
+   "JSW Paints",
+   "Indigo Paints"
+  ],
+  "note": "Birla Opus is the big new rival that has increased competition for dealers."
+ },
+ "network": {
+  "rows": [
+   {
+    "k": "Permanent staff (2025)",
+    "v": "11,111"
+   },
+   {
+    "k": "Market leader since",
+    "v": "1967"
+   },
+   {
+    "k": "Head office",
+    "v": "Mumbai"
+   }
+  ],
+  "local": "Paint demand in Punjab rises before Diwali and the wedding season. Sales roles look after dealers, painters and contractors.",
+  "s": [
+   "hr"
+  ]
+ },
+ "employer": {
+  "rows": [
+   {
+    "k": "Permanent employees (2025)",
+    "v": "11,111"
+   },
+   {
+    "k": "Contract workers (2025)",
+    "v": "22,490"
+   }
+  ],
+  "note": "From Wikipedia, which cites the company's report."
+ },
+ "csr": {
+  "t": "We have not yet confirmed this company's CSR projects with two trusted sources, so we have left them out. Read the CSR section of its latest annual report before your interview.",
+  "s": []
+ },
+ "swot": {
+  "s": [
+   {
+    "t": "Market leader since 1967 with a very large dealer network",
+    "s": [
+     "hr"
+    ]
+   },
+   {
+    "t": "Sales growth of 16.9% in Q2 FY27",
+    "s": [
+     "q2"
+    ]
+   }
+  ],
+  "w": [
+   {
+    "t": "Profit grew much slower than sales",
+    "s": [
+     "q2",
+     "q2b"
+    ]
+   },
+   {
+    "t": "Home décor has grown slower than hoped",
+    "s": [
+     "comp"
+    ]
+   }
+  ],
+  "o": [
+   {
+    "t": "Industrial coatings up 31.8%",
+    "s": [
+     "q2b"
+    ]
+   },
+   {
+    "t": "Waterproofing and services",
+    "s": [
+     "comp"
+    ]
+   }
+  ],
+  "t": [
+   {
+    "t": "Birla Opus and other new rivals",
+    "s": [
+     "comp"
+    ]
+   },
+   {
+    "t": "Crude oil and raw material prices",
+    "s": [
+     "q2b"
+    ]
+   }
+  ]
+ },
+ "bcg": null,
+ "bcg_note": "A BCG matrix needs market-share data for each category, which is not published in one official place, so we don't plot one. In interviews, discuss which category is growing fastest and why.",
+ "frameworks": {
+  "porter": [
+   {
+    "k": "Rivalry",
+    "v": "High. Old leaders and well-funded new players fight for dealers."
+   },
+   {
+    "k": "New entrants",
+    "v": "Medium-high. Big groups have entered paints in recent years."
+   },
+   {
+    "k": "Substitutes",
+    "v": "Medium. Wallpapers, tiles and unbranded products."
+   },
+   {
+    "k": "Buyer power",
+    "v": "Medium. Dealers, painters and carpenters influence the choice."
+   },
+   {
+    "k": "Supplier power",
+    "v": "Medium. Many raw materials are linked to crude oil."
+   }
+  ],
+  "pestle": [
+   {
+    "k": "Political",
+    "v": "Housing schemes and import duties affect demand and cost."
+   },
+   {
+    "k": "Economic",
+    "v": "Home building, repainting and crude oil prices drive results."
+   },
+   {
+    "k": "Social",
+    "v": "People spend more on home décor, especially before festivals and weddings."
+   },
+   {
+    "k": "Technological",
+    "v": "Tinting machines, colour apps and waterproofing products."
+   },
+   {
+    "k": "Legal",
+    "v": "Product safety and competition rules."
+   },
+   {
+    "k": "Environmental",
+    "v": "Low-VOC, water-based and safer products are growing."
+   }
+  ],
+  "fourp": [
+   {
+    "k": "Product",
+    "v": "Ranges from economy to luxury, plus waterproofing and services."
+   },
+   {
+    "k": "Price",
+    "v": "Different price points; prices change when raw materials move."
+   },
+   {
+    "k": "Place",
+    "v": "Dealers, hardware shops, projects and online."
+   },
+   {
+    "k": "Promotion",
+    "v": "TV, festivals, painter and carpenter loyalty programmes."
+   }
+  ],
+  "ansoff": [
+   {
+    "k": "Market penetration",
+    "v": "More dealers and more repainting."
+   },
+   {
+    "k": "Market development",
+    "v": "Small towns and exports."
+   },
+   {
+    "k": "Product development",
+    "v": "Waterproofing, premium and quick-dry products."
+   },
+   {
+    "k": "Diversification",
+    "v": "Home décor and related services."
+   }
+  ],
+  "note": "Framework views are analysis built from the verified facts on this page, not company statements."
+ },
+ "glossary": {
+  "FMCG": "Fast-Moving Consumer Goods: everyday products like soap, tea, biscuits, sold quickly at low prices.",
+  "Net profit": "What is left after all costs and taxes. The company's final earnings.",
+  "EBITDA margin": "Operating profit before interest, tax and depreciation, as a % of sales. Shows how efficiently the core business runs.",
+  "Underlying sales growth": "Sales growth after removing one-off effects (like acquisitions or tax changes). Shows real demand.",
+  "Underlying volume growth": "Growth in the number of units sold, not just higher prices. The best sign of real consumer demand.",
+  "Distribution reach": "How many shops and outlets stock the company's products.",
+  "General trade": "Small neighbourhood kirana shops, the backbone of FMCG sales in India.",
+  "Modern trade": "Supermarkets and organised retail chains like DMart or Reliance Smart.",
+  "Quick commerce": "10–30 minute delivery apps like Blinkit, Zepto and Swiggy Instamart.",
+  "Premiumisation": "Consumers moving to higher-priced, better products, which raises profit per unit.",
+  "Brand equity": "The value a brand adds because people know, trust and prefer it.",
+  "Demerger": "Separating one business into a new, independent company.",
+  "Segment": "A separate business line reported on its own in the company's results.",
+  "Attrition": "The % of employees who leave in a year. Also called employee turnover.",
+  "Dividend": "Part of the profit paid to shareholders, per share.",
+  "BRSR": "Business Responsibility and Sustainability Report: an official yearly report on people, environment and governance that big listed companies must publish.",
+  "Revenue": "Total money earned from the business in a period, before costs.",
+  "Consolidated": "Figures for the company together with its subsidiaries. 'Standalone' means the parent company alone.",
+  "Market share": "A company's sales as a % of the total sales of its industry.",
+  "Exceptional items": "One-time gains or costs, like selling a business. Remove them to see how the normal business is doing.",
+  "Volume growth": "Growth in the number of units sold, not just higher prices. The best sign of real demand.",
+  "Input costs": "What the company pays for raw materials, packing and fuel. When these rise faster than prices, margins fall."
+ },
+ "roles": {
+  "Finance": {
+   "measured": [
+    "Accuracy of monthly closing",
+    "Cost savings found",
+    "Quality of business analysis"
+   ],
+   "skills": [
+    "Excel and financial modelling",
+    "Reading a P&L",
+    "Costing and margin analysis"
+   ],
+   "tip": "Know revenue, profit and margin, and why volume growth matters more than price growth.",
+   "kv": [
+    {
+     "k": "Net sales Q2 FY27",
+     "v": "₹9,954 cr",
+     "term": "Revenue"
+    },
+    {
+     "k": "Net profit Q2 FY27",
+     "v": "₹1,068 cr",
+     "term": "Net profit"
+    },
+    {
+     "k": "Decorative volume growth",
+     "v": "6.4%",
+     "term": "Volume growth"
+    },
+    {
+     "k": "Interim dividend",
+     "v": "₹5.75",
+     "term": "Dividend"
+    }
+   ]
+  },
+  "Marketing": {
+   "measured": [
+    "Market share and brand growth",
+    "Campaign results",
+    "New product success"
+   ],
+   "skills": [
+    "Consumer insight",
+    "Brand positioning",
+    "Digital and quick-commerce marketing"
+   ],
+   "tip": "Pick one brand you use, know its target customer, and suggest one idea to grow it.",
+   "kv": [
+    {
+     "k": "Net sales Q2 FY27",
+     "v": "₹9,954 cr",
+     "term": "Revenue"
+    },
+    {
+     "k": "Net profit Q2 FY27",
+     "v": "₹1,068 cr",
+     "term": "Net profit"
+    },
+    {
+     "k": "Decorative volume growth",
+     "v": "6.4%",
+     "term": "Volume growth"
+    },
+    {
+     "k": "Interim dividend",
+     "v": "₹5.75",
+     "term": "Dividend"
+    }
+   ]
+  },
+  "HR": {
+   "measured": [
+    "Hiring quality and speed",
+    "Retention of key talent",
+    "Engagement scores"
+   ],
+   "skills": [
+    "Talent acquisition",
+    "Performance management",
+    "HR analytics"
+   ],
+   "tip": "FMCG companies value leadership and frontline sales talent. Talk about building capability in sales teams.",
+   "kv": [
+    {
+     "k": "Net sales Q2 FY27",
+     "v": "₹9,954 cr",
+     "term": "Revenue"
+    },
+    {
+     "k": "Leader",
+     "v": "Amit Syngle"
+    },
+    {
+     "k": "HQ",
+     "v": "Mumbai"
+    },
+    {
+     "k": "Sector",
+     "v": "Paints"
+    }
+   ]
+  },
+  "Sales": {
+   "measured": [
+    "Secondary sales and distribution reach",
+    "New outlets added",
+    "Collections and stock levels"
+   ],
+   "skills": [
+    "Distributor management",
+    "Retail negotiation",
+    "Data-based beat planning"
+   ],
+   "tip": "Expect 'How will you increase sales in a town where our brand is weak?' Talk about outlets, displays and schemes.",
+   "kv": [
+    {
+     "k": "Net sales Q2 FY27",
+     "v": "₹9,954 cr",
+     "term": "Revenue"
+    },
+    {
+     "k": "Leader",
+     "v": "Amit Syngle"
+    },
+    {
+     "k": "HQ",
+     "v": "Mumbai"
+    },
+    {
+     "k": "Sector",
+     "v": "Paints"
+    }
+   ]
+  },
+  "Operations": {
+   "measured": [
+    "On-time, in-full delivery",
+    "Inventory days",
+    "Cost per unit"
+   ],
+   "skills": [
+    "Supply chain basics",
+    "Excel",
+    "Process improvement"
+   ],
+   "tip": "Talk about reducing stock-outs and wastage across many small shops.",
+   "kv": [
+    {
+     "k": "Net sales Q2 FY27",
+     "v": "₹9,954 cr",
+     "term": "Revenue"
+    },
+    {
+     "k": "Leader",
+     "v": "Amit Syngle"
+    },
+    {
+     "k": "HQ",
+     "v": "Mumbai"
+    },
+    {
+     "k": "Sector",
+     "v": "Paints"
+    }
+   ]
+  },
+  "Other": {
+   "measured": [
+    "Depends on the role"
+   ],
+   "skills": [
+    "Business basics",
+    "Communication",
+    "Excel"
+   ],
+   "tip": "Pick a role above to see role-specific preparation.",
+   "kv": [
+    {
+     "k": "Net sales Q2 FY27",
+     "v": "₹9,954 cr",
+     "term": "Revenue"
+    },
+    {
+     "k": "Leader",
+     "v": "Amit Syngle"
+    },
+    {
+     "k": "HQ",
+     "v": "Mumbai"
+    },
+    {
+     "k": "Sector",
+     "v": "Paints"
+    }
+   ]
+  }
+ },
+ "interview": {
+  "steps_label": "Commonly reported by students for campus hiring. Not published officially, so confirm with your placement cell.",
+  "steps": [
+   {
+    "t": "Online test",
+    "d": "Aptitude, reasoning and English"
+   },
+   {
+    "t": "Group discussion",
+    "d": "For some roles, such as management trainee"
+   },
+   {
+    "t": "Personal interview",
+    "d": "Role knowledge, the company and HR questions"
+   }
+  ],
+  "questions": {
+   "Finance": [
+    {
+     "q": "Sales grew 16.9% but profit 7.5%. Explain.",
+     "a": "Raw materials became costlier and competition limits price hikes, so margins fell even though sales were strong."
+    },
+    {
+     "q": "Why is crude oil important to a paint company?",
+     "a": "Many solvents and resins are made from crude oil. When crude rises, cost rises after some time."
+    }
+   ],
+   "Marketing": [
+    {
+     "q": "A new rival offers dealers a bigger discount. What would you do?",
+     "a": "Do not only match the discount. Give faster delivery, more painter leads, better displays and demand from customers."
+    },
+    {
+     "q": "How would you promote paint to young renters?",
+     "a": "Offer quick single-wall makeovers, small packs, stencils and easy online booking of painters."
+    }
+   ],
+   "HR": [
+    {
+     "q": "How would you train thousands of painters or carpenters who are not employees?",
+     "a": "Short local-language workshops, video demos, certificates and loyalty points they can earn for using the product well."
+    }
+   ],
+   "Sales": [
+    {
+     "q": "How would you win a dealer who stocks only a rival brand?",
+     "a": "Learn what he sells, offer a small first order, quick delivery, a display and contractor meets to bring customers to him."
+    }
+   ],
+   "Operations": [
+    {
+     "q": "Why is stock planning hard in this business?",
+     "a": "Many shades, packs and seasons. Use past sales by dealer, tinting at the shop and depots close to demand."
+    }
+   ],
+   "Other": [
+    {
+     "q": "Who really chooses the brand: the home owner or the contractor?",
+     "a": "Often the contractor for technical products and the owner for colour and finish, so the company must market to both."
+    }
+   ],
+   "common": [
+    {
+     "q": "Who leads Asian Paints?",
+     "a": "Amit Syngle is MD & CEO; Manish Choksi is Vice Chairman."
+    },
+    {
+     "q": "What recent news caught your attention?",
+     "a": "For example: Net sales rose 16.9% to ₹9,954 crore; profit rose 7.5% to ₹1,068 crore."
+    },
+    {
+     "q": "Why Asian Paints?",
+     "a": "Use the 'Why us?' draft and add your own reason."
+    }
+   ]
+  },
+  "why_us": "Asian Paints has led its market for almost 60 years and is now defending that place against strong new rivals. That makes it a great place to learn dealer management, supply chain and brand building. I want to bring energy and field discipline to [your role].",
+  "ask": [
+   "How has new competition changed the way you work with dealers?",
+   "How is quick commerce changing the way your sales teams work?",
+   "What does success look like for a new joiner in the first six months?"
+  ],
+  "gd": [
+   {
+    "t": "Will quick commerce kill the kirana store?",
+    "for": "City shoppers like 10-minute delivery and app offers.",
+    "against": "Kiranas know their customers, give credit and still serve most of small-town India."
+   },
+   {
+    "t": "Should food brands print bigger health warnings on packs?",
+    "for": "Clear labels help people make healthy choices.",
+    "against": "One label can mislead; portion size and habits matter more."
+   }
+  ],
+  "avoid": [
+   "Don't ignore Birla Opus; competition is the main topic in this industry.",
+   "Don't say profit grew as fast as sales in Q2 FY27.",
+   "Don't think it sells only wall paint; waterproofing, industrial coatings and décor matter too."
+  ],
+  "night": [
+   "MD & CEO: Amit Syngle",
+   "HQ: Mumbai · NSE: ASIANPAINT",
+   "Net sales Q2 FY27: ₹9,954 cr (+16.9%)",
+   "Net profit Q2 FY27: ₹1,068 cr (+7.5%)",
+   "Decorative volume growth: 6.4% (India, Q2 FY27)",
+   "Rivals: Berger Paints, Kansai Nerolac, Birla Opus (Grasim), JSW Paints",
+   "Read 2 headlines from the live news",
+   "Practise 'Why us?' in under 60 seconds",
+   "Keep 2 questions ready to ask them",
+   "Know your role's 3 key terms"
+  ]
+ },
+ "quiz": [
+  {
+   "q": "Who is MD & CEO?",
+   "o": [
+    "Manish Choksi",
+    "Amit Syngle",
+    "Kumar Mangalam Birla"
+   ],
+   "a": 1
+  },
+  {
+   "q": "Since when has it led India's paint market?",
+   "o": [
+    "1991",
+    "2010",
+    "1967"
+   ],
+   "a": 2
+  },
+  {
+   "q": "Net sales growth in Q2 FY27 was about:",
+   "o": [
+    "17%",
+    "7%",
+    "27%"
+   ],
+   "a": 0
+  },
+  {
+   "q": "Which is the big new paint rival?",
+   "o": [
+    "Tata Paints",
+    "Birla Opus",
+    "Reliance Colours"
+   ],
+   "a": 1
+  },
+  {
+   "q": "The company started in:",
+   "o": [
+    "1962",
+    "1982",
+    "1942"
+   ],
+   "a": 2
+  }
+ ],
+ "checked": "25 Dec 2026"
+}

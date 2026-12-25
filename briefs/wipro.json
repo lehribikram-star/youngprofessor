@@ -1,0 +1,905 @@
+{
+ "id": "wipro",
+ "name": "Wipro",
+ "short": "WP",
+ "color": "#341C53",
+ "line": "Bengaluru technology services and consulting company led by the Premji family",
+ "sector": "IT services",
+ "hq": "Bengaluru, Karnataka",
+ "listed": "NSE: WIPRO · BSE: 507685 · NYSE: WIT",
+ "website": "https://www.wipro.com",
+ "news_query": "Wipro",
+ "src": {
+  "q2": {
+   "label": "Q2 FY27 results (Business Today)",
+   "url": "https://www.businesstoday.in/markets/stocks/story/wipro-q2-profit-slips-slightly-yoy-to-rs-3201-crore-revenue-climbs-9-561842-2026-10-15"
+  },
+  "q2b": {
+   "label": "Q2 FY27 results (Free Press Journal)",
+   "url": "https://www.freepressjournal.in/business/wipro-reports-31997-crore-q2-net-income-operating-cash-flow-up-613"
+  },
+  "q2c": {
+   "label": "Shares jump after Q2; bookings (Free Press Journal)",
+   "url": "https://www.freepressjournal.in/business/wipro-stock-jumps-over-6-on-back-of-strong-q2-results"
+  },
+  "fy": {
+   "label": "FY26 results (Wipro, SEC filing)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1123799/000119312526161792/d92697dex991.htm"
+  },
+  "fyb": {
+   "label": "FY26 results and buyback (Angel One)",
+   "url": "https://www.angelone.in/news/stocks/wipro-fy26-earnings-results-revenue-at-rs-926-2-billion-net-profit-at-rs-132-billion"
+  },
+  "ceo": {
+   "label": "Srini Pallia appointed CEO & MD (Business Wire)",
+   "url": "https://www.businesswire.com/news/home/20240406297187/en"
+  },
+  "csr": {
+   "label": "CSR report FY26 (India CSR)",
+   "url": "https://indiacsr.in/wipro-csr-spending-report-fy-2025-26/"
+  },
+  "hr": {
+   "label": "IT hiring compared, Q2 FY27 (People Matters)",
+   "url": "https://www.peoplematters.in/news/business/indian-it-hiring-in-q2-hcltech-adds-6450-employees-as-wipro-loses-6716-52954"
+  },
+  "wiki": {
+   "label": "Wikipedia (with citations)",
+   "url": "https://en.wikipedia.org/wiki/Wipro"
+  }
+ },
+ "tiles": [
+  {
+   "v": 92624,
+   "fmt": "cr",
+   "label": "Revenue FY26",
+   "sub": "Year to Mar 2026 · +4.0%",
+   "term": "Revenue"
+  },
+  {
+   "v": 13200,
+   "fmt": "cr",
+   "label": "Net profit FY26",
+   "sub": "Year to Mar 2026 · +0.5%",
+   "term": "Net profit"
+  },
+  {
+   "v": 236328,
+   "fmt": "num",
+   "label": "Employees",
+   "sub": "30 September 2026",
+   "term": "Headcount"
+  }
+ ],
+ "kpis": [
+  {
+   "v": "₹24,753 cr",
+   "k": "Revenue Q2 FY27",
+   "s": "+9.1%"
+  },
+  {
+   "v": "₹3,201 cr",
+   "k": "Net profit Q2 FY27",
+   "s": "−1.4%"
+  },
+  {
+   "v": "16.5%",
+   "k": "IT operating margin",
+   "s": "Q2 FY27"
+  },
+  {
+   "v": "$7.8 bn",
+   "k": "Large deals FY26",
+   "s": "+45.4%"
+  }
+ ],
+ "brief": [
+  {
+   "t": "M. H. Hasham Premji started Wipro in 1945 as a vegetable-oil company. His son Azim Premji turned it into a technology company.",
+   "s": [
+    "wiki"
+   ]
+  },
+  {
+   "t": "Srini Pallia has been CEO & MD since April 2024; Rishad Premji is Executive Chairman.",
+   "s": [
+    "ceo",
+    "wiki"
+   ]
+  },
+  {
+   "t": "Q2 FY27 revenue rose 9.1% in rupees to ₹24,753 crore, but profit slipped 1.4% to ₹3,201 crore.",
+   "s": [
+    "q2",
+    "q2c"
+   ]
+  },
+  {
+   "t": "In dollars, IT services revenue grew only 0.3% over last year.",
+   "s": [
+    "q2b"
+   ]
+  },
+  {
+   "t": "FY26 large deals jumped 45%, and it announced a ₹15,000 crore share buyback.",
+   "s": [
+    "fy",
+    "fyb"
+   ]
+  }
+ ],
+ "timeline": [
+  {
+   "y": "1945",
+   "t": "Hasham Premji starts the company on 29 December.",
+   "s": [
+    "wiki"
+   ]
+  },
+  {
+   "y": "1966",
+   "t": "Azim Premji takes charge at the age of 21.",
+   "s": [
+    "wiki"
+   ]
+  },
+  {
+   "y": "1981",
+   "t": "Builds one of India's early minicomputers.",
+   "s": [
+    "wiki"
+   ]
+  },
+  {
+   "y": "Apr 2024",
+   "t": "Srini Pallia becomes CEO & MD.",
+   "s": [
+    "ceo"
+   ]
+  },
+  {
+   "y": "Apr 2026",
+   "t": "Announces a ₹15,000 crore buyback.",
+   "s": [
+    "fy",
+    "fyb"
+   ]
+  },
+  {
+   "y": "Oct 2026",
+   "t": "Q2 FY27 profit slips 1.4%.",
+   "s": [
+    "q2"
+   ]
+  }
+ ],
+ "model": {
+  "how": "Wipro offers technology services, consulting, cloud, AI and business-process work to companies around the world. It earns fees by project, team or result. Its challenge is to turn large deals into faster growth.",
+  "flow": [
+   "Wins technology and consulting work",
+   "Teams in India and abroad deliver it",
+   "Earns fees, mostly in dollars",
+   "Profit after salaries and technology costs"
+  ],
+  "facts": [
+   {
+    "k": "Total bookings Q2 FY27",
+    "v": "about $2.6 bn",
+    "term": "TCV",
+    "s": [
+     "q2c"
+    ]
+   },
+   {
+    "k": "Attrition FY26",
+    "v": "13.8%",
+    "term": "Attrition",
+    "s": [
+     "fy",
+     "fyb"
+    ]
+   }
+  ]
+ },
+ "industry": {
+  "regulator": "No single regulator; MeitY (IT and data rules), data-protection law, and SEBI for the listed company",
+  "points": [
+   "Generative AI is the big change: clients want faster work at a lower price, but also new AI projects.",
+   "Growth in constant currency has been slow, so rupee growth can look better than the real picture.",
+   "Wipro expects its next-quarter IT revenue to change between about −1.5% and +0.5%, so growth is still weak."
+  ],
+  "s": [
+   "q2",
+   "q2c"
+  ]
+ },
+ "people": [
+  {
+   "ini": "SP",
+   "name": "Srini Pallia",
+   "role": "CEO & MD",
+   "since": "since Apr 2024",
+   "note": "With Wipro for over three decades.",
+   "s": [
+    "ceo"
+   ]
+  },
+  {
+   "ini": "RP",
+   "name": "Rishad Premji",
+   "role": "Executive Chairman",
+   "since": "",
+   "note": "Son of Azim Premji.",
+   "s": [
+    "ceo",
+    "wiki"
+   ]
+  }
+ ],
+ "people_changes": [],
+ "numbers": {
+  "fy": "FY 2025-26 (year to 31 Mar 2026, consolidated)",
+  "rows": [
+   {
+    "k": "Revenue FY26",
+    "v": "₹92,624 cr (+4.0%)",
+    "term": "Revenue",
+    "s": [
+     "fy",
+     "fyb"
+    ]
+   },
+   {
+    "k": "Net profit FY26",
+    "v": "₹13,200 cr (+0.5%)",
+    "term": "Net profit",
+    "s": [
+     "fy",
+     "fyb"
+    ]
+   },
+   {
+    "k": "IT services revenue FY26",
+    "v": "$10.48 bn (−0.3%)",
+    "term": "Constant currency",
+    "s": [
+     "fy"
+    ]
+   },
+   {
+    "k": "Revenue Q2 FY27",
+    "v": "₹24,753 cr (+9.1%)",
+    "term": "Revenue",
+    "s": [
+     "q2",
+     "q2c"
+    ]
+   },
+   {
+    "k": "Net profit Q2 FY27",
+    "v": "₹3,201 cr (−1.4%)",
+    "term": "Net profit",
+    "s": [
+     "q2",
+     "q2c"
+    ]
+   }
+  ],
+  "latest": {
+   "label": "Latest quarter: Q2 FY27 (Jul–Sep 2026, consolidated)",
+   "points": [
+    {
+     "t": "Revenue rose 9.1% to ₹24,753 crore; profit slipped 1.4% to ₹3,201 crore.",
+     "s": [
+      "q2",
+      "q2c"
+     ],
+     "term": "Net profit"
+    },
+    {
+     "t": "IT services margin was 16.5%.",
+     "s": [
+      "q2"
+     ],
+     "term": "Operating margin"
+    },
+    {
+     "t": "Large deals fell to $674 million from $1.6 billion in the previous quarter.",
+     "s": [
+      "q2c"
+     ],
+     "term": "TCV"
+    }
+   ]
+  },
+  "say": "Wipro's revenue grew 9% in rupees last quarter but hardly at all in dollars, so its main task is to bring back real growth."
+ },
+ "rivals": {
+  "metric": "Main competitors",
+  "names": [
+   "TCS",
+   "Infosys",
+   "HCLTech",
+   "Cognizant",
+   "Tech Mahindra"
+  ],
+  "note": "HCLTech has moved ahead of Wipro in revenue among Indian IT firms."
+ },
+ "network": {
+  "rows": [
+   {
+    "k": "Employees (Sep 2026)",
+    "v": "2,36,328"
+   },
+   {
+    "k": "Large deals FY26",
+    "v": "$7.8 bn"
+   },
+   {
+    "k": "Head office",
+    "v": "Bengaluru"
+   }
+  ],
+  "local": "Wipro hires across India, including Delhi-NCR. Business-process and analyst roles are open to Management Students.",
+  "s": [
+   "hr",
+   "fy"
+  ]
+ },
+ "employer": {
+  "rows": [
+   {
+    "k": "Employees (Sep 2026)",
+    "v": "2,36,328"
+   },
+   {
+    "k": "Voluntary attrition",
+    "v": "13.8%"
+   },
+   {
+    "k": "Change in Q2 FY27",
+    "v": "−6,716"
+   }
+  ],
+  "note": "From Q2 FY27 results, as compared by People Matters."
+ },
+ "csr": {
+  "t": "Wipro spent ₹227.4 crore on CSR in FY26, well above its adjusted requirement of ₹130.4 crore. Education, health and ecology are its focus.",
+  "s": [
+   "csr"
+  ]
+ },
+ "swot": {
+  "s": [
+   {
+    "t": "Respected name with strong values",
+    "s": [
+     "wiki",
+     "csr"
+    ]
+   },
+   {
+    "t": "Large deals up 45% in FY26",
+    "s": [
+     "fy",
+     "fyb"
+    ]
+   }
+  ],
+  "w": [
+   {
+    "t": "Very slow growth in dollars",
+    "s": [
+     "fy",
+     "q2b"
+    ]
+   },
+   {
+    "t": "Profit slipped in Q2 FY27",
+    "s": [
+     "q2"
+    ]
+   }
+  ],
+  "o": [
+   {
+    "t": "AI and consulting-led deals",
+    "s": [
+     "fyb"
+    ]
+   },
+   {
+    "t": "Turning signed deals into revenue",
+    "s": [
+     "fy"
+    ]
+   }
+  ],
+  "t": [
+   {
+    "t": "Bigger rivals and price pressure",
+    "s": [
+     "q2c"
+    ]
+   },
+   {
+    "t": "Weak client spending",
+    "s": [
+     "q2c"
+    ]
+   }
+  ]
+ },
+ "bcg": null,
+ "bcg_note": "A BCG matrix needs share and growth for each service line from one official source, so we don't plot one. In interviews, compare AI work, cloud, consulting and older maintenance work.",
+ "frameworks": {
+  "porter": [
+   {
+    "k": "Rivalry",
+    "v": "Very high. Indian and global IT firms bid for the same contracts."
+   },
+   {
+    "k": "New entrants",
+    "v": "Medium. Starting is easy, but winning large global clients is hard."
+   },
+   {
+    "k": "Substitutes",
+    "v": "Rising. Clients' own centres in India and AI tools."
+   },
+   {
+    "k": "Buyer power",
+    "v": "High. Big clients negotiate hard on price."
+   },
+   {
+    "k": "Supplier power",
+    "v": "Medium. Skilled people and cloud partners matter most."
+   }
+  ],
+  "pestle": [
+   {
+    "k": "Political",
+    "v": "US visa and trade rules."
+   },
+   {
+    "k": "Economic",
+    "v": "Client budgets fall when the US or Europe slows."
+   },
+   {
+    "k": "Social",
+    "v": "Demand for new skills and flexible work."
+   },
+   {
+    "k": "Technological",
+    "v": "Generative AI, cloud and cyber security."
+   },
+   {
+    "k": "Legal",
+    "v": "Data privacy, contracts and AI rules."
+   },
+   {
+    "k": "Environmental",
+    "v": "Green data centres and net-zero targets."
+   }
+  ],
+  "fourp": [
+   {
+    "k": "Product",
+    "v": "Software services, cloud, AI, consulting, engineering and platforms."
+   },
+   {
+    "k": "Price",
+    "v": "Per person, fixed price or outcome-based."
+   },
+   {
+    "k": "Place",
+    "v": "Delivery centres in India and offices near clients."
+   },
+   {
+    "k": "Promotion",
+    "v": "Client events, analyst ratings and case studies."
+   }
+  ],
+  "ansoff": [
+   {
+    "k": "Market penetration",
+    "v": "More work from current clients."
+   },
+   {
+    "k": "Market development",
+    "v": "New countries and mid-size clients."
+   },
+   {
+    "k": "Product development",
+    "v": "AI services and platforms."
+   },
+   {
+    "k": "Diversification",
+    "v": "Data centres, chips or software products."
+   }
+  ],
+  "note": "Framework views are analysis built from the verified facts on this page, not company statements."
+ },
+ "glossary": {
+  "Revenue": "Total money earned from the business in a period, before costs.",
+  "Net profit": "What is left after all costs and taxes. The company's final earnings.",
+  "Consolidated": "Figures for the company together with its subsidiaries. 'Standalone' means the parent company alone.",
+  "EBITDA margin": "Operating profit before interest, tax and depreciation, as a % of sales. Shows how efficiently the core business runs.",
+  "Market share": "A company's sales as a % of the total sales of its industry.",
+  "Dividend": "Part of the profit paid to shareholders, per share.",
+  "Exceptional items": "One-time gains or costs, like selling a business. Remove them to see how the normal business is doing.",
+  "Attrition": "The % of employees who leave in a year. Also called employee turnover.",
+  "Volume growth": "Growth in the number of units sold, not just higher prices. The best sign of real demand.",
+  "Input costs": "What the company pays for raw materials, packing and fuel. When these rise faster than prices, margins fall.",
+  "Demerger": "Separating one business into a new, independent company.",
+  "BRSR": "Business Responsibility and Sustainability Report: an official yearly report on people, environment and governance that big listed companies must publish.",
+  "TCV": "Total Contract Value: the full value of deals signed in a period. It shows future work.",
+  "Constant currency": "Growth after removing the effect of exchange rates. It shows the real growth.",
+  "Operating margin": "Operating profit as a % of revenue. In IT, mainly decided by salaries, utilisation and pricing.",
+  "Utilisation": "The % of employees working on client projects at a time.",
+  "Bench": "Employees who are waiting for a project.",
+  "Guidance": "The company's own estimate of its growth for the coming quarter or year.",
+  "Headcount": "The total number of employees.",
+  "BFSI": "Banking, Financial Services and Insurance, the biggest client group for Indian IT.",
+  "GCC": "Global Capability Centre: an office a foreign company opens in India to do its own technology and business work.",
+  "Offshoring": "Doing a client's work from another country, such as India, at a lower cost.",
+  "Generative AI": "AI that creates text, code or images. It speeds up work and changes how IT projects are priced.",
+  "Buyback": "When a company buys its own shares from shareholders, returning cash to them."
+ },
+ "roles": {
+  "Finance": {
+   "measured": [
+    "Project margin",
+    "Billing on time",
+    "Forecast accuracy"
+   ],
+   "skills": [
+    "Excel",
+    "Revenue and margin analysis",
+    "Foreign-exchange basics"
+   ],
+   "tip": "Know revenue, margin and why constant-currency growth matters.",
+   "kv": [
+    {
+     "k": "Revenue Q2 FY27",
+     "v": "₹24,753 cr",
+     "term": "Revenue"
+    },
+    {
+     "k": "Net profit Q2 FY27",
+     "v": "₹3,201 cr",
+     "term": "Net profit"
+    },
+    {
+     "k": "IT operating margin",
+     "v": "16.5%",
+     "term": "Operating margin"
+    },
+    {
+     "k": "Large deals FY26",
+     "v": "$7.8 bn",
+     "term": "TCV"
+    }
+   ]
+  },
+  "Marketing": {
+   "measured": [
+    "Qualified leads",
+    "Win support",
+    "Brand visibility"
+   ],
+   "skills": [
+    "B2B marketing",
+    "Content writing",
+    "Research"
+   ],
+   "tip": "Learn how business-to-business marketing differs from selling to consumers.",
+   "kv": [
+    {
+     "k": "Revenue Q2 FY27",
+     "v": "₹24,753 cr",
+     "term": "Revenue"
+    },
+    {
+     "k": "Net profit Q2 FY27",
+     "v": "₹3,201 cr",
+     "term": "Net profit"
+    },
+    {
+     "k": "IT operating margin",
+     "v": "16.5%",
+     "term": "Operating margin"
+    },
+    {
+     "k": "Large deals FY26",
+     "v": "$7.8 bn",
+     "term": "TCV"
+    }
+   ]
+  },
+  "HR": {
+   "measured": [
+    "Time to hire",
+    "Attrition",
+    "Training completion"
+   ],
+   "skills": [
+    "Talent acquisition",
+    "HR analytics",
+    "Learning platforms"
+   ],
+   "tip": "Know headcount and attrition, and talk about re-skilling people for AI.",
+   "kv": [
+    {
+     "k": "Revenue Q2 FY27",
+     "v": "₹24,753 cr",
+     "term": "Revenue"
+    },
+    {
+     "k": "Leader",
+     "v": "Srini Pallia"
+    },
+    {
+     "k": "HQ",
+     "v": "Bengaluru"
+    },
+    {
+     "k": "Sector",
+     "v": "IT services"
+    }
+   ]
+  },
+  "Sales": {
+   "measured": [
+    "Deals won",
+    "Revenue per account",
+    "Pipeline"
+   ],
+   "skills": [
+    "Proposal writing",
+    "Presentation",
+    "Negotiation"
+   ],
+   "tip": "Non-tech graduates often start in pre-sales, inside sales or bid support. Know what an RFP is.",
+   "kv": [
+    {
+     "k": "Revenue Q2 FY27",
+     "v": "₹24,753 cr",
+     "term": "Revenue"
+    },
+    {
+     "k": "Leader",
+     "v": "Srini Pallia"
+    },
+    {
+     "k": "HQ",
+     "v": "Bengaluru"
+    },
+    {
+     "k": "Sector",
+     "v": "IT services"
+    }
+   ]
+  },
+  "Operations": {
+   "measured": [
+    "Service-level targets",
+    "Process accuracy",
+    "Automation savings"
+   ],
+   "skills": [
+    "Process mapping",
+    "Excel or Power BI",
+    "Project coordination"
+   ],
+   "tip": "Business-process, PMO and analyst roles suit Management Students. Give one process you improved.",
+   "kv": [
+    {
+     "k": "Revenue Q2 FY27",
+     "v": "₹24,753 cr",
+     "term": "Revenue"
+    },
+    {
+     "k": "Leader",
+     "v": "Srini Pallia"
+    },
+    {
+     "k": "HQ",
+     "v": "Bengaluru"
+    },
+    {
+     "k": "Sector",
+     "v": "IT services"
+    }
+   ]
+  },
+  "Other": {
+   "measured": [
+    "Depends on the role"
+   ],
+   "skills": [
+    "Business basics",
+    "Communication",
+    "Excel"
+   ],
+   "tip": "Pick a role above to see role-specific preparation.",
+   "kv": [
+    {
+     "k": "Revenue Q2 FY27",
+     "v": "₹24,753 cr",
+     "term": "Revenue"
+    },
+    {
+     "k": "Leader",
+     "v": "Srini Pallia"
+    },
+    {
+     "k": "HQ",
+     "v": "Bengaluru"
+    },
+    {
+     "k": "Sector",
+     "v": "IT services"
+    }
+   ]
+  }
+ },
+ "interview": {
+  "steps_label": "Commonly reported by students for campus hiring. Not published officially, so confirm with your placement cell.",
+  "steps": [
+   {
+    "t": "Online test",
+    "d": "Aptitude, reasoning and English"
+   },
+   {
+    "t": "Group discussion",
+    "d": "For some roles, such as management trainee"
+   },
+   {
+    "t": "Personal interview",
+    "d": "Role knowledge, the company and HR questions"
+   }
+  ],
+  "questions": {
+   "Finance": [
+    {
+     "q": "Large deals rose 45% in FY26 but revenue hardly grew in dollars. Why?",
+     "a": "Deals are counted when signed, but revenue comes over years. Older projects ending can also cancel the new growth."
+    },
+    {
+     "q": "What is a buyback?",
+     "a": "The company buys its own shares and returns cash to shareholders. Wipro announced ₹15,000 crore in April 2026."
+    }
+   ],
+   "Marketing": [
+    {
+     "q": "How would you explain Wipro's change from cooking oil to technology?",
+     "a": "Use it as a story of courage: the company keeps changing with time but keeps its values."
+    },
+    {
+     "q": "How can Wipro stand out from TCS and Infosys?",
+     "a": "Focus on a few industries, lead with consulting and AI results, and move faster for mid-size clients."
+    }
+   ],
+   "HR": [
+    {
+     "q": "How would you re-skill employees for AI at Wipro?",
+     "a": "Map current skills, set short learning paths, give real project practice and link certificates to better roles."
+    }
+   ],
+   "Sales": [
+    {
+     "q": "What is an RFP and what would you do when you receive one?",
+     "a": "A Request for Proposal is a client's written need. Read it, list questions, build a team, prepare solution and price, and submit before the deadline."
+    }
+   ],
+   "Operations": [
+    {
+     "q": "How would you improve a slow business process for a client?",
+     "a": "Map each step, find delays and rework, remove or automate steps, test with a small team and measure the time saved."
+    }
+   ],
+   "Other": [
+    {
+     "q": "What can Management Students do in an IT company?",
+     "a": "Business analyst, pre-sales, project support, HR, finance, marketing and process operations roles, all working with technical teams."
+    }
+   ],
+   "common": [
+    {
+     "q": "Who leads Wipro?",
+     "a": "Srini Pallia is CEO & MD; Rishad Premji is Executive Chairman."
+    },
+    {
+     "q": "What recent news caught your attention?",
+     "a": "For example: Revenue rose 9.1% to ₹24,753 crore; profit slipped 1.4% to ₹3,201 crore."
+    },
+    {
+     "q": "Why Wipro?",
+     "a": "Use the 'Why us?' draft and add your own reason."
+    }
+   ]
+  },
+  "why_us": "Wipro began with vegetable oil and became a global technology company, which shows how far a company can change. Its values and high CSR spending attract me. It needs fresh energy to grow again, and I want to contribute through [your role].",
+  "ask": [
+   "What is the plan to turn large deals into faster growth?",
+   "How is AI changing entry-level roles in your teams?",
+   "What does success look like for a new joiner in the first six months?"
+  ],
+  "gd": [
+   {
+    "t": "Will AI reduce IT jobs in India?",
+    "for": "Routine coding, testing and support can be automated.",
+    "against": "New work in AI, data, security and consulting will need trained people."
+   },
+   {
+    "t": "Work from office or hybrid work?",
+    "for": "Office helps freshers learn faster and build teams.",
+    "against": "Hybrid saves travel time and widens hiring to small towns."
+   }
+  ],
+  "avoid": [
+   "Don't say Azim Premji is Chairman; Rishad Premji is Executive Chairman.",
+   "Don't name Thierry Delaporte as CEO; Srini Pallia took over in April 2024.",
+   "Don't mix Wipro Ltd with Wipro Consumer Care (Santoor), a separate business."
+  ],
+  "night": [
+   "CEO & MD: Srini Pallia",
+   "HQ: Bengaluru · NSE: WIPRO",
+   "Revenue Q2 FY27: ₹24,753 cr (+9.1%)",
+   "Net profit Q2 FY27: ₹3,201 cr (−1.4%)",
+   "IT operating margin: 16.5% (Q2 FY27)",
+   "Rivals: TCS, Infosys, HCLTech, Cognizant",
+   "Read 2 headlines from the live news",
+   "Practise 'Why us?' in under 60 seconds",
+   "Keep 2 questions ready to ask them",
+   "Know your role's 3 key terms"
+  ]
+ },
+ "quiz": [
+  {
+   "q": "Who is CEO & MD?",
+   "o": [
+    "Thierry Delaporte",
+    "Srini Pallia",
+    "Rishad Premji"
+   ],
+   "a": 1
+  },
+  {
+   "q": "Wipro started by making:",
+   "o": [
+    "Computers",
+    "Cars",
+    "Vegetable oil"
+   ],
+   "a": 2
+  },
+  {
+   "q": "Profit in Q2 FY27:",
+   "o": [
+    "Slipped 1.4%",
+    "Rose 14%",
+    "Fell 40%"
+   ],
+   "a": 0
+  },
+  {
+   "q": "Who is Executive Chairman?",
+   "o": [
+    "Azim Premji",
+    "Rishad Premji",
+    "Nandan Nilekani"
+   ],
+   "a": 1
+  },
+  {
+   "q": "Large deals in FY26:",
+   "o": [
+    "Fell 45%",
+    "Did not change",
+    "Rose 45%"
+   ],
+   "a": 2
+  }
+ ],
+ "checked": "25 Dec 2026"
+}

@@ -1,0 +1,894 @@
+{
+ "id": "axis-max-life",
+ "name": "Axis Max Life Insurance",
+ "short": "AX",
+ "color": "#97144D",
+ "line": "Private life insurer owned by Max Financial Services and Axis Bank, earlier called Max Life",
+ "sector": "Life insurance",
+ "hq": "Gurugram, Haryana",
+ "listed": "Not listed · parent Max Financial Services (NSE: MFSL)",
+ "website": "https://www.axismaxlife.com",
+ "news_query": "Axis Max Life Insurance",
+ "src": {
+  "h1": {
+   "label": "H1 FY27 results (ANI via ThePrint)",
+   "url": "https://theprint.in/ani-press-releases/axis-max-lifes-profitability-measure-vnb-increases-21-yoy-individual-adjusted-first-year-premium-grew-12-yoy-in-h1-fy27/3086162/"
+  },
+  "h1b": {
+   "label": "H1 FY27 results (The Week)",
+   "url": "https://www.theweek.in/wire-updates/business/2026/10/30/axis-max-life-s-profitability-measure-vnb-increases-21-yoy-individual-adjusted-first-year-premium-grew-12-yoy-in-h1-fy-27.html"
+  },
+  "fy": {
+   "label": "FY26 results (Axis Max Life, official)",
+   "url": "https://www.axismaxlife.com/static-page/assets/homepage/Press%20Release%20-%20Axis%20Max%20Life%20FY26%20Earnings.pdf"
+  },
+  "fyb": {
+   "label": "FY26: protection and annuity push (Trade Brains)",
+   "url": "https://tradebrains.in/max-life-bets-big-on-protection-and-annuity-in-fy26-with-2647-cr-vnb/"
+  },
+  "fyc": {
+   "label": "FY26 policies and channels (Multibagg)",
+   "url": "https://multibagg.ai/market-pulse/articles/max-fy26-update-93795"
+  },
+  "irdai": {
+   "label": "Insurance shares fall on IRDAI commission proposals (Business Today)",
+   "url": "https://www.businesstoday.in/markets/stocks/story/icici-prudential-life-hdfc-life-sbi-life-shares-tumble-up-to-10-heres-why-557442-2026-09-24"
+  },
+  "hr": {
+   "label": "Wikipedia (with citations)",
+   "url": "https://en.wikipedia.org/wiki/Axis_Max_Life_Insurance"
+  }
+ },
+ "tiles": [
+  {
+   "v": 38877,
+   "fmt": "cr",
+   "label": "Premium FY26",
+   "sub": "Gross written premium · +17%",
+   "term": "Gross written premium"
+  },
+  {
+   "v": 2647,
+   "fmt": "cr",
+   "label": "Value of new business",
+   "sub": "FY26 · +26%",
+   "term": "VNB"
+  },
+  {
+   "v": 1180,
+   "fmt": "cr",
+   "label": "VNB H1 FY27",
+   "sub": "Apr–Sep 2026 · +21%",
+   "term": "VNB"
+  }
+ ],
+ "kpis": [
+  {
+   "v": "₹18,066 cr",
+   "k": "Premium H1 FY27",
+   "s": "+17%"
+  },
+  {
+   "v": "₹1,180 cr",
+   "k": "VNB H1 FY27",
+   "s": "+21%"
+  },
+  {
+   "v": "25.4%",
+   "k": "VNB margin",
+   "s": "H1 FY27"
+  },
+  {
+   "v": "₹2.06 lakh cr",
+   "k": "Money managed",
+   "s": "Sep 2026 · +11%"
+  }
+ ],
+ "brief": [
+  {
+   "t": "Axis Max Life was founded in 2000 and is owned about 80% by Max Financial Services and 20% by Axis Bank. It was earlier called Max Life and, before that, Max New York Life.",
+   "s": [
+    "hr"
+   ]
+  },
+  {
+   "t": "Sumit Madan is MD & CEO.",
+   "s": [
+    "hr",
+    "h1"
+   ]
+  },
+  {
+   "t": "In H1 FY27 (Apr–Sep 2026), new-business value rose 21% to ₹1,180 crore with a 25.4% margin.",
+   "s": [
+    "h1",
+    "h1b"
+   ]
+  },
+  {
+   "t": "Total premium rose 17% to ₹18,066 crore, and its share of the private market was 10.1%.",
+   "s": [
+    "h1",
+    "h1b"
+   ]
+  },
+  {
+   "t": "FY26 premium was ₹38,877 crore, up 17%.",
+   "s": [
+    "fy",
+    "fyb"
+   ]
+  }
+ ],
+ "timeline": [
+  {
+   "y": "2000",
+   "t": "The company is founded after insurance opens to private firms.",
+   "s": [
+    "hr"
+   ]
+  },
+  {
+   "y": "2001",
+   "t": "Starts business.",
+   "s": [
+    "hr"
+   ]
+  },
+  {
+   "y": "Mar 2026",
+   "t": "FY26 premium reaches ₹38,877 crore.",
+   "s": [
+    "fy",
+    "fyb"
+   ]
+  },
+  {
+   "y": "FY26",
+   "t": "Adds 60 new business partners.",
+   "s": [
+    "fy"
+   ]
+  },
+  {
+   "y": "Oct 2026",
+   "t": "H1 FY27 new-business value rises 21%.",
+   "s": [
+    "h1",
+    "h1b"
+   ]
+  }
+ ],
+ "model": {
+  "how": "The company collects premium, invests it for many years and pays claims, savings benefits and pensions. It sells through Axis Bank and other partners, and through its own agents and website.",
+  "flow": [
+   "Sells through Axis Bank, agents, partners and online",
+   "Collects premium for many years",
+   "Invests in bonds and shares",
+   "Pays claims, maturity money and pensions"
+  ],
+  "facts": [
+   {
+    "k": "Embedded value Sep 2026",
+    "v": "₹31,437 cr (+17%)",
+    "term": "Embedded value",
+    "s": [
+     "h1"
+    ]
+   },
+   {
+    "k": "Share through partners FY26",
+    "v": "55%",
+    "term": "Bancassurance",
+    "s": [
+     "fyc"
+    ]
+   }
+  ]
+ },
+ "industry": {
+  "regulator": "Insurance Regulatory and Development Authority of India (IRDAI)",
+  "points": [
+   "GST on individual life and health policies was removed from 22 September 2025, making them cheaper to buy.",
+   "India still has low insurance cover, so there is long-term room to grow.",
+   "Insurers are pushing term plans and pensions, which are useful for customers and give better margins."
+  ],
+  "s": [
+   "fyb",
+   "h1"
+  ]
+ },
+ "people": [
+  {
+   "ini": "SM",
+   "name": "Sumit Madan",
+   "role": "MD & CEO",
+   "since": "",
+   "note": "Leads the company; earlier its distribution head.",
+   "s": [
+    "hr",
+    "h1"
+   ]
+  },
+  {
+   "ini": "AS",
+   "name": "Amrit Singh",
+   "role": "Director & CFO",
+   "since": "",
+   "note": "Heads finance.",
+   "s": [
+    "hr"
+   ]
+  }
+ ],
+ "people_changes": [],
+ "numbers": {
+  "fy": "FY 2025-26 (year to 31 Mar 2026)",
+  "rows": [
+   {
+    "k": "Gross written premium FY26",
+    "v": "₹38,877 cr (+17%)",
+    "term": "Gross written premium",
+    "s": [
+     "fy",
+     "fyb"
+    ]
+   },
+   {
+    "k": "Renewal premium FY26",
+    "v": "₹24,374 cr (+16%)",
+    "term": "Renewal premium",
+    "s": [
+     "fy",
+     "fyb"
+    ]
+   },
+   {
+    "k": "VNB FY26",
+    "v": "₹2,647 cr (+26%)",
+    "term": "VNB",
+    "s": [
+     "fy",
+     "fyb"
+    ]
+   },
+   {
+    "k": "VNB margin FY26",
+    "v": "25.2%",
+    "term": "VNB margin",
+    "s": [
+     "fy",
+     "fyc"
+    ]
+   },
+   {
+    "k": "Embedded value Mar 2026",
+    "v": "₹28,871 cr (+15%)",
+    "term": "Embedded value",
+    "s": [
+     "fy"
+    ]
+   }
+  ],
+  "latest": {
+   "label": "Latest: first half of FY27 (Apr–Sep 2026)",
+   "points": [
+    {
+     "t": "New-business value rose 21% to ₹1,180 crore; margin improved to 25.4%.",
+     "s": [
+      "h1",
+      "h1b"
+     ],
+     "term": "VNB"
+    },
+    {
+     "t": "Gross premium rose 17% to ₹18,066 crore.",
+     "s": [
+      "h1",
+      "h1b"
+     ],
+     "term": "Gross written premium"
+    },
+    {
+     "t": "Money managed rose 11% to about ₹2.06 lakh crore.",
+     "s": [
+      "h1",
+      "h1b"
+     ],
+     "term": "AUM"
+    }
+   ]
+  },
+  "say": "Axis Max Life grew the value of its new business 21% in the first half of FY27, with a margin of 25.4%."
+ },
+ "rivals": {
+  "metric": "Main competitors",
+  "names": [
+   "LIC",
+   "SBI Life",
+   "HDFC Life",
+   "ICICI Life",
+   "Tata AIA Life"
+  ],
+  "note": "Bank-backed insurers compete for customers; LIC is the largest overall."
+ },
+ "network": {
+  "rows": [
+   {
+    "k": "Employees (Mar 2026)",
+    "v": "33,244"
+   },
+   {
+    "k": "Share of private market",
+    "v": "10.1% (H1 FY27)"
+   },
+   {
+    "k": "Head office",
+    "v": "Gurugram"
+   }
+  ],
+  "local": "Head office is in Gurugram, and the Max group has long roots in North India. Many Punjab jobs are in agency sales and at Axis Bank branches.",
+  "s": [
+   "hr",
+   "h1"
+  ]
+ },
+ "employer": {
+  "rows": [
+   {
+    "k": "Employees (Mar 2026)",
+    "v": "33,244"
+   }
+  ],
+  "note": "From Wikipedia, which cites company data."
+ },
+ "csr": {
+  "t": "We have not yet confirmed this company's CSR projects with two trusted sources, so we have left them out. Read the CSR section of its latest annual report before your interview.",
+  "s": []
+ },
+ "swot": {
+  "s": [
+   {
+    "t": "Axis Bank as partner and part-owner",
+    "s": [
+     "hr"
+    ]
+   },
+   {
+    "t": "High growth in value of new business",
+    "s": [
+     "h1",
+     "fy"
+    ]
+   }
+  ],
+  "w": [
+   {
+    "t": "Smaller than LIC, SBI Life and HDFC Life",
+    "s": [
+     "h1"
+    ]
+   },
+   {
+    "t": "55% of new sales come through partners",
+    "s": [
+     "fyc"
+    ]
+   }
+  ],
+  "o": [
+   {
+    "t": "Pension and term plans",
+    "s": [
+     "h1",
+     "fyb"
+    ]
+   },
+   {
+    "t": "60 new partners in FY26",
+    "s": [
+     "fy"
+    ]
+   }
+  ],
+  "t": [
+   {
+    "t": "Possible new limits on commissions (IRDAI proposal, Sep 2026)",
+    "s": [
+     "irdai"
+    ]
+   },
+   {
+    "t": "Big rivals with larger banks",
+    "s": [
+     "h1"
+    ]
+   }
+  ]
+ },
+ "bcg": null,
+ "bcg_note": "A BCG matrix needs separate product businesses with market-share data. For an insurer, interviewers prefer product mix (protection, savings, ULIP, annuity), channel mix and the key ratios above.",
+ "frameworks": {
+  "porter": [
+   {
+    "k": "Rivalry",
+    "v": "High. LIC and 25+ private life insurers compete for the same customers."
+   },
+   {
+    "k": "New entrants",
+    "v": "Medium. IRDAI allows new players, but capital and trust take years to build."
+   },
+   {
+    "k": "Substitutes",
+    "v": "Medium. Mutual funds, fixed deposits and pension schemes compete for savings money."
+   },
+   {
+    "k": "Buyer power",
+    "v": "Medium. Customers can compare products online, but policies are complex."
+   },
+   {
+    "k": "Supplier power",
+    "v": "Medium-high. Banks and big distributors can demand high commissions."
+   }
+  ],
+  "pestle": [
+   {
+    "k": "Political",
+    "v": "Government goal of 'Insurance for All by 2047' and 100% FDI now allowed in insurance."
+   },
+   {
+    "k": "Economic",
+    "v": "Rising incomes and savings; interest rates affect guaranteed products."
+   },
+   {
+    "k": "Social",
+    "v": "Low insurance cover in India; more awareness after COVID."
+   },
+   {
+    "k": "Technological",
+    "v": "Online sales, e-KYC, AI underwriting and faster claims."
+   },
+   {
+    "k": "Legal",
+    "v": "IRDAI rules on commissions, surrender values and product design; GST removed on individual policies in 2025."
+   },
+   {
+    "k": "Environmental",
+    "v": "Climate risk and ESG investing are growing themes."
+   }
+  ],
+  "fourp": [
+   {
+    "k": "Product",
+    "v": "Term (protection), savings, ULIP, pension and annuity plans."
+   },
+   {
+    "k": "Price",
+    "v": "Premiums based on age, health and cover; set within IRDAI rules."
+   },
+   {
+    "k": "Place",
+    "v": "Agents, bank partners, brokers and online."
+   },
+   {
+    "k": "Promotion",
+    "v": "Brand trust, advisors' personal selling, digital campaigns."
+   }
+  ],
+  "ansoff": [
+   {
+    "k": "Market penetration",
+    "v": "Sell more to existing bank and agency customers."
+   },
+   {
+    "k": "Market development",
+    "v": "Grow in smaller towns and rural India."
+   },
+   {
+    "k": "Product development",
+    "v": "New term, health-linked and retirement products."
+   },
+   {
+    "k": "Diversification",
+    "v": "Health insurance or other group businesses."
+   }
+  ],
+  "note": "Framework views are analysis built from the verified facts on this page, not company statements."
+ },
+ "glossary": {
+  "Net profit": "What is left after all costs and taxes. The company's final earnings.",
+  "Revenue": "Total money earned from the business in a period, before costs.",
+  "Dividend": "Part of the profit paid to shareholders, per share.",
+  "Attrition": "The % of employees who leave in a year. Also called employee turnover.",
+  "IPO": "Initial Public Offering: when a company first sells its shares to the public.",
+  "Market share": "A company's sales as a % of the total sales of its industry.",
+  "Consolidated": "Figures for the company together with its subsidiaries. 'Standalone' means the parent company alone.",
+  "BRSR": "Business Responsibility and Sustainability Report: an official yearly report on people, environment and governance that big listed companies must publish.",
+  "KYC": "Know Your Customer: checking a customer's identity before opening an account or selling a product.",
+  "IRDAI": "Insurance Regulatory and Development Authority of India: the regulator of all insurance companies.",
+  "Premium": "The money a customer pays to buy an insurance policy.",
+  "Gross written premium": "Total premium collected in a period, from new and renewing policies.",
+  "New business premium": "Premium from policies sold for the first time in the period.",
+  "Renewal premium": "Premium paid by existing customers to keep their policies going.",
+  "APE": "Annualised Premium Equivalent: a standard measure of new sales. Regular premiums count fully, single premiums count 10%.",
+  "VNB": "Value of New Business: the expected future profit (today's value) from policies sold in the period. A key measure for life insurers.",
+  "VNB margin": "VNB as a % of APE. Shows how profitable new sales are.",
+  "Embedded value": "The value of a life insurer today: its net worth plus the present value of future profits from existing policies.",
+  "Persistency": "The % of customers who keep paying premiums after a set time (e.g. 13th month, 61st month). Higher is better.",
+  "Solvency ratio": "Available capital compared with the capital the regulator requires. IRDAI's minimum is 150% (1.5 times).",
+  "AUM": "Assets Under Management: the money the insurer invests on behalf of policyholders and shareholders.",
+  "Protection": "Pure risk cover such as term insurance: pays only if something happens, cheap premium, high profit margin.",
+  "ULIP": "Unit Linked Insurance Plan: part insurance, part market investment. Returns depend on markets.",
+  "Par / Non-par": "Participating (par) policies share profits through bonuses; non-participating (non-par) policies give fixed, guaranteed benefits.",
+  "Annuity": "A product that pays a regular income, usually after retirement, in return for a lump sum.",
+  "Bancassurance": "Selling insurance through a bank's branches and customers. A main channel for bank-backed insurers.",
+  "Agency": "Selling insurance through individual commission-based agents.",
+  "Surrender": "When a customer exits a policy early and gets back part of the money.",
+  "Claim settlement ratio": "The % of claims an insurer pays out of those it receives. Higher means more claims paid.",
+  "GST on insurance": "Tax charged on premiums. From 22 Sep 2025 the government removed GST on individual life and health policies.",
+  "Bima Sugam": "An IRDAI online marketplace planned to let customers buy, compare and service insurance in one place.",
+  "EBITDA margin": "Operating profit before interest, tax and depreciation, as a % of sales. Shows how efficiently the core business runs.",
+  "Exceptional items": "One-time gains or costs, like selling a business. Remove them to see how the normal business is doing.",
+  "Volume growth": "Growth in the number of units sold, not just higher prices. The best sign of real demand.",
+  "Input costs": "What the company pays for raw materials, packing and fuel. When these rise faster than prices, margins fall.",
+  "Demerger": "Separating one business into a new, independent company."
+ },
+ "roles": {
+  "Finance": {
+   "measured": [
+    "Accuracy of reports",
+    "Meeting IRDAI reporting deadlines",
+    "Investment and cost tracking"
+   ],
+   "skills": [
+    "Excel (pivot tables, formulas)",
+    "Reading an insurer's results (APE, VNB, solvency)",
+    "Basics of IRDAI rules"
+   ],
+   "tip": "Know APE, VNB margin, solvency ratio and persistency, and the company's latest numbers.",
+   "kv": [
+    {
+     "k": "Premium H1 FY27",
+     "v": "₹18,066 cr",
+     "term": "Gross written premium"
+    },
+    {
+     "k": "VNB H1 FY27",
+     "v": "₹1,180 cr",
+     "term": "VNB"
+    },
+    {
+     "k": "VNB margin",
+     "v": "25.4%",
+     "term": "VNB margin"
+    },
+    {
+     "k": "Money managed",
+     "v": "₹2.06 lakh cr",
+     "term": "AUM"
+    }
+   ]
+  },
+  "Marketing": {
+   "measured": [
+    "Leads and conversion",
+    "Brand awareness",
+    "Campaign return"
+   ],
+   "skills": [
+    "Customer segmentation",
+    "Digital marketing",
+    "Explaining products simply"
+   ],
+   "tip": "Insurance is 'sold, not bought'. Show ideas to build trust and explain term cover simply.",
+   "kv": [
+    {
+     "k": "Premium H1 FY27",
+     "v": "₹18,066 cr",
+     "term": "Gross written premium"
+    },
+    {
+     "k": "VNB H1 FY27",
+     "v": "₹1,180 cr",
+     "term": "VNB"
+    },
+    {
+     "k": "VNB margin",
+     "v": "25.4%",
+     "term": "VNB margin"
+    },
+    {
+     "k": "Money managed",
+     "v": "₹2.06 lakh cr",
+     "term": "AUM"
+    }
+   ]
+  },
+  "HR": {
+   "measured": [
+    "Time to hire",
+    "Agent and staff attrition",
+    "Training completion"
+   ],
+   "skills": [
+    "Recruitment at scale",
+    "Agent onboarding",
+    "HR analytics in Excel"
+   ],
+   "tip": "Insurers hire and train huge sales forces. Ideas to cut early attrition of advisors will impress.",
+   "kv": [
+    {
+     "k": "Premium H1 FY27",
+     "v": "₹18,066 cr",
+     "term": "Gross written premium"
+    },
+    {
+     "k": "Leader",
+     "v": "Sumit Madan"
+    },
+    {
+     "k": "HQ",
+     "v": "Gurugram"
+    },
+    {
+     "k": "Sector",
+     "v": "Life insurance"
+    }
+   ]
+  },
+  "Sales": {
+   "measured": [
+    "New premium sold",
+    "Persistency of policies sold",
+    "Number of active advisors or partners"
+   ],
+   "skills": [
+    "Need-based selling",
+    "Handling objections",
+    "Target discipline"
+   ],
+   "tip": "Expect role-play: 'Sell me a term plan' or 'Convince a 25-year-old to start a pension plan'.",
+   "kv": [
+    {
+     "k": "Premium H1 FY27",
+     "v": "₹18,066 cr",
+     "term": "Gross written premium"
+    },
+    {
+     "k": "Leader",
+     "v": "Sumit Madan"
+    },
+    {
+     "k": "HQ",
+     "v": "Gurugram"
+    },
+    {
+     "k": "Sector",
+     "v": "Life insurance"
+    }
+   ]
+  },
+  "Operations": {
+   "measured": [
+    "Policy issuance time",
+    "Claim settlement time",
+    "Error-free processing"
+   ],
+   "skills": [
+    "Process mapping",
+    "KYC and underwriting basics",
+    "Attention to detail"
+   ],
+   "tip": "Show you understand underwriting, claims and how digital tools speed up policy issuance.",
+   "kv": [
+    {
+     "k": "Premium H1 FY27",
+     "v": "₹18,066 cr",
+     "term": "Gross written premium"
+    },
+    {
+     "k": "Leader",
+     "v": "Sumit Madan"
+    },
+    {
+     "k": "HQ",
+     "v": "Gurugram"
+    },
+    {
+     "k": "Sector",
+     "v": "Life insurance"
+    }
+   ]
+  },
+  "Other": {
+   "measured": [
+    "Depends on the role"
+   ],
+   "skills": [
+    "Insurance basics",
+    "Communication",
+    "Excel"
+   ],
+   "tip": "Pick a role above to see role-specific preparation.",
+   "kv": [
+    {
+     "k": "Premium H1 FY27",
+     "v": "₹18,066 cr",
+     "term": "Gross written premium"
+    },
+    {
+     "k": "Leader",
+     "v": "Sumit Madan"
+    },
+    {
+     "k": "HQ",
+     "v": "Gurugram"
+    },
+    {
+     "k": "Sector",
+     "v": "Life insurance"
+    }
+   ]
+  }
+ },
+ "interview": {
+  "steps_label": "Commonly reported by students for campus hiring. Not published officially, so confirm with your placement cell.",
+  "steps": [
+   {
+    "t": "Online test",
+    "d": "Aptitude, reasoning and English"
+   },
+   {
+    "t": "Group discussion",
+    "d": "For some roles, such as management trainee"
+   },
+   {
+    "t": "Personal interview",
+    "d": "Role knowledge, the company and HR questions"
+   }
+  ],
+  "questions": {
+   "Finance": [
+    {
+     "q": "What is VNB and why does the company highlight it?",
+     "a": "Value of New Business is today's value of future profit from policies sold in the period. Yearly profit alone does not show this."
+    },
+    {
+     "q": "Why might fast growth reduce this year's profit in life insurance?",
+     "a": "Most selling costs come in the first year, while income comes over many years."
+    }
+   ],
+   "Marketing": [
+    {
+     "q": "The name changed from Max Life to Axis Max Life. How would you tell customers?",
+     "a": "Say clearly that policies and claims stay the same, and that Axis Bank's name adds trust."
+    },
+    {
+     "q": "How would you promote pension plans to people in their 30s?",
+     "a": "Show the cost of waiting ten years with one simple chart and offer a small monthly start."
+    }
+   ],
+   "HR": [
+    {
+     "q": "How would you reduce early attrition of insurance advisors?",
+     "a": "Better selection, a mentor for the first 90 days, early small wins and quick commission payouts."
+    }
+   ],
+   "Sales": [
+    {
+     "q": "Sell me a policy.",
+     "a": "Ask about family, loans and income first, show the risk in simple numbers, suggest a suitable cover and explain what is not covered."
+    }
+   ],
+   "Operations": [
+    {
+     "q": "How can an insurer settle claims faster?",
+     "a": "Digital documents, clear checklists, early checks for simple claims and regular updates to the family."
+    }
+   ],
+   "Other": [
+    {
+     "q": "Why do many Indians avoid insurance?",
+     "a": "They find it complex, see it as a cost and fear claim rejection. Simple words, honest selling and quick claims build trust."
+    }
+   ],
+   "common": [
+    {
+     "q": "Who leads Axis Max Life?",
+     "a": "Sumit Madan is MD & CEO; Amrit Singh is Director & CFO."
+    },
+    {
+     "q": "What recent news caught your attention?",
+     "a": "For example: New-business value rose 21% to ₹1,180 crore; margin improved to 25.4%."
+    },
+    {
+     "q": "Why Axis Max Life?",
+     "a": "Use the 'Why us?' draft and add your own reason."
+    }
+   ]
+  },
+  "why_us": "Axis Max Life is growing its new business fast and is focused on protection and retirement, which Indian families really need. It is large enough to teach me well and still hungry to grow. I want to learn honest selling and customer care in [your role].",
+  "ask": [
+   "How do Axis Bank branches and your own agents share the market?",
+   "Which channel do you see growing fastest: agents, banks or online?",
+   "What does success look like for a new joiner in the first six months?"
+  ],
+  "gd": [
+   {
+    "t": "Should insurance commissions be capped?",
+    "for": "Lower costs for customers and less mis-selling of high-commission products.",
+    "against": "Insurance is 'sold, not bought'; lower pay may reduce advisors and slow the spread of cover."
+   },
+   {
+    "t": "Should banks sell insurance to their customers?",
+    "for": "Banks have trust and reach, so more people get insured quickly.",
+    "against": "Risk of mis-selling and pushing products along with loans."
+   }
+  ],
+  "avoid": [
+   "Don't use only the old name Max Life; it is now Axis Max Life.",
+   "Don't say the company itself is listed; its parent, Max Financial Services, is.",
+   "Don't call it Axis Bank's subsidiary; Max Financial Services owns about 80%."
+  ],
+  "night": [
+   "MD & CEO: Sumit Madan",
+   "HQ: Gurugram · Not listed",
+   "Premium H1 FY27: ₹18,066 cr (+17%)",
+   "VNB H1 FY27: ₹1,180 cr (+21%)",
+   "VNB margin: 25.4% (H1 FY27)",
+   "Rivals: LIC, SBI Life, HDFC Life, ICICI Life",
+   "Read 2 headlines from the live news",
+   "Practise 'Why us?' in under 60 seconds",
+   "Keep 2 questions ready to ask them",
+   "Know your role's 3 key terms"
+  ]
+ },
+ "quiz": [
+  {
+   "q": "Who is the main owner?",
+   "o": [
+    "Axis Bank",
+    "Max Financial Services",
+    "LIC"
+   ],
+   "a": 1
+  },
+  {
+   "q": "Who is MD & CEO?",
+   "o": [
+    "Prashant Tripathy",
+    "Vibha Padalkar",
+    "Sumit Madan"
+   ],
+   "a": 2
+  },
+  {
+   "q": "VNB margin in H1 FY27 was:",
+   "o": [
+    "25.4%",
+    "5.4%",
+    "45%"
+   ],
+   "a": 0
+  },
+  {
+   "q": "Head office is in:",
+   "o": [
+    "Chennai",
+    "Gurugram",
+    "Mumbai"
+   ],
+   "a": 1
+  },
+  {
+   "q": "What was the old name?",
+   "o": [
+    "Axis Life",
+    "Bharti Life",
+    "Max Life"
+   ],
+   "a": 2
+  }
+ ],
+ "checked": "25 Dec 2026"
+}

@@ -1,0 +1,920 @@
+{
+ "id": "bharti-airtel",
+ "name": "Bharti Airtel",
+ "short": "AT",
+ "color": "#E40000",
+ "line": "Telecom company serving India and Africa with mobile, home broadband, DTH and business services",
+ "sector": "Telecom",
+ "hq": "New Delhi",
+ "listed": "NSE: BHARTIARTL · BSE: 532454",
+ "website": "https://www.airtel.in",
+ "news_query": "Bharti Airtel",
+ "src": {
+  "q2": {
+   "label": "Q2 FY27 results (Business Today)",
+   "url": "https://www.businesstoday.in/markets/stocks/story/bharti-airtel-q2-net-profit-rises-31-to-rs-8888-crore-arpu-climbs-to-rs-271-565993-2026-11-05"
+  },
+  "q2b": {
+   "label": "Q2 FY27 results (Kotak Neo)",
+   "url": "https://www.kotakneo.com/news/stocks/bharti-airtel-q2-fy27-results-on-4-november-bring-share-price-in-focus/"
+  },
+  "q2c": {
+   "label": "Q2 FY27 revenue and postpaid (Free Press Journal)",
+   "url": "https://www.freepressjournal.in/business/bharti-airtel-posts-q2-revenue-of-rs-60878-crore-as-mobile-arpu-climbs-to-rs-271"
+  },
+  "fy": {
+   "label": "FY26 results (Angel One)",
+   "url": "https://www.angelone.in/news/stocks/bharti-airtel-share-price-in-focus-revenue-rises-in-fy26-results-declares-final-dividend"
+  },
+  "fyb": {
+   "label": "FY26 results (DSIJ)",
+   "url": "https://insights.dsij.in/dsijarticledetail/indias-2nd-largest-telecom-company-reports-q4fy26-results-pat-declines-34-announces-rs-24-per-share-dividend-id021-57074"
+  },
+  "citi": {
+   "label": "Entry plan, churn and the ₹299 plan (Business Today)",
+   "url": "https://www.businesstoday.in/markets/stocks/story/bharti-airtel-shares-citi-remains-bullish-after-strong-q2-despite-elevated-churn-rs-299-plan-restored-566253-2026-11-06"
+  },
+  "ceo": {
+   "label": "Leadership announcement (Airtel, official)",
+   "url": "https://www.airtel.in/press-release/12-2025/organisation-announcement"
+  },
+  "ceo2": {
+   "label": "Airtel reshuffles top deck (Business Today)",
+   "url": "https://www.businesstoday.in/industry/story/airtel-reshuffles-top-deck-gopal-vittal-becomes-executive-vice-chairman-shashwat-sharma-named-md-and-ceo-507335-2025-12-18"
+  },
+  "csr": {
+   "label": "CSR report FY25 (India CSR)",
+   "url": "https://indiacsr.in/bharti-airtel-csr-spending-report-rs-238-crore-fy-2025/"
+  },
+  "csr2": {
+   "label": "Bharti Airtel Foundation: Punjab is its largest school hub (India CSR)",
+   "url": "https://indiacsr.in/bharti-airtel-foundation-education-impact-7-8-million-beneficiaries/"
+  },
+  "hr": {
+   "label": "Wikipedia (with citations)",
+   "url": "https://en.wikipedia.org/wiki/Bharti_Airtel"
+  }
+ },
+ "tiles": [
+  {
+   "v": 210973,
+   "fmt": "cr",
+   "label": "Revenue FY26",
+   "sub": "Year to Mar 2026 · +22%",
+   "term": "Revenue"
+  },
+  {
+   "v": 26695,
+   "fmt": "cr",
+   "label": "Net profit FY26",
+   "sub": "Year to Mar 2026",
+   "term": "Net profit"
+  },
+  {
+   "v": 8888,
+   "fmt": "cr",
+   "label": "Net profit Q2 FY27",
+   "sub": "Jul–Sep 2026 · +31%",
+   "term": "Net profit"
+  }
+ ],
+ "kpis": [
+  {
+   "v": "₹60,878 cr",
+   "k": "Revenue Q2 FY27",
+   "s": "+16.7%"
+  },
+  {
+   "v": "₹8,888 cr",
+   "k": "Net profit Q2 FY27",
+   "s": "+31%"
+  },
+  {
+   "v": "₹271",
+   "k": "ARPU in India",
+   "s": "Q2 FY27 (₹256 a year ago)"
+  },
+  {
+   "v": "69.3 crore",
+   "k": "Customers",
+   "s": "all countries"
+  }
+ ],
+ "brief": [
+  {
+   "t": "Sunil Bharti Mittal, who is from Ludhiana, started Airtel in 1995 and is Chairman. It serves India and many African countries.",
+   "s": [
+    "hr",
+    "ceo"
+   ]
+  },
+  {
+   "t": "Shashwat Sharma became MD & CEO of Airtel India on 1 January 2026. Gopal Vittal moved up to Executive Vice Chairman.",
+   "s": [
+    "ceo",
+    "ceo2"
+   ]
+  },
+  {
+   "t": "Q2 FY27 revenue rose 16.7% to ₹60,878 crore and profit 31% to ₹8,888 crore.",
+   "s": [
+    "q2",
+    "q2b"
+   ]
+  },
+  {
+   "t": "Average income per user (ARPU) rose to ₹271, and home-services revenue grew 25%.",
+   "s": [
+    "q2",
+    "q2b"
+   ]
+  },
+  {
+   "t": "FY26 revenue crossed ₹2.1 lakh crore, up 22%.",
+   "s": [
+    "fy",
+    "fyb"
+   ]
+  }
+ ],
+ "timeline": [
+  {
+   "y": "1995",
+   "t": "Starts mobile service in Delhi.",
+   "s": [
+    "hr"
+   ]
+  },
+  {
+   "y": "2010",
+   "t": "Buys Zain's mobile business in Africa for $10.7 billion.",
+   "s": [
+    "hr"
+   ]
+  },
+  {
+   "y": "2019",
+   "t": "Takes over Tata Teleservices' consumer mobile business.",
+   "s": [
+    "hr"
+   ]
+  },
+  {
+   "y": "2025",
+   "t": "Agrees to work with SpaceX's Starlink for India.",
+   "s": [
+    "hr"
+   ]
+  },
+  {
+   "y": "Jan 2026",
+   "t": "Shashwat Sharma becomes MD & CEO of Airtel India.",
+   "s": [
+    "ceo",
+    "ceo2"
+   ]
+  },
+  {
+   "y": "Nov 2026",
+   "t": "Q2 FY27 profit rises 31%.",
+   "s": [
+    "q2",
+    "q2b"
+   ]
+  }
+ ],
+ "model": {
+  "how": "Airtel builds mobile and fibre networks and earns monthly recharges and bills from customers. Businesses also pay for internet, cloud and calling services. Once the network is built, each extra rupee of ARPU adds strongly to profit.",
+  "flow": [
+   "Buys spectrum and builds networks",
+   "Signs up mobile, home and business customers",
+   "Earns recharges, bills and data fees",
+   "Profit after network, spectrum and interest cost"
+  ],
+  "facts": [
+   {
+    "k": "EBITDA margin Q2 FY27",
+    "v": "57.9%",
+    "term": "EBITDA margin",
+    "s": [
+     "q2c"
+    ]
+   },
+   {
+    "k": "Capex FY26",
+    "v": "₹47,522 cr",
+    "term": "Capex",
+    "s": [
+     "fyb"
+    ]
+   }
+  ]
+ },
+ "industry": {
+  "regulator": "Telecom Regulatory Authority of India (TRAI) and the Department of Telecommunications (DoT)",
+  "points": [
+   "ARPU decides profit: networks cost almost the same whether users pay little or more.",
+   "Growth is moving from mobile connections to home broadband, 5G and business services.",
+   "Airtel stopped its cheapest entry pack to raise ARPU, which led some users to leave, and later brought a ₹299 plan back."
+  ],
+  "s": [
+   "citi"
+  ]
+ },
+ "people": [
+  {
+   "ini": "SS",
+   "name": "Shashwat Sharma",
+   "role": "MD & CEO, Airtel India",
+   "since": "since 1 Jan 2026",
+   "note": "Earlier ran the consumer business.",
+   "s": [
+    "ceo",
+    "ceo2"
+   ]
+  },
+  {
+   "ini": "GV",
+   "name": "Gopal Vittal",
+   "role": "Executive Vice Chairman",
+   "since": "since 1 Jan 2026",
+   "note": "MD & CEO for 13 years before this.",
+   "s": [
+    "ceo",
+    "ceo2"
+   ]
+  },
+  {
+   "ini": "SM",
+   "name": "Sunil Bharti Mittal",
+   "role": "Founder & Chairman",
+   "since": "",
+   "note": "Started the Bharti group.",
+   "s": [
+    "ceo",
+    "hr"
+   ]
+  }
+ ],
+ "people_changes": [
+  {
+   "t": "On 1 January 2026, Soumen Ray became Group CFO and Akhil Garg CFO of Airtel India.",
+   "s": [
+    "ceo2"
+   ]
+  }
+ ],
+ "numbers": {
+  "fy": "FY 2025-26 (year to 31 Mar 2026, consolidated)",
+  "rows": [
+   {
+    "k": "Revenue FY26",
+    "v": "₹2,10,973 cr (+22%)",
+    "term": "Revenue",
+    "s": [
+     "fy",
+     "fyb"
+    ]
+   },
+   {
+    "k": "Net profit FY26",
+    "v": "₹26,695 cr",
+    "term": "Net profit",
+    "s": [
+     "fyb"
+    ]
+   },
+   {
+    "k": "Dividend FY26",
+    "v": "₹24 per share",
+    "term": "Dividend",
+    "s": [
+     "fy",
+     "fyb"
+    ]
+   },
+   {
+    "k": "Revenue Q2 FY27",
+    "v": "₹60,878 cr (+16.7%)",
+    "term": "Revenue",
+    "s": [
+     "q2",
+     "q2b"
+    ]
+   },
+   {
+    "k": "Net profit Q2 FY27",
+    "v": "₹8,888 cr (+31%)",
+    "term": "Net profit",
+    "s": [
+     "q2"
+    ]
+   }
+  ],
+  "latest": {
+   "label": "Latest quarter: Q2 FY27 (Jul–Sep 2026, consolidated)",
+   "points": [
+    {
+     "t": "Profit rose 31% to ₹8,888 crore on revenue of ₹60,878 crore.",
+     "s": [
+      "q2",
+      "q2c"
+     ],
+     "term": "Net profit"
+    },
+    {
+     "t": "ARPU rose to ₹271 from ₹256.",
+     "s": [
+      "q2",
+      "q2b"
+     ],
+     "term": "ARPU"
+    },
+    {
+     "t": "Airtel added 12 lakh postpaid customers, taking the total to 3.12 crore.",
+     "s": [
+      "q2c"
+     ],
+     "term": "Postpaid"
+    }
+   ]
+  },
+  "say": "Airtel's profit grew 31% last quarter as ARPU rose to ₹271, and it is adding more postpaid and home customers."
+ },
+ "rivals": {
+  "metric": "Main competitors",
+  "names": [
+   "Reliance Jio",
+   "Vodafone Idea",
+   "BSNL",
+   "Tata Play (DTH)",
+   "Starlink (satellite)"
+  ],
+  "note": "Jio is the main rival and also became a listed company in October 2026."
+ },
+ "network": {
+  "rows": [
+   {
+    "k": "Employees (Mar 2026)",
+    "v": "28,730"
+   },
+   {
+    "k": "Customers",
+    "v": "69.3 crore"
+   },
+   {
+    "k": "Head office",
+    "v": "New Delhi"
+   }
+  ],
+  "local": "Airtel's founder is from Ludhiana. Punjab roles include store sales, home broadband, enterprise sales and network support.",
+  "s": [
+   "hr",
+   "q2b"
+  ]
+ },
+ "employer": {
+  "rows": [
+   {
+    "k": "Employees (Mar 2026)",
+    "v": "28,730"
+   }
+  ],
+  "note": "From Wikipedia, which cites company data."
+ },
+ "csr": {
+  "t": "Bharti Airtel Foundation runs free Satya Bharti Schools for rural children. Punjab is its largest hub, with 85 schools. The group's CSR spending was ₹237.8 crore in FY25.",
+  "s": [
+   "csr",
+   "csr2"
+  ]
+ },
+ "swot": {
+  "s": [
+   {
+    "t": "High ARPU of ₹271 and strong margins",
+    "s": [
+     "q2",
+     "q2c"
+    ]
+   },
+   {
+    "t": "Presence in India and Africa",
+    "s": [
+     "hr"
+    ]
+   }
+  ],
+  "w": [
+   {
+    "t": "Large network and spectrum costs",
+    "s": [
+     "fyb"
+    ]
+   },
+   {
+    "t": "Loses some low-paying users when prices rise",
+    "s": [
+     "citi"
+    ]
+   }
+  ],
+  "o": [
+   {
+    "t": "Home broadband growing 25%",
+    "s": [
+     "q2b"
+    ]
+   },
+   {
+    "t": "Data centres and business services",
+    "s": [
+     "q2b"
+    ]
+   }
+  ],
+  "t": [
+   {
+    "t": "Tough competition from Jio",
+    "s": [
+     "q2"
+    ]
+   },
+   {
+    "t": "Satellite internet and regulation",
+    "s": [
+     "hr"
+    ]
+   }
+  ]
+ },
+ "bcg": null,
+ "bcg_note": "A BCG matrix needs share and growth for each service from one official source, so we don't plot one. In interviews, compare mobile, home broadband and business services.",
+ "frameworks": {
+  "porter": [
+   {
+    "k": "Rivalry",
+    "v": "High. A few large operators fight on price, speed and content."
+   },
+   {
+    "k": "New entrants",
+    "v": "Low. Spectrum and networks cost thousands of crores."
+   },
+   {
+    "k": "Substitutes",
+    "v": "Medium. Wi-Fi calls and satellite internet."
+   },
+   {
+    "k": "Buyer power",
+    "v": "High. Number portability makes switching easy."
+   },
+   {
+    "k": "Supplier power",
+    "v": "Medium. Few makers of network equipment and phones."
+   }
+  ],
+  "pestle": [
+   {
+    "k": "Political",
+    "v": "Spectrum auctions, licence fees and security rules."
+   },
+   {
+    "k": "Economic",
+    "v": "Tariff hikes raise income but can push users to leave."
+   },
+   {
+    "k": "Social",
+    "v": "Video, UPI and online study keep data use rising."
+   },
+   {
+    "k": "Technological",
+    "v": "5G, home broadband, AI and satellite internet."
+   },
+   {
+    "k": "Legal",
+    "v": "TRAI, data-protection and spam-control rules."
+   },
+   {
+    "k": "Environmental",
+    "v": "Towers need power; solar and battery use is growing."
+   }
+  ],
+  "fourp": [
+   {
+    "k": "Product",
+    "v": "Mobile, home broadband, TV or content, cloud and business services."
+   },
+   {
+    "k": "Price",
+    "v": "Prepaid packs, postpaid plans and bundles."
+   },
+   {
+    "k": "Place",
+    "v": "App, stores, recharge shops and business sales teams."
+   },
+   {
+    "k": "Promotion",
+    "v": "Cricket, content bundles and network-quality claims."
+   }
+  ],
+  "ansoff": [
+   {
+    "k": "Market penetration",
+    "v": "Move users to higher plans."
+   },
+   {
+    "k": "Market development",
+    "v": "Rural India and other countries."
+   },
+   {
+    "k": "Product development",
+    "v": "Home broadband, 5G plans and AI services."
+   },
+   {
+    "k": "Diversification",
+    "v": "Cloud, data centres and payments."
+   }
+  ],
+  "note": "Framework views are analysis built from the verified facts on this page, not company statements."
+ },
+ "glossary": {
+  "Revenue": "Total money earned from the business in a period, before costs.",
+  "Net profit": "What is left after all costs and taxes. The company's final earnings.",
+  "Consolidated": "Figures for the company together with its subsidiaries. 'Standalone' means the parent company alone.",
+  "EBITDA margin": "Operating profit before interest, tax and depreciation, as a % of sales. Shows how efficiently the core business runs.",
+  "Market share": "A company's sales as a % of the total sales of its industry.",
+  "Dividend": "Part of the profit paid to shareholders, per share.",
+  "Exceptional items": "One-time gains or costs, like selling a business. Remove them to see how the normal business is doing.",
+  "Attrition": "The % of employees who leave in a year. Also called employee turnover.",
+  "Volume growth": "Growth in the number of units sold, not just higher prices. The best sign of real demand.",
+  "Input costs": "What the company pays for raw materials, packing and fuel. When these rise faster than prices, margins fall.",
+  "Demerger": "Separating one business into a new, independent company.",
+  "BRSR": "Business Responsibility and Sustainability Report: an official yearly report on people, environment and governance that big listed companies must publish.",
+  "ARPU": "Average Revenue Per User: how much one customer pays the company in a month.",
+  "Churn": "The % of customers who leave for another operator in a month.",
+  "Spectrum": "Radio airwaves bought from the government to run mobile networks.",
+  "5G": "Fifth-generation mobile network with faster speed and quick response.",
+  "FWA": "Fixed Wireless Access: home internet through a 5G signal instead of a cable.",
+  "Postpaid": "Customers who pay a bill at the end of the month. They usually pay more and leave less.",
+  "TRAI": "Telecom Regulatory Authority of India, which makes rules on tariffs, quality and competition.",
+  "Capex": "Capital expenditure: money spent on towers, fibre, spectrum and equipment.",
+  "IPO": "Initial Public Offering: when a company first sells its shares to the public.",
+  "Gross revenue": "Sales value including GST. 'Revenue from operations' leaves GST out."
+ },
+ "roles": {
+  "Finance": {
+   "measured": [
+    "Revenue assurance",
+    "Capex tracking",
+    "Cost per site"
+   ],
+   "skills": [
+    "Excel",
+    "ARPU analysis",
+    "Budgeting"
+   ],
+   "tip": "Know ARPU and capex and explain how a small tariff hike adds a lot of profit.",
+   "kv": [
+    {
+     "k": "Revenue Q2 FY27",
+     "v": "₹60,878 cr",
+     "term": "Revenue"
+    },
+    {
+     "k": "Net profit Q2 FY27",
+     "v": "₹8,888 cr",
+     "term": "Net profit"
+    },
+    {
+     "k": "ARPU in India",
+     "v": "₹271",
+     "term": "ARPU"
+    },
+    {
+     "k": "Customers",
+     "v": "69.3 crore"
+    }
+   ]
+  },
+  "Marketing": {
+   "measured": [
+    "New customers",
+    "Churn",
+    "Share of high-value plans"
+   ],
+   "skills": [
+    "Segmentation",
+    "Digital marketing",
+    "Pricing basics"
+   ],
+   "tip": "Suggest one plan for students and explain who will buy it and why.",
+   "kv": [
+    {
+     "k": "Revenue Q2 FY27",
+     "v": "₹60,878 cr",
+     "term": "Revenue"
+    },
+    {
+     "k": "Net profit Q2 FY27",
+     "v": "₹8,888 cr",
+     "term": "Net profit"
+    },
+    {
+     "k": "ARPU in India",
+     "v": "₹271",
+     "term": "ARPU"
+    },
+    {
+     "k": "Customers",
+     "v": "69.3 crore"
+    }
+   ]
+  },
+  "HR": {
+   "measured": [
+    "Hiring speed",
+    "Digital skills training",
+    "Attrition"
+   ],
+   "skills": [
+    "Talent acquisition",
+    "HR analytics",
+    "Learning design"
+   ],
+   "tip": "Talk about training field and store teams for 5G and home broadband.",
+   "kv": [
+    {
+     "k": "Revenue Q2 FY27",
+     "v": "₹60,878 cr",
+     "term": "Revenue"
+    },
+    {
+     "k": "Leader",
+     "v": "Shashwat Sharma"
+    },
+    {
+     "k": "HQ",
+     "v": "New Delhi"
+    },
+    {
+     "k": "Sector",
+     "v": "Telecom"
+    }
+   ]
+  },
+  "Sales": {
+   "measured": [
+    "New connections",
+    "Recharge value",
+    "Distributor health"
+   ],
+   "skills": [
+    "Channel management",
+    "Field sales",
+    "Data tracking"
+   ],
+   "tip": "Prepare: 'How will you increase home broadband connections in a colony?'",
+   "kv": [
+    {
+     "k": "Revenue Q2 FY27",
+     "v": "₹60,878 cr",
+     "term": "Revenue"
+    },
+    {
+     "k": "Leader",
+     "v": "Shashwat Sharma"
+    },
+    {
+     "k": "HQ",
+     "v": "New Delhi"
+    },
+    {
+     "k": "Sector",
+     "v": "Telecom"
+    }
+   ]
+  },
+  "Operations": {
+   "measured": [
+    "Network uptime",
+    "Complaint resolution time",
+    "Installation time"
+   ],
+   "skills": [
+    "Process mapping",
+    "Vendor management",
+    "Excel"
+   ],
+   "tip": "Explain how you would cut the time to install broadband at home.",
+   "kv": [
+    {
+     "k": "Revenue Q2 FY27",
+     "v": "₹60,878 cr",
+     "term": "Revenue"
+    },
+    {
+     "k": "Leader",
+     "v": "Shashwat Sharma"
+    },
+    {
+     "k": "HQ",
+     "v": "New Delhi"
+    },
+    {
+     "k": "Sector",
+     "v": "Telecom"
+    }
+   ]
+  },
+  "Other": {
+   "measured": [
+    "Depends on the role"
+   ],
+   "skills": [
+    "Business basics",
+    "Communication",
+    "Excel"
+   ],
+   "tip": "Pick a role above to see role-specific preparation.",
+   "kv": [
+    {
+     "k": "Revenue Q2 FY27",
+     "v": "₹60,878 cr",
+     "term": "Revenue"
+    },
+    {
+     "k": "Leader",
+     "v": "Shashwat Sharma"
+    },
+    {
+     "k": "HQ",
+     "v": "New Delhi"
+    },
+    {
+     "k": "Sector",
+     "v": "Telecom"
+    }
+   ]
+  }
+ },
+ "interview": {
+  "steps_label": "Commonly reported by students for campus hiring. Not published officially, so confirm with your placement cell.",
+  "steps": [
+   {
+    "t": "Online test",
+    "d": "Aptitude, reasoning and English"
+   },
+   {
+    "t": "Group discussion",
+    "d": "For some roles, such as management trainee"
+   },
+   {
+    "t": "Personal interview",
+    "d": "Role knowledge, the company and HR questions"
+   }
+  ],
+  "questions": {
+   "Finance": [
+    {
+     "q": "Why does ARPU matter so much?",
+     "a": "Network cost is mostly fixed. If users pay a little more, most of the extra money becomes profit. Airtel's ARPU is ₹271."
+    },
+    {
+     "q": "Airtel's FY26 profit was affected by exceptional charges. What does that mean?",
+     "a": "There were one-time costs linked to regulatory and tax matters. We look at profit before such items to judge the normal business."
+    }
+   ],
+   "Marketing": [
+    {
+     "q": "How would you move a prepaid user to postpaid?",
+     "a": "Show family plan savings, content benefits and one bill, and keep the change paperless."
+    },
+    {
+     "q": "Jio is often cheaper. How should Airtel compete?",
+     "a": "Sell network quality, spam protection, service and bundles, not only price."
+    }
+   ],
+   "HR": [
+    {
+     "q": "How would you train store teams for home broadband sales?",
+     "a": "Short product videos, role-play, a checklist for house visits and weekly coaching on real calls."
+    }
+   ],
+   "Sales": [
+    {
+     "q": "How would you sell home broadband in a new colony?",
+     "a": "List the societies, meet the RWA, run a weekend demo, offer quick installation and ask happy users for referrals."
+    }
+   ],
+   "Operations": [
+    {
+     "q": "How would you reduce broadband complaints?",
+     "a": "Find the top three causes, fix repeat faults first, track first-time resolution and tell the customer the exact visit time."
+    }
+   ],
+   "Other": [
+    {
+     "q": "What is churn and how do you control it?",
+     "a": "Churn is customers leaving. Find who is likely to leave, fix network or service issues and give a suitable plan before they port out."
+    }
+   ],
+   "common": [
+    {
+     "q": "Who leads Airtel?",
+     "a": "Shashwat Sharma is MD & CEO, Airtel India; Gopal Vittal is Executive Vice Chairman; Sunil Bharti Mittal is Founder & Chairman."
+    },
+    {
+     "q": "What recent news caught your attention?",
+     "a": "For example: Profit rose 31% to ₹8,888 crore on revenue of ₹60,878 crore."
+    },
+    {
+     "q": "Why Airtel?",
+     "a": "Use the 'Why us?' draft and add your own reason."
+    }
+   ]
+  },
+  "why_us": "Airtel was built by an entrepreneur from Punjab and now serves about 69 crore customers in India and Africa. Its focus on quality customers and new services shows in 31% profit growth. I want to learn customer service and technology at scale through [your role].",
+  "ask": [
+   "How is Airtel preparing its teams for home broadband and AI-based customer service?",
+   "Which will grow faster for you in the next three years: mobile, home broadband or business services?",
+   "What does success look like for a new joiner in the first six months?"
+  ],
+  "gd": [
+   {
+    "t": "Are mobile tariffs in India too low?",
+    "for": "Higher tariffs help pay for better networks.",
+    "against": "Low-income users depend on cheap data for study, work and payments."
+   },
+   {
+    "t": "Will satellite internet replace mobile networks?",
+    "for": "It can reach villages and mountains without towers.",
+    "against": "Cost and capacity are limits; it will mostly fill gaps."
+   }
+  ],
+  "avoid": [
+   "Don't name Gopal Vittal as CEO; Shashwat Sharma has led Airtel India since January 2026.",
+   "Don't say Airtel works only in India; Africa is a major business.",
+   "Don't quote ARPU without the quarter; it changes every three months."
+  ],
+  "night": [
+   "MD & CEO, Airtel India: Shashwat Sharma",
+   "HQ: New Delhi · NSE: BHARTIARTL",
+   "Revenue Q2 FY27: ₹60,878 cr (+16.7%)",
+   "Net profit Q2 FY27: ₹8,888 cr (+31%)",
+   "ARPU in India: ₹271 (Q2 FY27 (₹256 a year ago))",
+   "Rivals: Reliance Jio, Vodafone Idea, BSNL, Tata Play (DTH)",
+   "Read 2 headlines from the live news",
+   "Practise 'Why us?' in under 60 seconds",
+   "Keep 2 questions ready to ask them",
+   "Know your role's 3 key terms"
+  ]
+ },
+ "quiz": [
+  {
+   "q": "Who is MD & CEO of Airtel India?",
+   "o": [
+    "Gopal Vittal",
+    "Shashwat Sharma",
+    "Akash Ambani"
+   ],
+   "a": 1
+  },
+  {
+   "q": "Airtel's ARPU in Q2 FY27 was:",
+   "o": [
+    "₹171",
+    "₹371",
+    "₹271"
+   ],
+   "a": 2
+  },
+  {
+   "q": "Who founded Airtel?",
+   "o": [
+    "Sunil Bharti Mittal",
+    "Mukesh Ambani",
+    "Kumar Mangalam Birla"
+   ],
+   "a": 0
+  },
+  {
+   "q": "Apart from India, Airtel is big in:",
+   "o": [
+    "Europe",
+    "Africa",
+    "South America"
+   ],
+   "a": 1
+  },
+  {
+   "q": "Profit growth in Q2 FY27 was:",
+   "o": [
+    "3%",
+    "−31%",
+    "31%"
+   ],
+   "a": 2
+  }
+ ],
+ "checked": "25 Dec 2026"
+}

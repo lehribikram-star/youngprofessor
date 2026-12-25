@@ -1,0 +1,877 @@
+{
+ "id": "colgate-palmolive-india",
+ "name": "Colgate-Palmolive (India)",
+ "short": "CP",
+ "color": "#D2010D",
+ "line": "Oral-care company behind Colgate toothpaste and brushes, and Palmolive personal care in India",
+ "sector": "FMCG",
+ "hq": "Mumbai, Maharashtra",
+ "listed": "NSE: COLPAL · BSE: 500830",
+ "website": "https://www.colgatepalmolive.co.in",
+ "news_query": "Colgate-Palmolive India",
+ "src": {
+  "q2": {
+   "label": "Q2 FY27 results (exchange4media)",
+   "url": "https://www.exchange4media.com/marketing-news/colgate-palmolive-q2-profit-rises-4-as-company-steps-up-advertising-investments-159400.html"
+  },
+  "q2b": {
+   "label": "Q2 FY27 results and dividend (Investywise)",
+   "url": "https://www.investywise.com/colgate-palmolive-india-limited-q2-fy27-financial-results-and-dividend-declaration"
+  },
+  "q2c": {
+   "label": "Shares hit 52-week low after Q2 (Upstox)",
+   "url": "https://upstox.com/news/market-news/stocks/colgate-palmolive-india-shares-hit-52-week-low-as-q2-margin-slip-here-s-what-jefferies-goldman-sachs-analysts-said/article-202287/"
+  },
+  "fy": {
+   "label": "FY26 results (Outlook Business)",
+   "url": "https://www.outlookbusiness.com/corporate/colgate-india-reports-9-sales-growth-in-q4-despite-flat-profit-declares-24-dividend"
+  },
+  "fyb": {
+   "label": "FY26 results (company investor site)",
+   "url": "https://www.colgateinvestors.co.in/news/Announcement-of-Results-for-the-Quarter-and-Year-Ended-March-31,-2026"
+  },
+  "ceo": {
+   "label": "Manish Anandani named MD & CEO (Outlook Business)",
+   "url": "https://www.outlookbusiness.com/corporate/colgate-palmolive-elevates-prabha-narasimhan-to-apac-rolenames-manish-anandani-as-mdceo-for-india"
+  },
+  "ceo2": {
+   "label": "CEO change (exchange4media)",
+   "url": "https://www.exchange4media.com/people-movement-news/colgate-palmolive-appoints-manish-anandani-as-md-ceo-for-india-157520.html"
+  },
+  "about": {
+   "label": "About us (company investor site)",
+   "url": "https://www.colgateinvestors.co.in/about-us"
+  },
+  "ar": {
+   "label": "Annual & ESG Report 2025-26 (company)",
+   "url": "https://www.colgateinvestors.co.in/pdf/colgate-annual-report-2025-26.pdf"
+  }
+ },
+ "tiles": [
+  {
+   "v": 5984,
+   "fmt": "cr",
+   "label": "Net sales FY26",
+   "sub": "Year to Mar 2026 · flat",
+   "term": "Revenue"
+  },
+  {
+   "v": 1325,
+   "fmt": "cr",
+   "label": "Net profit FY26",
+   "sub": "Year to Mar 2026 · −7.7%",
+   "term": "Net profit"
+  },
+  {
+   "v": 342,
+   "fmt": "cr",
+   "label": "Net profit Q2 FY27",
+   "sub": "Jul–Sep 2026 · +4.3%",
+   "term": "Net profit"
+  }
+ ],
+ "kpis": [
+  {
+   "v": "₹1,692 cr",
+   "k": "Net sales Q2 FY27",
+   "s": "+12.2%"
+  },
+  {
+   "v": "₹342 cr",
+   "k": "Net profit Q2 FY27",
+   "s": "+4.3%"
+  },
+  {
+   "v": "₹24",
+   "k": "Interim dividend",
+   "s": "per share, Q2 FY27"
+  },
+  {
+   "v": "4",
+   "k": "Factories in India",
+   "s": "Annual report 2025-26"
+  }
+ ],
+ "brief": [
+  {
+   "t": "Colgate-Palmolive (India) has sold oral-care products here since 1937, when hand-carts were used to distribute dental cream. Its parent is based in New York.",
+   "s": [
+    "about",
+    "ar"
+   ]
+  },
+  {
+   "t": "New leader: Manish Anandani became MD & CEO on 28 September 2026. Prabha Narasimhan moved to an Asia-Pacific marketing role.",
+   "s": [
+    "ceo",
+    "ceo2"
+   ]
+  },
+  {
+   "t": "Q2 FY27 net sales rose 12.2% to ₹1,692 crore, but profit rose only 4.3% to ₹342 crore as it spent more on brands.",
+   "s": [
+    "q2",
+    "q2b"
+   ]
+  },
+  {
+   "t": "The share hit a 52-week low after results because margins slipped.",
+   "s": [
+    "q2c"
+   ]
+  },
+  {
+   "t": "FY26 was weak: sales were flat at ₹5,984 crore and profit fell 7.7% to ₹1,325 crore.",
+   "s": [
+    "fy",
+    "fyb"
+   ]
+  }
+ ],
+ "timeline": [
+  {
+   "y": "1937",
+   "t": "The company is set up in India on 23 September.",
+   "s": [
+    "about"
+   ]
+  },
+  {
+   "y": "Sep 2018",
+   "t": "Mukul Deoras becomes Chairperson.",
+   "s": [
+    "ar"
+   ]
+  },
+  {
+   "y": "Aug 2026",
+   "t": "Announces its CEO change.",
+   "s": [
+    "ceo",
+    "ceo2"
+   ]
+  },
+  {
+   "y": "Sep 2026",
+   "t": "Manish Anandani takes charge as MD & CEO.",
+   "s": [
+    "ceo"
+   ]
+  },
+  {
+   "y": "Oct 2026",
+   "t": "Q2 FY27 net sales grow 12.2%.",
+   "s": [
+    "q2",
+    "q2b"
+   ]
+  }
+ ],
+ "model": {
+  "how": "Colgate India makes toothpaste, toothbrushes, mouthwash and personal-care products in four factories and sells them through one of the country's widest distribution networks. It earns from a trusted brand, repeat purchase and better-priced products.",
+  "flow": [
+   "Buys ingredients and packing",
+   "Makes toothpaste, brushes and personal care",
+   "Sells through shops, chemists and apps",
+   "Profit after costs, ads, royalty and tax"
+  ],
+  "facts": [
+   {
+    "k": "Sales growth Q2 FY27",
+    "v": "+12.2%",
+    "term": "Revenue",
+    "s": [
+     "q2",
+     "q2b"
+    ]
+   },
+   {
+    "k": "Profit growth without one-offs",
+    "v": "+5.5%",
+    "term": "Exceptional items",
+    "s": [
+     "q2b",
+     "q2c"
+    ]
+   }
+  ]
+ },
+ "industry": {
+  "regulator": "FSSAI (food), BIS standards, and ASCI for advertising",
+  "points": [
+   "Demand depends on rural incomes, inflation and GST rates.",
+   "Quick-commerce apps and new digital-first brands are changing how everyday products are sold.",
+   "Most Indians already use toothpaste, so growth comes from brushing twice a day, better products and higher prices."
+  ],
+  "s": [
+   "about",
+   "ar"
+  ]
+ },
+ "people": [
+  {
+   "ini": "MA",
+   "name": "Manish Anandani",
+   "role": "MD & CEO",
+   "since": "since 28 Sep 2026",
+   "note": "A former Colgate manager who led Kenvue in India and South Asia.",
+   "s": [
+    "ceo",
+    "ceo2"
+   ]
+  },
+  {
+   "ini": "MD",
+   "name": "Mukul Deoras",
+   "role": "Chairperson",
+   "since": "since Sep 2018",
+   "note": "Also heads Colgate-Palmolive's Asia Pacific division.",
+   "s": [
+    "ar"
+   ]
+  }
+ ],
+ "people_changes": [
+  {
+   "t": "Prabha Narasimhan, MD & CEO for four years, became Executive Vice President, Marketing, Asia-Pacific.",
+   "s": [
+    "ceo",
+    "ceo2"
+   ]
+  }
+ ],
+ "numbers": {
+  "fy": "FY 2025-26 (year to 31 Mar 2026)",
+  "rows": [
+   {
+    "k": "Net sales FY26",
+    "v": "₹5,984 cr (flat)",
+    "term": "Revenue",
+    "s": [
+     "fy",
+     "fyb"
+    ]
+   },
+   {
+    "k": "Net profit FY26",
+    "v": "₹1,325 cr (−7.7%)",
+    "term": "Net profit",
+    "s": [
+     "fy",
+     "fyb"
+    ]
+   },
+   {
+    "k": "Net sales Q2 FY27",
+    "v": "₹1,692 cr (+12.2%)",
+    "term": "Revenue",
+    "s": [
+     "q2",
+     "q2b"
+    ]
+   },
+   {
+    "k": "Net profit Q2 FY27",
+    "v": "₹342 cr (+4.3%)",
+    "term": "Net profit",
+    "s": [
+     "q2",
+     "q2b"
+    ]
+   }
+  ],
+  "latest": {
+   "label": "Latest quarter: Q2 FY27 (Jul–Sep 2026)",
+   "points": [
+    {
+     "t": "Net sales rose 12.2% to ₹1,692 crore on strong toothpaste volumes and pricing.",
+     "s": [
+      "q2",
+      "q2b"
+     ],
+     "term": "Revenue"
+    },
+    {
+     "t": "Profit rose 4.3% to ₹342 crore; without one-offs it grew 5.5%.",
+     "s": [
+      "q2",
+      "q2b"
+     ],
+     "term": "Net profit"
+    },
+    {
+     "t": "The company increased spending on brand building and premium products.",
+     "s": [
+      "q2"
+     ],
+     "term": "Premiumisation"
+    }
+   ]
+  },
+  "say": "Colgate India returned to double-digit sales growth last quarter after a flat FY26, and it has a new CEO since late September."
+ },
+ "rivals": {
+  "metric": "Main competitors",
+  "names": [
+   "Dabur",
+   "Hindustan Unilever",
+   "Patanjali",
+   "Haleon (Sensodyne)",
+   "Vicco"
+  ],
+  "note": "Dabur and Patanjali in herbal, HUL (Pepsodent, Closeup), Haleon (Sensodyne) in sensitive teeth."
+ },
+ "network": {
+  "rows": [
+   {
+    "k": "In India since",
+    "v": "1937"
+   },
+   {
+    "k": "Factories",
+    "v": "4"
+   },
+   {
+    "k": "Head office",
+    "v": "Mumbai"
+   }
+  ],
+  "local": "Colgate has a factory at Baddi in Himachal Pradesh, close to Punjab and Chandigarh. Sales roles cover shops and chemists across the region.",
+  "s": [
+   "about",
+   "ar"
+  ]
+ },
+ "employer": null,
+ "csr": {
+  "t": "We have not yet confirmed this company's CSR projects with two trusted sources, so we have left them out. Read the CSR section of its latest annual report before your interview.",
+  "s": []
+ },
+ "swot": {
+  "s": [
+   {
+    "t": "Market leader in oral care in India",
+    "s": [
+     "about"
+    ]
+   },
+   {
+    "t": "Sales growth back to 12.2% in Q2 FY27",
+    "s": [
+     "q2"
+    ]
+   }
+  ],
+  "w": [
+   {
+    "t": "FY26 sales flat and profit down",
+    "s": [
+     "fy"
+    ]
+   },
+   {
+    "t": "Depends heavily on toothpaste",
+    "s": [
+     "about"
+    ]
+   }
+  ],
+  "o": [
+   {
+    "t": "Premium toothpaste and personal care",
+    "s": [
+     "q2"
+    ]
+   },
+   {
+    "t": "Digital and quick-commerce sales",
+    "s": [
+     "ceo2"
+    ]
+   }
+  ],
+  "t": [
+   {
+    "t": "Herbal rivals such as Dabur and Patanjali",
+    "s": [
+     "about"
+    ]
+   },
+   {
+    "t": "Margins slipped in Q2 FY27",
+    "s": [
+     "q2c"
+    ]
+   }
+  ]
+ },
+ "bcg": null,
+ "bcg_note": "A BCG matrix needs market-share data for each category, which is not published in one official place, so we don't plot one. In interviews, discuss which category is growing fastest and why.",
+ "frameworks": {
+  "porter": [
+   {
+    "k": "Rivalry",
+    "v": "Very high. Many national, regional and new digital brands fight for shelf space."
+   },
+   {
+    "k": "New entrants",
+    "v": "Medium. D2C brands start easily online, but national distribution is hard to build."
+   },
+   {
+    "k": "Substitutes",
+    "v": "High. Shoppers switch between brands and private labels easily."
+   },
+   {
+    "k": "Buyer power",
+    "v": "Rising. Modern trade and quick-commerce apps negotiate harder on margins."
+   },
+   {
+    "k": "Supplier power",
+    "v": "Medium. Prices of palm oil, crude-linked chemicals and crops swing costs."
+   }
+  ],
+  "pestle": [
+   {
+    "k": "Political",
+    "v": "GST rates and government rural schemes affect demand."
+   },
+   {
+    "k": "Economic",
+    "v": "Inflation and rural incomes drive volumes."
+   },
+   {
+    "k": "Social",
+    "v": "Young consumers want premium, natural and convenient products."
+   },
+   {
+    "k": "Technological",
+    "v": "Quick commerce, e-commerce and AI-led consumer insights."
+   },
+   {
+    "k": "Legal",
+    "v": "Food safety, labelling and advertising rules."
+   },
+   {
+    "k": "Environmental",
+    "v": "Plastic packaging and water use are under scrutiny."
+   }
+  ],
+  "fourp": [
+   {
+    "k": "Product",
+    "v": "Many brands across price points and pack sizes."
+   },
+   {
+    "k": "Price",
+    "v": "Low-price small packs for rural India, premium variants for cities."
+   },
+   {
+    "k": "Place",
+    "v": "Kirana shops, modern trade, e-commerce and quick commerce."
+   },
+   {
+    "k": "Promotion",
+    "v": "TV and digital advertising, influencers, in-store displays."
+   }
+  ],
+  "ansoff": [
+   {
+    "k": "Market penetration",
+    "v": "Reach more shops and households with existing brands."
+   },
+   {
+    "k": "Market development",
+    "v": "Grow in rural India and exports."
+   },
+   {
+    "k": "Product development",
+    "v": "Premium and health-focused variants."
+   },
+   {
+    "k": "Diversification",
+    "v": "New categories and acquisitions of digital-first brands."
+   }
+  ],
+  "note": "Framework views are analysis built from the verified facts on this page, not company statements."
+ },
+ "glossary": {
+  "FMCG": "Fast-Moving Consumer Goods: everyday products like soap, tea, biscuits, sold quickly at low prices.",
+  "Net profit": "What is left after all costs and taxes. The company's final earnings.",
+  "EBITDA margin": "Operating profit before interest, tax and depreciation, as a % of sales. Shows how efficiently the core business runs.",
+  "Underlying sales growth": "Sales growth after removing one-off effects (like acquisitions or tax changes). Shows real demand.",
+  "Underlying volume growth": "Growth in the number of units sold, not just higher prices. The best sign of real consumer demand.",
+  "Distribution reach": "How many shops and outlets stock the company's products.",
+  "General trade": "Small neighbourhood kirana shops, the backbone of FMCG sales in India.",
+  "Modern trade": "Supermarkets and organised retail chains like DMart or Reliance Smart.",
+  "Quick commerce": "10–30 minute delivery apps like Blinkit, Zepto and Swiggy Instamart.",
+  "Premiumisation": "Consumers moving to higher-priced, better products, which raises profit per unit.",
+  "Brand equity": "The value a brand adds because people know, trust and prefer it.",
+  "Demerger": "Separating one business into a new, independent company.",
+  "Segment": "A separate business line reported on its own in the company's results.",
+  "Attrition": "The % of employees who leave in a year. Also called employee turnover.",
+  "Dividend": "Part of the profit paid to shareholders, per share.",
+  "BRSR": "Business Responsibility and Sustainability Report: an official yearly report on people, environment and governance that big listed companies must publish.",
+  "Revenue": "Total money earned from the business in a period, before costs.",
+  "Consolidated": "Figures for the company together with its subsidiaries. 'Standalone' means the parent company alone.",
+  "Market share": "A company's sales as a % of the total sales of its industry.",
+  "Exceptional items": "One-time gains or costs, like selling a business. Remove them to see how the normal business is doing.",
+  "Volume growth": "Growth in the number of units sold, not just higher prices. The best sign of real demand.",
+  "Input costs": "What the company pays for raw materials, packing and fuel. When these rise faster than prices, margins fall."
+ },
+ "roles": {
+  "Finance": {
+   "measured": [
+    "Accuracy of monthly closing",
+    "Cost savings found",
+    "Quality of business analysis"
+   ],
+   "skills": [
+    "Excel and financial modelling",
+    "Reading a P&L",
+    "Costing and margin analysis"
+   ],
+   "tip": "Know revenue, profit and margin, and why volume growth matters more than price growth.",
+   "kv": [
+    {
+     "k": "Net sales Q2 FY27",
+     "v": "₹1,692 cr",
+     "term": "Revenue"
+    },
+    {
+     "k": "Net profit Q2 FY27",
+     "v": "₹342 cr",
+     "term": "Net profit"
+    },
+    {
+     "k": "Interim dividend",
+     "v": "₹24",
+     "term": "Dividend"
+    },
+    {
+     "k": "Factories in India",
+     "v": "4"
+    }
+   ]
+  },
+  "Marketing": {
+   "measured": [
+    "Market share and brand growth",
+    "Campaign results",
+    "New product success"
+   ],
+   "skills": [
+    "Consumer insight",
+    "Brand positioning",
+    "Digital and quick-commerce marketing"
+   ],
+   "tip": "Pick one brand you use, know its target customer, and suggest one idea to grow it.",
+   "kv": [
+    {
+     "k": "Net sales Q2 FY27",
+     "v": "₹1,692 cr",
+     "term": "Revenue"
+    },
+    {
+     "k": "Net profit Q2 FY27",
+     "v": "₹342 cr",
+     "term": "Net profit"
+    },
+    {
+     "k": "Interim dividend",
+     "v": "₹24",
+     "term": "Dividend"
+    },
+    {
+     "k": "Factories in India",
+     "v": "4"
+    }
+   ]
+  },
+  "HR": {
+   "measured": [
+    "Hiring quality and speed",
+    "Retention of key talent",
+    "Engagement scores"
+   ],
+   "skills": [
+    "Talent acquisition",
+    "Performance management",
+    "HR analytics"
+   ],
+   "tip": "FMCG companies value leadership and frontline sales talent. Talk about building capability in sales teams.",
+   "kv": [
+    {
+     "k": "Net sales Q2 FY27",
+     "v": "₹1,692 cr",
+     "term": "Revenue"
+    },
+    {
+     "k": "Leader",
+     "v": "Manish Anandani"
+    },
+    {
+     "k": "HQ",
+     "v": "Mumbai"
+    },
+    {
+     "k": "Sector",
+     "v": "FMCG"
+    }
+   ]
+  },
+  "Sales": {
+   "measured": [
+    "Secondary sales and distribution reach",
+    "New outlets added",
+    "Collections and stock levels"
+   ],
+   "skills": [
+    "Distributor management",
+    "Retail negotiation",
+    "Data-based beat planning"
+   ],
+   "tip": "Expect 'How will you increase sales in a town where our brand is weak?' Talk about outlets, displays and schemes.",
+   "kv": [
+    {
+     "k": "Net sales Q2 FY27",
+     "v": "₹1,692 cr",
+     "term": "Revenue"
+    },
+    {
+     "k": "Leader",
+     "v": "Manish Anandani"
+    },
+    {
+     "k": "HQ",
+     "v": "Mumbai"
+    },
+    {
+     "k": "Sector",
+     "v": "FMCG"
+    }
+   ]
+  },
+  "Operations": {
+   "measured": [
+    "On-time, in-full delivery",
+    "Inventory days",
+    "Cost per unit"
+   ],
+   "skills": [
+    "Supply chain basics",
+    "Excel",
+    "Process improvement"
+   ],
+   "tip": "Talk about reducing stock-outs and wastage across many small shops.",
+   "kv": [
+    {
+     "k": "Net sales Q2 FY27",
+     "v": "₹1,692 cr",
+     "term": "Revenue"
+    },
+    {
+     "k": "Leader",
+     "v": "Manish Anandani"
+    },
+    {
+     "k": "HQ",
+     "v": "Mumbai"
+    },
+    {
+     "k": "Sector",
+     "v": "FMCG"
+    }
+   ]
+  },
+  "Other": {
+   "measured": [
+    "Depends on the role"
+   ],
+   "skills": [
+    "Business basics",
+    "Communication",
+    "Excel"
+   ],
+   "tip": "Pick a role above to see role-specific preparation.",
+   "kv": [
+    {
+     "k": "Net sales Q2 FY27",
+     "v": "₹1,692 cr",
+     "term": "Revenue"
+    },
+    {
+     "k": "Leader",
+     "v": "Manish Anandani"
+    },
+    {
+     "k": "HQ",
+     "v": "Mumbai"
+    },
+    {
+     "k": "Sector",
+     "v": "FMCG"
+    }
+   ]
+  }
+ },
+ "interview": {
+  "steps_label": "Commonly reported by students for campus hiring. Not published officially, so confirm with your placement cell.",
+  "steps": [
+   {
+    "t": "Online test",
+    "d": "Aptitude, reasoning and English"
+   },
+   {
+    "t": "Group discussion",
+    "d": "For some roles, such as management trainee"
+   },
+   {
+    "t": "Personal interview",
+    "d": "Role knowledge, the company and HR questions"
+   }
+  ],
+  "questions": {
+   "Finance": [
+    {
+     "q": "Why did the share fall when sales grew 12%?",
+     "a": "Profit grew only about 4% and margins slipped because of higher spending. Investors look at profit quality, not only sales."
+    },
+    {
+     "q": "What are one-offs in results?",
+     "a": "Unusual costs or gains that will not repeat. Without them, Colgate's Q2 profit grew 5.5% instead of 4.3%."
+    }
+   ],
+   "Marketing": [
+    {
+     "q": "How would you get people to brush twice a day?",
+     "a": "Use dentists and schools, link night brushing with a simple benefit, and offer a family habit chart."
+    },
+    {
+     "q": "How would you sell a premium toothpaste in a price-sensitive market?",
+     "a": "Pick one clear need such as whitening or sensitivity, sell small packs and use chemists and quick commerce."
+    }
+   ],
+   "HR": [
+    {
+     "q": "How would you keep good salespeople at Colgate India?",
+     "a": "Fair territories, quick incentive payouts, training, and a clear path from sales officer to area manager."
+    }
+   ],
+   "Sales": [
+    {
+     "q": "How would you increase Colgate India's sales in a town where the brand is weak?",
+     "a": "Map the shops, add new outlets, fix display and stock, run a small trade scheme and track sales by beat every week."
+    }
+   ],
+   "Operations": [
+    {
+     "q": "How would you reduce stock-outs in small shops?",
+     "a": "Better demand forecasting, tracking distributor stock daily, fixed delivery days and faster replenishment."
+    }
+   ],
+   "Other": [
+    {
+     "q": "What is general trade, modern trade and quick commerce?",
+     "a": "General trade is kirana shops, modern trade is supermarket chains, and quick commerce is 10 to 30 minute delivery apps. Each needs different packs and margins."
+    }
+   ],
+   "common": [
+    {
+     "q": "Who leads Colgate India?",
+     "a": "Manish Anandani is MD & CEO; Mukul Deoras is Chairperson."
+    },
+    {
+     "q": "What recent news caught your attention?",
+     "a": "For example: Net sales rose 12.2% to ₹1,692 crore on strong toothpaste volumes and pricing."
+    },
+    {
+     "q": "Why Colgate India?",
+     "a": "Use the 'Why us?' draft and add your own reason."
+    }
+   ]
+  },
+  "why_us": "Colgate is a name most Indian families trust, with nearly 90 years in the country. It has just returned to 12% sales growth and has a new CEO with a chance to push premium and digital products. I want to learn how a market leader keeps growing and contribute to [your role].",
+  "ask": [
+   "How is the company growing beyond toothpaste?",
+   "How is quick commerce changing the way your sales teams work?",
+   "What does success look like for a new joiner in the first six months?"
+  ],
+  "gd": [
+   {
+    "t": "Will quick commerce kill the kirana store?",
+    "for": "City shoppers like 10-minute delivery and app offers.",
+    "against": "Kiranas know their customers, give credit and still serve most of small-town India."
+   },
+   {
+    "t": "Should food brands print bigger health warnings on packs?",
+    "for": "Clear labels help people make healthy choices.",
+    "against": "One label can mislead; portion size and habits matter more."
+   }
+  ],
+  "avoid": [
+   "Don't name Prabha Narasimhan as CEO; Manish Anandani took charge on 28 September 2026.",
+   "Don't say FY26 was a growth year; sales were flat and profit fell.",
+   "Don't confuse Colgate India (listed here) with its New York parent."
+  ],
+  "night": [
+   "MD & CEO: Manish Anandani",
+   "HQ: Mumbai · NSE: COLPAL",
+   "Net sales Q2 FY27: ₹1,692 cr (+12.2%)",
+   "Net profit Q2 FY27: ₹342 cr (+4.3%)",
+   "Interim dividend: ₹24 (per share, Q2 FY27)",
+   "Rivals: Dabur, Hindustan Unilever, Patanjali, Haleon (Sensodyne)",
+   "Read 2 headlines from the live news",
+   "Practise 'Why us?' in under 60 seconds",
+   "Keep 2 questions ready to ask them",
+   "Know your role's 3 key terms"
+  ]
+ },
+ "quiz": [
+  {
+   "q": "Who is MD & CEO now?",
+   "o": [
+    "Prabha Narasimhan",
+    "Manish Anandani",
+    "Ram Raghavan"
+   ],
+   "a": 1
+  },
+  {
+   "q": "Net sales growth in Q2 FY27 was:",
+   "o": [
+    "2.2%",
+    "22%",
+    "12.2%"
+   ],
+   "a": 2
+  },
+  {
+   "q": "Colgate India was set up in:",
+   "o": [
+    "1937",
+    "1975",
+    "1991"
+   ],
+   "a": 0
+  },
+  {
+   "q": "Which toothpaste is NOT from Colgate?",
+   "o": [
+    "Colgate Strong Teeth",
+    "Pepsodent",
+    "Colgate MaxFresh"
+   ],
+   "a": 1
+  },
+  {
+   "q": "FY26 profit of Colgate India:",
+   "o": [
+    "Rose 20%",
+    "Doubled",
+    "Fell 7.7%"
+   ],
+   "a": 2
+  }
+ ],
+ "checked": "25 Dec 2026"
+}

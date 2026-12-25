@@ -1,0 +1,878 @@
+{
+ "id": "dmart",
+ "name": "DMart (Avenue Supermarts)",
+ "short": "DM",
+ "color": "#00843D",
+ "line": "Value supermarket chain known for low prices every day, started by investor Radhakishan Damani",
+ "sector": "Retail",
+ "hq": "Mumbai, Maharashtra",
+ "listed": "NSE: DMART · BSE: 540376",
+ "website": "https://www.dmartindia.com",
+ "news_query": "DMart Avenue Supermarts",
+ "src": {
+  "q2": {
+   "label": "Q2 FY27 results (Outlook Business)",
+   "url": "https://www.outlookbusiness.com/corporate/d-mart-q2-results-profit-rises-85-to-743-cr"
+  },
+  "q2b": {
+   "label": "Q2 FY27 results (NewsBytes)",
+   "url": "https://www.newsbytesapp.com/news/business/avenue-supermarts-reports-8-5-rise-in-q2-profit/story"
+  },
+  "q2c": {
+   "label": "Why the share fell after Q2 (Upstox)",
+   "url": "https://upstox.com/news/market-news/stocks/key-factors-behind-d-mart-s-share-price-plunging-4-on-monday-here-is-what-investors-should-know/article-201665/"
+  },
+  "fy": {
+   "label": "FY26 results (Upstox)",
+   "url": "https://upstox.com/news/market-news/earnings/d-mart-parent-avenue-supermarts-q4-profit-jumps-19-yo-y-to-657-crore-ebitda-surges-27/article-193030/"
+  },
+  "fyb": {
+   "label": "FY26 results (DSIJ)",
+   "url": "https://insights.dsij.in/dsijarticledetail/radhakishan-damani-backed-consumer-services-company-announces-q4-results-share-price-falls-3-despite-pat-rising-19-yoy-id021-56866"
+  },
+  "ready": {
+   "label": "DMart Ready leaves 7 cities (Outlook Business)",
+   "url": "https://www.outlookbusiness.com/corporate/dmart-shuts-online-grocery-operations-in-7-cities-focuses-on-metros"
+  },
+  "hr": {
+   "label": "Wikipedia (with citations)",
+   "url": "https://en.wikipedia.org/wiki/DMart"
+  }
+ },
+ "tiles": [
+  {
+   "v": 68821,
+   "fmt": "cr",
+   "label": "Revenue FY26",
+   "sub": "Year to Mar 2026 · +15.9%",
+   "term": "Revenue"
+  },
+  {
+   "v": 2970,
+   "fmt": "cr",
+   "label": "Net profit FY26",
+   "sub": "Year to Mar 2026 · +9.7%",
+   "term": "Net profit"
+  },
+  {
+   "v": 518,
+   "fmt": "num",
+   "label": "Stores",
+   "sub": "30 September 2026",
+   "term": "Footfall"
+  }
+ ],
+ "kpis": [
+  {
+   "v": "₹19,644 cr",
+   "k": "Revenue Q2 FY27",
+   "s": "+17.8%"
+  },
+  {
+   "v": "₹743 cr",
+   "k": "Net profit Q2 FY27",
+   "s": "+8.5%"
+  },
+  {
+   "v": "518",
+   "k": "Stores",
+   "s": "15 added in the quarter"
+  },
+  {
+   "v": "9.5%",
+   "k": "Growth of older stores",
+   "s": "Q2 FY27, 2 years and older"
+  }
+ ],
+ "brief": [
+  {
+   "t": "DMart sells groceries, home items and clothes at low prices every day. Radhakishan Damani started it, and the first store opened in Powai, Mumbai, in 2002.",
+   "s": [
+    "hr"
+   ]
+  },
+  {
+   "t": "Anshul Asawa is MD & CEO.",
+   "s": [
+    "q2",
+    "hr"
+   ]
+  },
+  {
+   "t": "Q2 FY27 revenue rose 17.8% to ₹19,644 crore and profit 8.5% to ₹743 crore; it had 518 stores.",
+   "s": [
+    "q2",
+    "q2b"
+   ]
+  },
+  {
+   "t": "Profit grew slower than sales because costs rose; the share fell after results.",
+   "s": [
+    "q2c"
+   ]
+  },
+  {
+   "t": "Its online arm DMart Ready left seven cities in 2026 to focus on fewer, larger ones.",
+   "s": [
+    "ready"
+   ]
+  }
+ ],
+ "timeline": [
+  {
+   "y": "2002",
+   "t": "The first store opens in Powai, Mumbai.",
+   "s": [
+    "hr"
+   ]
+  },
+  {
+   "y": "Dec 2016",
+   "t": "Starts DMart Ready for online orders.",
+   "s": [
+    "hr"
+   ]
+  },
+  {
+   "y": "Mar 2017",
+   "t": "Lists on NSE and BSE.",
+   "s": [
+    "hr"
+   ]
+  },
+  {
+   "y": "Mar 2026",
+   "t": "Reaches 500 stores.",
+   "s": [
+    "fy",
+    "hr"
+   ]
+  },
+  {
+   "y": "Jul 2026",
+   "t": "DMart Ready exits seven cities.",
+   "s": [
+    "ready"
+   ]
+  },
+  {
+   "y": "Oct 2026",
+   "t": "Store count reaches 518.",
+   "s": [
+    "q2"
+   ]
+  }
+ ],
+ "model": {
+  "how": "DMart buys in bulk, pays suppliers quickly, keeps stores simple and usually owns the building. Low costs allow low prices, low prices bring crowds, and stock sells fast. Small profit on each item adds up to a big total.",
+  "flow": [
+   "Buys in bulk and pays suppliers fast",
+   "Runs simple, mostly owned stores",
+   "Sells at low prices every day",
+   "Earns through volume and fast stock movement"
+  ],
+  "facts": [
+   {
+    "k": "Operating margin Q2 FY27 (standalone)",
+    "v": "7.3%",
+    "term": "EBITDA margin",
+    "s": [
+     "q2c"
+    ]
+   },
+   {
+    "k": "Stores added in FY26",
+    "v": "85",
+    "term": "Capex",
+    "s": [
+     "fy",
+     "fyb"
+    ]
+   }
+  ]
+ },
+ "industry": {
+  "regulator": "FSSAI (food sold), Legal Metrology (weights and prices), and state shop laws",
+  "points": [
+   "Quick commerce is pushing store chains to deliver faster.",
+   "Retail margins are thin, so volume, stock control and rent decide profit.",
+   "DMart opened a record number of stores in FY26, yet quick commerce is taking some city shoppers."
+  ],
+  "s": [
+   "fy",
+   "ready"
+  ]
+ },
+ "people": [
+  {
+   "ini": "AA",
+   "name": "Anshul Asawa",
+   "role": "MD & CEO",
+   "since": "",
+   "note": "Earlier at Unilever; leads the store business.",
+   "s": [
+    "q2",
+    "fy"
+   ]
+  },
+  {
+   "ini": "RD",
+   "name": "Radhakishan Damani",
+   "role": "Founder",
+   "since": "",
+   "note": "Well-known investor and promoter.",
+   "s": [
+    "q2b",
+    "hr"
+   ]
+  }
+ ],
+ "people_changes": [],
+ "numbers": {
+  "fy": "FY 2025-26 (year to 31 Mar 2026, consolidated)",
+  "rows": [
+   {
+    "k": "Revenue FY26",
+    "v": "₹68,821 cr (+15.9%)",
+    "term": "Revenue",
+    "s": [
+     "fy",
+     "fyb"
+    ]
+   },
+   {
+    "k": "Net profit FY26",
+    "v": "₹2,970 cr (+9.7%)",
+    "term": "Net profit",
+    "s": [
+     "fy",
+     "fyb"
+    ]
+   },
+   {
+    "k": "Revenue Q2 FY27",
+    "v": "₹19,644 cr (+17.8%)",
+    "term": "Revenue",
+    "s": [
+     "q2",
+     "q2b"
+    ]
+   },
+   {
+    "k": "Net profit Q2 FY27",
+    "v": "₹743 cr (+8.5%)",
+    "term": "Net profit",
+    "s": [
+     "q2",
+     "q2b"
+    ]
+   }
+  ],
+  "latest": {
+   "label": "Latest quarter: Q2 FY27 (Jul–Sep 2026, consolidated)",
+   "points": [
+    {
+     "t": "Revenue rose 17.8% to ₹19,644 crore; profit rose 8.5% to ₹743 crore.",
+     "s": [
+      "q2",
+      "q2b"
+     ],
+     "term": "Net profit"
+    },
+    {
+     "t": "Fifteen new stores took the total to 518.",
+     "s": [
+      "q2"
+     ],
+     "term": "Footfall"
+    },
+    {
+     "t": "Operating margin slipped to 7.3% from 7.6% (standalone).",
+     "s": [
+      "q2c"
+     ],
+     "term": "EBITDA margin"
+    }
+   ]
+  },
+  "say": "DMart's sales grew almost 18% last quarter and it now has 518 stores, but profit grew more slowly at 8.5%."
+ },
+ "rivals": {
+  "metric": "Main competitors",
+  "names": [
+   "Reliance Smart",
+   "BigBasket",
+   "Blinkit and Zepto",
+   "Vishal Mega Mart",
+   "Local kirana stores"
+  ],
+  "note": "Quick-commerce apps are the new challenge in big cities."
+ },
+ "network": {
+  "rows": [
+   {
+    "k": "Stores (Sep 2026)",
+    "v": "518"
+   },
+   {
+    "k": "Permanent staff (2024)",
+    "v": "13,971"
+   },
+   {
+    "k": "Head office",
+    "v": "Mumbai"
+   }
+  ],
+  "local": "DMart has been opening stores in North Indian cities, including the Chandigarh region and Punjab. Check the store locator before your interview.",
+  "s": [
+   "q2",
+   "hr"
+  ]
+ },
+ "employer": {
+  "rows": [
+   {
+    "k": "Permanent employees (2024)",
+    "v": "13,971"
+   },
+   {
+    "k": "Contract workers (2024)",
+    "v": "59,961"
+   }
+  ],
+  "note": "From Wikipedia, which cites the annual report."
+ },
+ "csr": {
+  "t": "We have not yet confirmed this company's CSR projects with two trusted sources, so we have left them out. Read the CSR section of its latest annual report before your interview.",
+  "s": []
+ },
+ "swot": {
+  "s": [
+   {
+    "t": "Trusted for low prices",
+    "s": [
+     "hr"
+    ]
+   },
+   {
+    "t": "Fast growth to 518 stores",
+    "s": [
+     "q2"
+    ]
+   }
+  ],
+  "w": [
+   {
+    "t": "Weak online presence; left seven cities",
+    "s": [
+     "ready"
+    ]
+   },
+   {
+    "t": "Profit growing slower than sales",
+    "s": [
+     "q2",
+     "q2c"
+    ]
+   }
+  ],
+  "o": [
+   {
+    "t": "New stores in North and East India",
+    "s": [
+     "fy"
+    ]
+   },
+   {
+    "t": "More general goods with better margins",
+    "s": [
+     "fy"
+    ]
+   }
+  ],
+  "t": [
+   {
+    "t": "Quick commerce in metros",
+    "s": [
+     "ready"
+    ]
+   },
+   {
+    "t": "Rising wages and running costs",
+    "s": [
+     "q2c"
+    ]
+   }
+  ]
+ },
+ "bcg": null,
+ "bcg_note": "A BCG matrix needs market-share data for each category or format, which is not published in one official place, so we don't plot one. In interviews, compare growth of stores, online and own brands.",
+ "frameworks": {
+  "porter": [
+   {
+    "k": "Rivalry",
+    "v": "Very high. Supermarkets, kiranas and online apps sell the same items."
+   },
+   {
+    "k": "New entrants",
+    "v": "Medium. Opening one shop is easy; building scale is hard."
+   },
+   {
+    "k": "Substitutes",
+    "v": "High. Quick commerce and local shops."
+   },
+   {
+    "k": "Buyer power",
+    "v": "High. Shoppers switch for a small price gap."
+   },
+   {
+    "k": "Supplier power",
+    "v": "Low to medium. Large retailers can bargain."
+   }
+  ],
+  "pestle": [
+   {
+    "k": "Political",
+    "v": "GST, food safety and foreign investment rules."
+   },
+   {
+    "k": "Economic",
+    "v": "Inflation and incomes change the shopping basket."
+   },
+   {
+    "k": "Social",
+    "v": "Families want value, convenience and one-stop shopping."
+   },
+   {
+    "k": "Technological",
+    "v": "Apps, self-checkout and demand forecasting."
+   },
+   {
+    "k": "Legal",
+    "v": "Price, weight, labelling and labour rules."
+   },
+   {
+    "k": "Environmental",
+    "v": "Less plastic, solar stores and food waste."
+   }
+  ],
+  "fourp": [
+   {
+    "k": "Product",
+    "v": "Groceries, fashion, electronics or home items, plus own brands."
+   },
+   {
+    "k": "Price",
+    "v": "Low daily prices or offers and discounts."
+   },
+   {
+    "k": "Place",
+    "v": "Stores in busy areas, plus app and home delivery."
+   },
+   {
+    "k": "Promotion",
+    "v": "Festive sales, loyalty and local ads."
+   }
+  ],
+  "ansoff": [
+   {
+    "k": "Market penetration",
+    "v": "More visits and bigger baskets from current shoppers."
+   },
+   {
+    "k": "Market development",
+    "v": "Stores in new cities."
+   },
+   {
+    "k": "Product development",
+    "v": "More own brands and new categories."
+   },
+   {
+    "k": "Diversification",
+    "v": "New formats and online services."
+   }
+  ],
+  "note": "Framework views are analysis built from the verified facts on this page, not company statements."
+ },
+ "glossary": {
+  "Revenue": "Total money earned from the business in a period, before costs.",
+  "Net profit": "What is left after all costs and taxes. The company's final earnings.",
+  "Consolidated": "Figures for the company together with its subsidiaries. 'Standalone' means the parent company alone.",
+  "EBITDA margin": "Operating profit before interest, tax and depreciation, as a % of sales. Shows how efficiently the core business runs.",
+  "Market share": "A company's sales as a % of the total sales of its industry.",
+  "Dividend": "Part of the profit paid to shareholders, per share.",
+  "Exceptional items": "One-time gains or costs, like selling a business. Remove them to see how the normal business is doing.",
+  "Attrition": "The % of employees who leave in a year. Also called employee turnover.",
+  "Volume growth": "Growth in the number of units sold, not just higher prices. The best sign of real demand.",
+  "Input costs": "What the company pays for raw materials, packing and fuel. When these rise faster than prices, margins fall.",
+  "Demerger": "Separating one business into a new, independent company.",
+  "BRSR": "Business Responsibility and Sustainability Report: an official yearly report on people, environment and governance that big listed companies must publish.",
+  "Footfall": "The number of people who visit a store.",
+  "Private label": "A store's own brand. It usually costs less and earns the retailer a better margin.",
+  "Like for like growth": "Sales growth only from stores that were open a year or more ago. It shows real growth without new stores.",
+  "Inventory turnover": "How many times stock is sold and replaced in a year. Faster is better.",
+  "Hyperlocal delivery": "Delivering quickly from a nearby store instead of a far warehouse.",
+  "Gross revenue": "Sales value including GST. 'Revenue from operations' leaves GST out.",
+  "Quick commerce": "10 to 30 minute delivery apps like Blinkit, Zepto and Swiggy Instamart.",
+  "Shrinkage": "Stock lost through theft, damage or errors.",
+  "Capex": "Capital expenditure: money spent on stores, land and equipment."
+ },
+ "roles": {
+  "Finance": {
+   "measured": [
+    "Store profit",
+    "Cost control",
+    "Stock accuracy"
+   ],
+   "skills": [
+    "Excel",
+    "Store P&L",
+    "Inventory accounting"
+   ],
+   "tip": "Explain why a retailer with a small margin can still make a big profit: stock sells fast.",
+   "kv": [
+    {
+     "k": "Revenue Q2 FY27",
+     "v": "₹19,644 cr",
+     "term": "Revenue"
+    },
+    {
+     "k": "Net profit Q2 FY27",
+     "v": "₹743 cr",
+     "term": "Net profit"
+    },
+    {
+     "k": "Stores",
+     "v": "518",
+     "term": "Footfall"
+    },
+    {
+     "k": "Growth of older stores",
+     "v": "9.5%",
+     "term": "Like for like growth"
+    }
+   ]
+  },
+  "Marketing": {
+   "measured": [
+    "Footfall",
+    "Basket size",
+    "Campaign return"
+   ],
+   "skills": [
+    "Local marketing",
+    "Customer data",
+    "Merchandising"
+   ],
+   "tip": "Visit a store and note the entry, layout, offers and own brands.",
+   "kv": [
+    {
+     "k": "Revenue Q2 FY27",
+     "v": "₹19,644 cr",
+     "term": "Revenue"
+    },
+    {
+     "k": "Net profit Q2 FY27",
+     "v": "₹743 cr",
+     "term": "Net profit"
+    },
+    {
+     "k": "Stores",
+     "v": "518",
+     "term": "Footfall"
+    },
+    {
+     "k": "Growth of older stores",
+     "v": "9.5%",
+     "term": "Like for like growth"
+    }
+   ]
+  },
+  "HR": {
+   "measured": [
+    "Hiring speed",
+    "Store attrition",
+    "Training hours"
+   ],
+   "skills": [
+    "Bulk hiring",
+    "Shift planning",
+    "Labour law basics"
+   ],
+   "tip": "Retail has high frontline attrition. Bring two practical ideas to reduce it.",
+   "kv": [
+    {
+     "k": "Revenue Q2 FY27",
+     "v": "₹19,644 cr",
+     "term": "Revenue"
+    },
+    {
+     "k": "Leader",
+     "v": "Anshul Asawa"
+    },
+    {
+     "k": "HQ",
+     "v": "Mumbai"
+    },
+    {
+     "k": "Sector",
+     "v": "Retail"
+    }
+   ]
+  },
+  "Sales": {
+   "measured": [
+    "Sales per sq ft",
+    "Conversion",
+    "Customer service"
+   ],
+   "skills": [
+    "Store operations",
+    "Team handling",
+    "Upselling"
+   ],
+   "tip": "Be ready for: 'Sales in your store fell 10%. What will you check first?'",
+   "kv": [
+    {
+     "k": "Revenue Q2 FY27",
+     "v": "₹19,644 cr",
+     "term": "Revenue"
+    },
+    {
+     "k": "Leader",
+     "v": "Anshul Asawa"
+    },
+    {
+     "k": "HQ",
+     "v": "Mumbai"
+    },
+    {
+     "k": "Sector",
+     "v": "Retail"
+    }
+   ]
+  },
+  "Operations": {
+   "measured": [
+    "On-shelf availability",
+    "Shrinkage",
+    "Delivery time"
+   ],
+   "skills": [
+    "Inventory planning",
+    "Warehouse basics",
+    "Excel"
+   ],
+   "tip": "Explain how stock moves from supplier to warehouse to shelf.",
+   "kv": [
+    {
+     "k": "Revenue Q2 FY27",
+     "v": "₹19,644 cr",
+     "term": "Revenue"
+    },
+    {
+     "k": "Leader",
+     "v": "Anshul Asawa"
+    },
+    {
+     "k": "HQ",
+     "v": "Mumbai"
+    },
+    {
+     "k": "Sector",
+     "v": "Retail"
+    }
+   ]
+  },
+  "Other": {
+   "measured": [
+    "Depends on the role"
+   ],
+   "skills": [
+    "Business basics",
+    "Communication",
+    "Excel"
+   ],
+   "tip": "Pick a role above to see role-specific preparation.",
+   "kv": [
+    {
+     "k": "Revenue Q2 FY27",
+     "v": "₹19,644 cr",
+     "term": "Revenue"
+    },
+    {
+     "k": "Leader",
+     "v": "Anshul Asawa"
+    },
+    {
+     "k": "HQ",
+     "v": "Mumbai"
+    },
+    {
+     "k": "Sector",
+     "v": "Retail"
+    }
+   ]
+  }
+ },
+ "interview": {
+  "steps_label": "Commonly reported by students for campus hiring. Not published officially, so confirm with your placement cell.",
+  "steps": [
+   {
+    "t": "Online test",
+    "d": "Aptitude, reasoning and English"
+   },
+   {
+    "t": "Group discussion",
+    "d": "For some roles, such as management trainee"
+   },
+   {
+    "t": "Personal interview",
+    "d": "Role knowledge, the company and HR questions"
+   }
+  ],
+  "questions": {
+   "Finance": [
+    {
+     "q": "How does DMart make money with such low prices?",
+     "a": "It sells large volumes, moves stock fast, keeps costs low and avoids high rent by owning many stores."
+    },
+    {
+     "q": "Sales rose 18% but profit 8.5%. What will you check?",
+     "a": "Gross margin, staff cost, new-store cost and discounting. New stores take time to become profitable."
+    }
+   ],
+   "Marketing": [
+    {
+     "q": "DMart hardly advertises. How does it bring people in?",
+     "a": "Low prices every day create word of mouth. Good locations and steady stock do the rest."
+    },
+    {
+     "q": "How should DMart respond to 10-minute delivery?",
+     "a": "It should not copy everything. Focus on big monthly baskets, where it is much cheaper, and offer pick-up points."
+    }
+   ],
+   "HR": [
+    {
+     "q": "How would you reduce attrition of store staff?",
+     "a": "Fix shift timings early, pay on time, train supervisors to treat people well, and show a path from cashier to store manager."
+    }
+   ],
+   "Sales": [
+    {
+     "q": "Sales in your store fell 10% this month. What will you check?",
+     "a": "Footfall, stock-outs, new competition nearby, prices of key items, staff on the floor and product display, in that order."
+    }
+   ],
+   "Operations": [
+    {
+     "q": "How would you reduce expiry and wastage in a grocery store?",
+     "a": "First-expiry-first-out, daily near-expiry checks, small frequent orders and quick markdowns."
+    }
+   ],
+   "Other": [
+    {
+     "q": "How can a retailer earn well with low prices?",
+     "a": "Fast-moving stock, bulk buying, low costs and some higher-margin categories such as general merchandise and own brands."
+    }
+   ],
+   "common": [
+    {
+     "q": "Who leads DMart?",
+     "a": "Anshul Asawa is MD & CEO; Radhakishan Damani is Founder."
+    },
+    {
+     "q": "What recent news caught your attention?",
+     "a": "For example: Revenue rose 17.8% to ₹19,644 crore; profit rose 8.5% to ₹743 crore."
+    },
+    {
+     "q": "Why DMart?",
+     "a": "Use the 'Why us?' draft and add your own reason."
+    }
+   ]
+  },
+  "why_us": "DMart shows how discipline can beat noise: low prices, simple stores and steady growth to 518 stores. I want to learn how a retailer controls cost and stock every single day, because that skill is useful anywhere. I am ready for store-level work in [your role].",
+  "ask": [
+   "How are new managers trained on the store floor in the first six months?",
+   "How are you using stores and online together?",
+   "What does success look like for a new joiner in the first six months?"
+  ],
+  "gd": [
+   {
+    "t": "Are big retail chains good for India?",
+    "for": "Lower prices, formal jobs and better supply chains.",
+    "against": "Small shops can lose business and local variety may fall."
+   },
+   {
+    "t": "Offline or online: who wins in grocery?",
+    "for": "Online saves time and grows fast in cities.",
+    "against": "Stores are cheaper to run for big monthly shopping."
+   }
+  ],
+  "avoid": [
+   "Don't call the listed company 'DMart Ltd'; it is Avenue Supermarts Ltd.",
+   "Don't name Neville Noronha as CEO; Anshul Asawa leads now.",
+   "Don't say DMart is strong online; it reduced DMart Ready to fewer cities."
+  ],
+  "night": [
+   "MD & CEO: Anshul Asawa",
+   "HQ: Mumbai · NSE: DMART",
+   "Revenue Q2 FY27: ₹19,644 cr (+17.8%)",
+   "Net profit Q2 FY27: ₹743 cr (+8.5%)",
+   "Stores: 518 (15 added in the quarter)",
+   "Rivals: Reliance Smart, BigBasket, Blinkit and Zepto, Vishal Mega Mart",
+   "Read 2 headlines from the live news",
+   "Practise 'Why us?' in under 60 seconds",
+   "Keep 2 questions ready to ask them",
+   "Know your role's 3 key terms"
+  ]
+ },
+ "quiz": [
+  {
+   "q": "Which company runs DMart?",
+   "o": [
+    "Future Retail",
+    "Avenue Supermarts",
+    "Trent"
+   ],
+   "a": 1
+  },
+  {
+   "q": "Who started DMart?",
+   "o": [
+    "Kishore Biyani",
+    "Mukesh Ambani",
+    "Radhakishan Damani"
+   ],
+   "a": 2
+  },
+  {
+   "q": "Stores in September 2026:",
+   "o": [
+    "518",
+    "118",
+    "1,518"
+   ],
+   "a": 0
+  },
+  {
+   "q": "DMart's main promise is:",
+   "o": [
+    "10-minute delivery",
+    "Low prices every day",
+    "Luxury shopping"
+   ],
+   "a": 1
+  },
+  {
+   "q": "Who is MD & CEO?",
+   "o": [
+    "Neville Noronha",
+    "Isha Ambani",
+    "Anshul Asawa"
+   ],
+   "a": 2
+  }
+ ],
+ "checked": "25 Dec 2026"
+}

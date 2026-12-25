@@ -1,5 +1,5 @@
 {
- "updated": "19 Nov 2026",
+ "updated": "25 Dec 2026",
  "companies": [
   {
    "id": "hdfc-bank",
@@ -450,6 +450,460 @@
     "icicipruli",
     "icicilife",
     "icici pru"
+   ]
+  },
+  {
+   "id": "nestle-india",
+   "name": "Nestlé India",
+   "sector": "FMCG · Gurugram",
+   "color": "#63513D",
+   "short": "NI",
+   "news": "Nestle India",
+   "aliases": [
+    "nestle",
+    "nestle india",
+    "nestlé india",
+    "nestle india limited",
+    "maggi",
+    "nescafe"
+   ]
+  },
+  {
+   "id": "dabur",
+   "name": "Dabur India",
+   "sector": "FMCG · Ghaziabad",
+   "color": "#00813E",
+   "short": "DB",
+   "news": "Dabur India",
+   "aliases": [
+    "dabur",
+    "dabur india",
+    "dabur india limited",
+    "real juice",
+    "hajmola"
+   ]
+  },
+  {
+   "id": "marico",
+   "name": "Marico",
+   "sector": "FMCG · Mumbai",
+   "color": "#E4002B",
+   "short": "MR",
+   "news": "Marico Limited",
+   "aliases": [
+    "marico",
+    "marico limited",
+    "parachute",
+    "saffola"
+   ]
+  },
+  {
+   "id": "britannia",
+   "name": "Britannia Industries",
+   "sector": "FMCG · Bengaluru",
+   "color": "#C8102E",
+   "short": "BI",
+   "news": "Britannia Industries",
+   "aliases": [
+    "britannia",
+    "britannia industries",
+    "britannia industries limited",
+    "good day biscuit"
+   ]
+  },
+  {
+   "id": "godrej-consumer",
+   "name": "Godrej Consumer Products",
+   "sector": "FMCG · Mumbai",
+   "color": "#7AB800",
+   "short": "GC",
+   "news": "Godrej Consumer Products",
+   "aliases": [
+    "godrej consumer",
+    "godrej consumer products",
+    "gcpl",
+    "godrej consumer products limited",
+    "good knight",
+    "cinthol"
+   ]
+  },
+  {
+   "id": "colgate-palmolive-india",
+   "name": "Colgate-Palmolive (India)",
+   "sector": "FMCG · Mumbai",
+   "color": "#D2010D",
+   "short": "CP",
+   "news": "Colgate-Palmolive India",
+   "aliases": [
+    "colgate",
+    "colgate palmolive",
+    "colgate-palmolive",
+    "colgate palmolive india",
+    "colgate india"
+   ]
+  },
+  {
+   "id": "tata-consumer",
+   "name": "Tata Consumer Products",
+   "sector": "FMCG · Mumbai",
+   "color": "#0B5AA5",
+   "short": "TC",
+   "news": "Tata Consumer Products",
+   "aliases": [
+    "tata consumer",
+    "tata consumer products",
+    "tata consumer products limited",
+    "tata global beverages",
+    "tata tea",
+    "tata salt"
+   ]
+  },
+  {
+   "id": "amul",
+   "name": "Amul (GCMMF)",
+   "sector": "FMCG · Anand",
+   "color": "#E30613",
+   "short": "AM",
+   "news": "Amul GCMMF",
+   "aliases": [
+    "amul",
+    "gcmmf",
+    "amul india",
+    "gujarat cooperative milk marketing federation",
+    "anand milk union"
+   ]
+  },
+  {
+   "id": "asian-paints",
+   "name": "Asian Paints",
+   "sector": "Paints · Mumbai",
+   "color": "#6D2077",
+   "short": "AP",
+   "news": "Asian Paints",
+   "aliases": [
+    "asian paints",
+    "asian paints limited",
+    "asianpaints",
+    "royale paint"
+   ]
+  },
+  {
+   "id": "pidilite",
+   "name": "Pidilite Industries",
+   "sector": "Adhesives · Mumbai",
+   "color": "#003DA5",
+   "short": "PD",
+   "news": "Pidilite Industries",
+   "aliases": [
+    "pidilite",
+    "pidilite industries",
+    "fevicol",
+    "dr fixit",
+    "fevikwik"
+   ]
+  },
+  {
+   "id": "maruti-suzuki",
+   "name": "Maruti Suzuki",
+   "sector": "Automobiles · New Delhi",
+   "color": "#1B3B8B",
+   "short": "MS",
+   "news": "Maruti Suzuki",
+   "aliases": [
+    "maruti",
+    "maruti suzuki",
+    "maruti suzuki india",
+    "maruti udyog",
+    "msil"
+   ]
+  },
+  {
+   "id": "tata-motors-pv",
+   "name": "Tata Motors Passenger Vehicles",
+   "sector": "Automobiles · Mumbai",
+   "color": "#1F3C88",
+   "short": "TM",
+   "news": "Tata Motors Passenger Vehicles",
+   "aliases": [
+    "tata motors",
+    "tata motors passenger vehicles",
+    "tmpv",
+    "tata cars",
+    "jaguar land rover",
+    "jlr",
+    "tata motors pv"
+   ]
+  },
+  {
+   "id": "mahindra",
+   "name": "Mahindra & Mahindra",
+   "sector": "Automobiles · Mumbai",
+   "color": "#E31837",
+   "short": "MM",
+   "news": "Mahindra & Mahindra",
+   "aliases": [
+    "mahindra",
+    "m&m",
+    "m and m",
+    "mahindra and mahindra",
+    "mahindra & mahindra",
+    "mahindra tractors",
+    "swaraj"
+   ]
+  },
+  {
+   "id": "hero-motocorp",
+   "name": "Hero MotoCorp",
+   "sector": "Automobiles · New Delhi",
+   "color": "#D71920",
+   "short": "HM",
+   "news": "Hero MotoCorp",
+   "aliases": [
+    "hero",
+    "hero motocorp",
+    "hero moto corp",
+    "hero honda",
+    "vida",
+    "hero motors splendor"
+   ]
+  },
+  {
+   "id": "hyundai-motor-india",
+   "name": "Hyundai Motor India",
+   "sector": "Automobiles · Gurugram",
+   "color": "#002C5F",
+   "short": "HY",
+   "news": "Hyundai Motor India",
+   "aliases": [
+    "hyundai",
+    "hyundai motor india",
+    "hyundai india",
+    "hmil",
+    "creta"
+   ]
+  },
+  {
+   "id": "bajaj-auto",
+   "name": "Bajaj Auto",
+   "sector": "Automobiles · Pune",
+   "color": "#00529B",
+   "short": "BA",
+   "news": "Bajaj Auto",
+   "aliases": [
+    "bajaj auto",
+    "bajaj auto limited",
+    "pulsar",
+    "chetak",
+    "ktm india"
+   ]
+  },
+  {
+   "id": "reliance-retail",
+   "name": "Reliance Retail",
+   "sector": "Retail · Mumbai",
+   "color": "#D4002A",
+   "short": "RR",
+   "news": "Reliance Retail",
+   "aliases": [
+    "reliance retail",
+    "reliance retail ventures",
+    "jiomart",
+    "reliance trends",
+    "reliance digital",
+    "ajio",
+    "reliance smart"
+   ]
+  },
+  {
+   "id": "dmart",
+   "name": "DMart (Avenue Supermarts)",
+   "sector": "Retail · Mumbai",
+   "color": "#00843D",
+   "short": "DM",
+   "news": "DMart Avenue Supermarts",
+   "aliases": [
+    "dmart",
+    "d mart",
+    "d-mart",
+    "avenue supermarts",
+    "avenue supermarts limited",
+    "dmart ready"
+   ]
+  },
+  {
+   "id": "icici-lombard",
+   "name": "ICICI Lombard",
+   "sector": "General insurance · Mumbai",
+   "color": "#F06321",
+   "short": "IL",
+   "news": "ICICI Lombard General Insurance",
+   "aliases": [
+    "icici lombard",
+    "icici lombard general insurance",
+    "icicigi",
+    "lombard"
+   ]
+  },
+  {
+   "id": "axis-max-life",
+   "name": "Axis Max Life Insurance",
+   "sector": "Life insurance · Gurugram",
+   "color": "#97144D",
+   "short": "AX",
+   "news": "Axis Max Life Insurance",
+   "aliases": [
+    "axis max life",
+    "axis max life insurance",
+    "max life",
+    "max life insurance",
+    "max new york life",
+    "mfsl"
+   ]
+  },
+  {
+   "id": "bharti-airtel",
+   "name": "Bharti Airtel",
+   "sector": "Telecom · New Delhi",
+   "color": "#E40000",
+   "short": "AT",
+   "news": "Bharti Airtel",
+   "aliases": [
+    "airtel",
+    "bharti airtel",
+    "bharti airtel limited",
+    "airtel india"
+   ]
+  },
+  {
+   "id": "jio",
+   "name": "Jio Platforms",
+   "sector": "Telecom · Mumbai",
+   "color": "#0A2885",
+   "short": "JO",
+   "news": "Jio Platforms",
+   "aliases": [
+    "jio",
+    "jio platforms",
+    "reliance jio",
+    "reliance jio infocomm",
+    "jiofiber",
+    "jpl"
+   ]
+  },
+  {
+   "id": "sun-pharma",
+   "name": "Sun Pharma",
+   "sector": "Pharma · Mumbai",
+   "color": "#F58220",
+   "short": "SP",
+   "news": "Sun Pharma",
+   "aliases": [
+    "sun pharma",
+    "sun pharmaceutical",
+    "sun pharmaceutical industries",
+    "sunpharma",
+    "organon",
+    "ranbaxy"
+   ]
+  },
+  {
+   "id": "cipla",
+   "name": "Cipla",
+   "sector": "Pharma · Mumbai",
+   "color": "#0072BC",
+   "short": "CI",
+   "news": "Cipla",
+   "aliases": [
+    "cipla",
+    "cipla limited",
+    "cipla health"
+   ]
+  },
+  {
+   "id": "tcs",
+   "name": "Tata Consultancy Services (TCS)",
+   "sector": "IT services · Mumbai",
+   "color": "#1A4FA3",
+   "short": "TS",
+   "news": "TCS Tata Consultancy Services",
+   "aliases": [
+    "tcs",
+    "tata consultancy services",
+    "tata consultancy",
+    "tcs bps"
+   ]
+  },
+  {
+   "id": "infosys",
+   "name": "Infosys",
+   "sector": "IT services · Bengaluru",
+   "color": "#007CC3",
+   "short": "IF",
+   "news": "Infosys",
+   "aliases": [
+    "infosys",
+    "infy",
+    "infosys limited",
+    "infosys bpm",
+    "infosys technologies"
+   ]
+  },
+  {
+   "id": "wipro",
+   "name": "Wipro",
+   "sector": "IT services · Bengaluru",
+   "color": "#341C53",
+   "short": "WP",
+   "news": "Wipro",
+   "aliases": [
+    "wipro",
+    "wipro limited",
+    "wipro technologies",
+    "wipro bps"
+   ]
+  },
+  {
+   "id": "hcltech",
+   "name": "HCLTech",
+   "sector": "IT services · Noida",
+   "color": "#0F5FDC",
+   "short": "HT",
+   "news": "HCLTech",
+   "aliases": [
+    "hcltech",
+    "hcl",
+    "hcl tech",
+    "hcl technologies",
+    "hcl technologies limited"
+   ]
+  },
+  {
+   "id": "accenture",
+   "name": "Accenture",
+   "sector": "Consulting · Dublin",
+   "color": "#A100FF",
+   "short": "AC",
+   "news": "Accenture India",
+   "aliases": [
+    "accenture",
+    "accenture india",
+    "accenture solutions",
+    "accenture strategy"
+   ]
+  },
+  {
+   "id": "deloitte",
+   "name": "Deloitte",
+   "sector": "Consulting · London",
+   "color": "#86BC25",
+   "short": "DL",
+   "news": "Deloitte India",
+   "aliases": [
+    "deloitte",
+    "deloitte india",
+    "deloitte touche tohmatsu",
+    "deloitte usi",
+    "deloitte south asia"
    ]
   }
  ]

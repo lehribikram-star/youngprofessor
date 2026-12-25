@@ -1,0 +1,868 @@
+{
+ "id": "tata-consumer",
+ "name": "Tata Consumer Products",
+ "short": "TC",
+ "color": "#0B5AA5",
+ "line": "Tata Group food and drinks company behind Tata Tea, Tata Salt, Tetley and Tata Sampann",
+ "sector": "FMCG",
+ "hq": "Mumbai (corporate office); registered office in Kolkata",
+ "listed": "NSE: TATACONSUM · BSE: 500800",
+ "website": "https://www.tataconsumer.com",
+ "news_query": "Tata Consumer Products",
+ "src": {
+  "q2": {
+   "label": "Q2 FY27 results (Tata Consumer, official)",
+   "url": "https://www.tataconsumer.com/news/results-quarter-ended-30th-september-2026"
+  },
+  "q2b": {
+   "label": "Q2 FY27 results (JM Financial)",
+   "url": "https://www.jmfinancialservices.in/market-news-and-insights/1739696"
+  },
+  "fy": {
+   "label": "FY26 results (Tata Consumer, official)",
+   "url": "https://www.tataconsumer.com/news/results-quarter-and-year-ended-31st-march-2026"
+  },
+  "fyb": {
+   "label": "FY26 revenue crosses ₹20,000 cr (Angel One)",
+   "url": "https://www.angelone.in/news/stocks/tata-consumer-q4-fy26-results-crosses-rs-20000-cr-revenue-and-20-percent-profit-growth"
+  },
+  "lead": {
+   "label": "Leadership (Tata Consumer, official)",
+   "url": "https://www.tataconsumer.com/about/leadership"
+  },
+  "csr": {
+   "label": "CSR report FY25 (India CSR)",
+   "url": "https://indiacsr.in/tata-consumer-products-csr-spending-report-of-rs-22-cr-for-fy25/"
+  },
+  "csr2": {
+   "label": "Sustainability interview (India CSR)",
+   "url": "https://indiacsr.in/sustainability-interview-leading-with-purpose-how-tata-consumer-products-is-shaping-a-sustainable-future/"
+  },
+  "wiki": {
+   "label": "Wikipedia (with citations)",
+   "url": "https://en.wikipedia.org/wiki/Tata_Consumer_Products"
+  }
+ },
+ "tiles": [
+  {
+   "v": 20290,
+   "fmt": "cr",
+   "label": "Revenue FY26",
+   "sub": "Year to Mar 2026 · +15%",
+   "term": "Revenue"
+  },
+  {
+   "v": 1547,
+   "fmt": "cr",
+   "label": "Net profit FY26",
+   "sub": "Year to Mar 2026 · +20%",
+   "term": "Net profit"
+  },
+  {
+   "v": 470,
+   "fmt": "cr",
+   "label": "Net profit Q2 FY27",
+   "sub": "Jul–Sep 2026 · +16%",
+   "term": "Net profit"
+  }
+ ],
+ "kpis": [
+  {
+   "v": "₹5,661 cr",
+   "k": "Revenue Q2 FY27",
+   "s": "+14%"
+  },
+  {
+   "v": "₹470 cr",
+   "k": "Net profit Q2 FY27",
+   "s": "+16%"
+  },
+  {
+   "v": "+40%",
+   "k": "Growth businesses",
+   "s": "Q2 FY27"
+  },
+  {
+   "v": "38%",
+   "k": "Growth businesses' share",
+   "s": "of India business"
+  }
+ ],
+ "brief": [
+  {
+   "t": "Tata Consumer sells Tata Tea, Tata Salt, Tetley, Tata Sampann, Himalayan water and more. It was formed in 2020 by joining Tata Global Beverages and Tata Chemicals' food business.",
+   "s": [
+    "wiki"
+   ]
+  },
+  {
+   "t": "Sunil D'Souza is MD & CEO; N. Chandrasekaran is Chairman.",
+   "s": [
+    "lead"
+   ]
+  },
+  {
+   "t": "Q2 FY27 revenue rose 14% to ₹5,661 crore and profit 16% to ₹470 crore.",
+   "s": [
+    "q2",
+    "q2b"
+   ]
+  },
+  {
+   "t": "Newer 'growth businesses' grew 40% and are now 38% of the India business.",
+   "s": [
+    "q2"
+   ]
+  },
+  {
+   "t": "FY26 revenue crossed ₹20,000 crore for the first time.",
+   "s": [
+    "fy",
+    "fyb"
+   ]
+  }
+ ],
+ "timeline": [
+  {
+   "y": "Feb 2020",
+   "t": "Formed by merging Tata Chemicals' consumer business with Tata Global Beverages.",
+   "s": [
+    "wiki"
+   ]
+  },
+  {
+   "y": "Mar 2026",
+   "t": "FY26 revenue reaches ₹20,290 crore.",
+   "s": [
+    "fy",
+    "fyb"
+   ]
+  },
+  {
+   "y": "Oct 2026",
+   "t": "Q2 FY27 profit rises 16%.",
+   "s": [
+    "q2",
+    "q2b"
+   ]
+  },
+  {
+   "y": "2026",
+   "t": "Growth businesses reach 38% of the India business.",
+   "s": [
+    "q2"
+   ]
+  }
+ ],
+ "model": {
+  "how": "Tata Consumer buys tea, coffee, salt, pulses and spices, packs them under trusted Tata names, and sells them in India and abroad. It earns from daily-use foods and is adding faster-growing products such as packaged foods and ready drinks.",
+  "flow": [
+   "Buys tea, coffee, salt and pulses",
+   "Blends, packs and builds brands",
+   "Sells through shops, chains, apps and exports",
+   "Profit after costs, ads and tax"
+  ],
+  "facts": [
+   {
+    "k": "Growth businesses, Q2 FY27",
+    "v": "+40%",
+    "s": [
+     "q2"
+    ]
+   },
+   {
+    "k": "Revenue from India",
+    "v": "About 56%",
+    "s": [
+     "wiki"
+    ]
+   }
+  ]
+ },
+ "industry": {
+  "regulator": "FSSAI (food), BIS standards, and ASCI for advertising",
+  "points": [
+   "Demand depends on rural incomes, inflation and GST rates.",
+   "Quick-commerce apps and new digital-first brands are changing how everyday products are sold.",
+   "Tea prices change with weather and crop, so tea companies see margins move even when sales are steady."
+  ],
+  "s": [
+   "q2",
+   "fy"
+  ]
+ },
+ "people": [
+  {
+   "ini": "SD",
+   "name": "Sunil D'Souza",
+   "role": "MD & CEO",
+   "since": "",
+   "note": "Leads the company's shift from tea and salt to a wider food business.",
+   "s": [
+    "lead"
+   ]
+  },
+  {
+   "ini": "NC",
+   "name": "N. Chandrasekaran",
+   "role": "Chairman",
+   "since": "",
+   "note": "Chairman of Tata Sons; his term there runs to February 2027.",
+   "s": [
+    "lead",
+    "wiki"
+   ]
+  },
+  {
+   "ini": "AK",
+   "name": "Ajit Krishnakumar",
+   "role": "Executive Director & COO",
+   "since": "",
+   "note": "Looks after operations.",
+   "s": [
+    "lead"
+   ]
+  }
+ ],
+ "people_changes": [],
+ "numbers": {
+  "fy": "FY 2025-26 (year to 31 Mar 2026, consolidated)",
+  "rows": [
+   {
+    "k": "Revenue FY26",
+    "v": "₹20,290 cr (+15%)",
+    "term": "Revenue",
+    "s": [
+     "fy",
+     "fyb"
+    ]
+   },
+   {
+    "k": "Net profit FY26",
+    "v": "₹1,547 cr (+20%)",
+    "term": "Net profit",
+    "s": [
+     "fy",
+     "fyb"
+    ]
+   },
+   {
+    "k": "Dividend FY26",
+    "v": "₹10 per share",
+    "term": "Dividend",
+    "s": [
+     "fy"
+    ]
+   },
+   {
+    "k": "Revenue Q2 FY27",
+    "v": "₹5,661 cr (+14%)",
+    "term": "Revenue",
+    "s": [
+     "q2",
+     "q2b"
+    ]
+   },
+   {
+    "k": "Net profit Q2 FY27",
+    "v": "₹470 cr (+16%)",
+    "term": "Net profit",
+    "s": [
+     "q2",
+     "q2b"
+    ]
+   }
+  ],
+  "latest": {
+   "label": "Latest quarter: Q2 FY27 (Jul–Sep 2026, consolidated)",
+   "points": [
+    {
+     "t": "Revenue rose 14% to ₹5,661 crore and profit 16% to ₹470 crore.",
+     "s": [
+      "q2",
+      "q2b"
+     ],
+     "term": "Net profit"
+    },
+    {
+     "t": "Operating profit (EBITDA) rose 18% to ₹794 crore.",
+     "s": [
+      "q2"
+     ],
+     "term": "EBITDA margin"
+    },
+    {
+     "t": "Growth businesses grew 40%.",
+     "s": [
+      "q2"
+     ]
+    }
+   ]
+  },
+  "say": "Tata Consumer grew 14% last quarter, and its newer businesses grew 40% and are now 38% of its India business."
+ },
+ "rivals": {
+  "metric": "Main competitors",
+  "names": [
+   "Hindustan Unilever",
+   "ITC",
+   "Nestlé India",
+   "Britannia",
+   "Wagh Bakri"
+  ],
+  "note": "HUL (Red Label, Taj Mahal) and Wagh Bakri in tea; ITC (Aashirvaad) in staples; Nestlé in coffee."
+ },
+ "network": {
+  "rows": [
+   {
+    "k": "Formed",
+    "v": "2020"
+   },
+   {
+    "k": "Main brands",
+    "v": "Tata Tea, Tata Salt"
+   },
+   {
+    "k": "Head office",
+    "v": "Mumbai"
+   }
+  ],
+  "local": "Tata Tea Premium and Tata Salt are common in North Indian homes. Field sales roles cover distributors, chains and quick commerce.",
+  "s": [
+   "wiki"
+  ]
+ },
+ "employer": null,
+ "csr": {
+  "t": "Project Jalodari works on water and sanitation for tea communities in Assam and Himachal Pradesh. The company spent ₹21.67 crore on CSR in FY25.",
+  "s": [
+   "csr",
+   "csr2"
+  ]
+ },
+ "swot": {
+  "s": [
+   {
+    "t": "Trusted Tata name in tea and salt",
+    "s": [
+     "wiki"
+    ]
+   },
+   {
+    "t": "FY26 profit up 20%",
+    "s": [
+     "fy"
+    ]
+   }
+  ],
+  "w": [
+   {
+    "t": "Tea and salt are slow-growing, low-price products",
+    "s": [
+     "wiki"
+    ]
+   },
+   {
+    "t": "Exposed to tea and coffee crop prices",
+    "s": [
+     "q2"
+    ]
+   }
+  ],
+  "o": [
+   {
+    "t": "Growth businesses up 40%",
+    "s": [
+     "q2"
+    ]
+   },
+   {
+    "t": "Packaged foods and ready drinks",
+    "s": [
+     "q2"
+    ]
+   }
+  ],
+  "t": [
+   {
+    "t": "HUL and ITC compete in the same shops",
+    "s": [
+     "wiki"
+    ]
+   },
+   {
+    "t": "Weather can hit tea crops",
+    "s": [
+     "wiki"
+    ]
+   }
+  ]
+ },
+ "bcg": null,
+ "bcg_note": "A BCG matrix needs market-share data for each category, which is not published in one official place, so we don't plot one. In interviews, discuss which category is growing fastest and why.",
+ "frameworks": {
+  "porter": [
+   {
+    "k": "Rivalry",
+    "v": "Very high. Many national, regional and new digital brands fight for shelf space."
+   },
+   {
+    "k": "New entrants",
+    "v": "Medium. D2C brands start easily online, but national distribution is hard to build."
+   },
+   {
+    "k": "Substitutes",
+    "v": "High. Shoppers switch between brands and private labels easily."
+   },
+   {
+    "k": "Buyer power",
+    "v": "Rising. Modern trade and quick-commerce apps negotiate harder on margins."
+   },
+   {
+    "k": "Supplier power",
+    "v": "Medium. Prices of palm oil, crude-linked chemicals and crops swing costs."
+   }
+  ],
+  "pestle": [
+   {
+    "k": "Political",
+    "v": "GST rates and government rural schemes affect demand."
+   },
+   {
+    "k": "Economic",
+    "v": "Inflation and rural incomes drive volumes."
+   },
+   {
+    "k": "Social",
+    "v": "Young consumers want premium, natural and convenient products."
+   },
+   {
+    "k": "Technological",
+    "v": "Quick commerce, e-commerce and AI-led consumer insights."
+   },
+   {
+    "k": "Legal",
+    "v": "Food safety, labelling and advertising rules."
+   },
+   {
+    "k": "Environmental",
+    "v": "Plastic packaging and water use are under scrutiny."
+   }
+  ],
+  "fourp": [
+   {
+    "k": "Product",
+    "v": "Many brands across price points and pack sizes."
+   },
+   {
+    "k": "Price",
+    "v": "Low-price small packs for rural India, premium variants for cities."
+   },
+   {
+    "k": "Place",
+    "v": "Kirana shops, modern trade, e-commerce and quick commerce."
+   },
+   {
+    "k": "Promotion",
+    "v": "TV and digital advertising, influencers, in-store displays."
+   }
+  ],
+  "ansoff": [
+   {
+    "k": "Market penetration",
+    "v": "Reach more shops and households with existing brands."
+   },
+   {
+    "k": "Market development",
+    "v": "Grow in rural India and exports."
+   },
+   {
+    "k": "Product development",
+    "v": "Premium and health-focused variants."
+   },
+   {
+    "k": "Diversification",
+    "v": "New categories and acquisitions of digital-first brands."
+   }
+  ],
+  "note": "Framework views are analysis built from the verified facts on this page, not company statements."
+ },
+ "glossary": {
+  "FMCG": "Fast-Moving Consumer Goods: everyday products like soap, tea, biscuits, sold quickly at low prices.",
+  "Net profit": "What is left after all costs and taxes. The company's final earnings.",
+  "EBITDA margin": "Operating profit before interest, tax and depreciation, as a % of sales. Shows how efficiently the core business runs.",
+  "Underlying sales growth": "Sales growth after removing one-off effects (like acquisitions or tax changes). Shows real demand.",
+  "Underlying volume growth": "Growth in the number of units sold, not just higher prices. The best sign of real consumer demand.",
+  "Distribution reach": "How many shops and outlets stock the company's products.",
+  "General trade": "Small neighbourhood kirana shops, the backbone of FMCG sales in India.",
+  "Modern trade": "Supermarkets and organised retail chains like DMart or Reliance Smart.",
+  "Quick commerce": "10–30 minute delivery apps like Blinkit, Zepto and Swiggy Instamart.",
+  "Premiumisation": "Consumers moving to higher-priced, better products, which raises profit per unit.",
+  "Brand equity": "The value a brand adds because people know, trust and prefer it.",
+  "Demerger": "Separating one business into a new, independent company.",
+  "Segment": "A separate business line reported on its own in the company's results.",
+  "Attrition": "The % of employees who leave in a year. Also called employee turnover.",
+  "Dividend": "Part of the profit paid to shareholders, per share.",
+  "BRSR": "Business Responsibility and Sustainability Report: an official yearly report on people, environment and governance that big listed companies must publish.",
+  "Revenue": "Total money earned from the business in a period, before costs.",
+  "Consolidated": "Figures for the company together with its subsidiaries. 'Standalone' means the parent company alone.",
+  "Market share": "A company's sales as a % of the total sales of its industry.",
+  "Exceptional items": "One-time gains or costs, like selling a business. Remove them to see how the normal business is doing.",
+  "Volume growth": "Growth in the number of units sold, not just higher prices. The best sign of real demand.",
+  "Input costs": "What the company pays for raw materials, packing and fuel. When these rise faster than prices, margins fall."
+ },
+ "roles": {
+  "Finance": {
+   "measured": [
+    "Accuracy of monthly closing",
+    "Cost savings found",
+    "Quality of business analysis"
+   ],
+   "skills": [
+    "Excel and financial modelling",
+    "Reading a P&L",
+    "Costing and margin analysis"
+   ],
+   "tip": "Know revenue, profit and margin, and why volume growth matters more than price growth.",
+   "kv": [
+    {
+     "k": "Revenue Q2 FY27",
+     "v": "₹5,661 cr",
+     "term": "Revenue"
+    },
+    {
+     "k": "Net profit Q2 FY27",
+     "v": "₹470 cr",
+     "term": "Net profit"
+    },
+    {
+     "k": "Growth businesses",
+     "v": "+40%"
+    },
+    {
+     "k": "Growth businesses' share",
+     "v": "38%"
+    }
+   ]
+  },
+  "Marketing": {
+   "measured": [
+    "Market share and brand growth",
+    "Campaign results",
+    "New product success"
+   ],
+   "skills": [
+    "Consumer insight",
+    "Brand positioning",
+    "Digital and quick-commerce marketing"
+   ],
+   "tip": "Pick one brand you use, know its target customer, and suggest one idea to grow it.",
+   "kv": [
+    {
+     "k": "Revenue Q2 FY27",
+     "v": "₹5,661 cr",
+     "term": "Revenue"
+    },
+    {
+     "k": "Net profit Q2 FY27",
+     "v": "₹470 cr",
+     "term": "Net profit"
+    },
+    {
+     "k": "Growth businesses",
+     "v": "+40%"
+    },
+    {
+     "k": "Growth businesses' share",
+     "v": "38%"
+    }
+   ]
+  },
+  "HR": {
+   "measured": [
+    "Hiring quality and speed",
+    "Retention of key talent",
+    "Engagement scores"
+   ],
+   "skills": [
+    "Talent acquisition",
+    "Performance management",
+    "HR analytics"
+   ],
+   "tip": "FMCG companies value leadership and frontline sales talent. Talk about building capability in sales teams.",
+   "kv": [
+    {
+     "k": "Revenue Q2 FY27",
+     "v": "₹5,661 cr",
+     "term": "Revenue"
+    },
+    {
+     "k": "Leader",
+     "v": "Sunil D'Souza"
+    },
+    {
+     "k": "HQ",
+     "v": "Mumbai"
+    },
+    {
+     "k": "Sector",
+     "v": "FMCG"
+    }
+   ]
+  },
+  "Sales": {
+   "measured": [
+    "Secondary sales and distribution reach",
+    "New outlets added",
+    "Collections and stock levels"
+   ],
+   "skills": [
+    "Distributor management",
+    "Retail negotiation",
+    "Data-based beat planning"
+   ],
+   "tip": "Expect 'How will you increase sales in a town where our brand is weak?' Talk about outlets, displays and schemes.",
+   "kv": [
+    {
+     "k": "Revenue Q2 FY27",
+     "v": "₹5,661 cr",
+     "term": "Revenue"
+    },
+    {
+     "k": "Leader",
+     "v": "Sunil D'Souza"
+    },
+    {
+     "k": "HQ",
+     "v": "Mumbai"
+    },
+    {
+     "k": "Sector",
+     "v": "FMCG"
+    }
+   ]
+  },
+  "Operations": {
+   "measured": [
+    "On-time, in-full delivery",
+    "Inventory days",
+    "Cost per unit"
+   ],
+   "skills": [
+    "Supply chain basics",
+    "Excel",
+    "Process improvement"
+   ],
+   "tip": "Talk about reducing stock-outs and wastage across many small shops.",
+   "kv": [
+    {
+     "k": "Revenue Q2 FY27",
+     "v": "₹5,661 cr",
+     "term": "Revenue"
+    },
+    {
+     "k": "Leader",
+     "v": "Sunil D'Souza"
+    },
+    {
+     "k": "HQ",
+     "v": "Mumbai"
+    },
+    {
+     "k": "Sector",
+     "v": "FMCG"
+    }
+   ]
+  },
+  "Other": {
+   "measured": [
+    "Depends on the role"
+   ],
+   "skills": [
+    "Business basics",
+    "Communication",
+    "Excel"
+   ],
+   "tip": "Pick a role above to see role-specific preparation.",
+   "kv": [
+    {
+     "k": "Revenue Q2 FY27",
+     "v": "₹5,661 cr",
+     "term": "Revenue"
+    },
+    {
+     "k": "Leader",
+     "v": "Sunil D'Souza"
+    },
+    {
+     "k": "HQ",
+     "v": "Mumbai"
+    },
+    {
+     "k": "Sector",
+     "v": "FMCG"
+    }
+   ]
+  }
+ },
+ "interview": {
+  "steps_label": "Commonly reported by students for campus hiring. Not published officially, so confirm with your placement cell.",
+  "steps": [
+   {
+    "t": "Online test",
+    "d": "Aptitude, reasoning and English"
+   },
+   {
+    "t": "Group discussion",
+    "d": "For some roles, such as management trainee"
+   },
+   {
+    "t": "Personal interview",
+    "d": "Role knowledge, the company and HR questions"
+   }
+  ],
+  "questions": {
+   "Finance": [
+    {
+     "q": "What does it mean that growth businesses are 38% of India business?",
+     "a": "The company depends less on tea and salt. These newer products are growing at 40%, so they lift the total growth rate."
+    },
+    {
+     "q": "Why did profit grow faster than revenue in FY26?",
+     "a": "Revenue grew 15% and profit about 20%, helped by better margins and scale."
+    }
+   ],
+   "Marketing": [
+    {
+     "q": "How would you make Tata Sampann popular with young families?",
+     "a": "Show purity and easy cooking, use short recipes, sell small packs online and link with the trust of Tata Salt."
+    },
+    {
+     "q": "Should all products carry the Tata name?",
+     "a": "The name gives trust in staples, but a youth drink or snack may need its own personality, so choose case by case."
+    }
+   ],
+   "HR": [
+    {
+     "q": "How would you keep good salespeople at Tata Consumer?",
+     "a": "Fair territories, quick incentive payouts, training, and a clear path from sales officer to area manager."
+    }
+   ],
+   "Sales": [
+    {
+     "q": "How would you increase Tata Consumer's sales in a town where the brand is weak?",
+     "a": "Map the shops, add new outlets, fix display and stock, run a small trade scheme and track sales by beat every week."
+    }
+   ],
+   "Operations": [
+    {
+     "q": "How would you reduce stock-outs in small shops?",
+     "a": "Better demand forecasting, tracking distributor stock daily, fixed delivery days and faster replenishment."
+    }
+   ],
+   "Other": [
+    {
+     "q": "What is general trade, modern trade and quick commerce?",
+     "a": "General trade is kirana shops, modern trade is supermarket chains, and quick commerce is 10 to 30 minute delivery apps. Each needs different packs and margins."
+    }
+   ],
+   "common": [
+    {
+     "q": "Who leads Tata Consumer?",
+     "a": "Sunil D'Souza is MD & CEO; N. Chandrasekaran is Chairman; Ajit Krishnakumar is Executive Director & COO."
+    },
+    {
+     "q": "What recent news caught your attention?",
+     "a": "For example: Revenue rose 14% to ₹5,661 crore and profit 16% to ₹470 crore."
+    },
+    {
+     "q": "Why Tata Consumer?",
+     "a": "Use the 'Why us?' draft and add your own reason."
+    }
+   ]
+  },
+  "why_us": "Tata Tea and Tata Salt reach homes across India, and Tata Consumer is now building new food businesses that grew 40% last quarter. I like that it mixes trust with fresh ideas. I want to learn how a Tata company builds new categories and contribute to [your role].",
+  "ask": [
+   "Which of the growth businesses will need the most new talent?",
+   "How is quick commerce changing the way your sales teams work?",
+   "What does success look like for a new joiner in the first six months?"
+  ],
+  "gd": [
+   {
+    "t": "Will quick commerce kill the kirana store?",
+    "for": "City shoppers like 10-minute delivery and app offers.",
+    "against": "Kiranas know their customers, give credit and still serve most of small-town India."
+   },
+   {
+    "t": "Should food brands print bigger health warnings on packs?",
+    "for": "Clear labels help people make healthy choices.",
+    "against": "One label can mislead; portion size and habits matter more."
+   }
+  ],
+  "avoid": [
+   "Don't call it Tata Global Beverages; the name changed in 2020.",
+   "Don't say it only sells tea; salt, foods, coffee and water are important.",
+   "Don't confuse it with Tata Chemicals, which is a separate listed company."
+  ],
+  "night": [
+   "MD & CEO: Sunil D'Souza",
+   "HQ: Mumbai · NSE: TATACONSUM",
+   "Revenue Q2 FY27: ₹5,661 cr (+14%)",
+   "Net profit Q2 FY27: ₹470 cr (+16%)",
+   "Growth businesses: +40% (Q2 FY27)",
+   "Rivals: Hindustan Unilever, ITC, Nestlé India, Britannia",
+   "Read 2 headlines from the live news",
+   "Practise 'Why us?' in under 60 seconds",
+   "Keep 2 questions ready to ask them",
+   "Know your role's 3 key terms"
+  ]
+ },
+ "quiz": [
+  {
+   "q": "Who is MD & CEO?",
+   "o": [
+    "N. Chandrasekaran",
+    "Sunil D'Souza",
+    "Ajit Krishnakumar"
+   ],
+   "a": 1
+  },
+  {
+   "q": "Which brand belongs to Tata Consumer?",
+   "o": [
+    "Red Label",
+    "Bru",
+    "Tetley"
+   ],
+   "a": 2
+  },
+  {
+   "q": "FY26 revenue was about:",
+   "o": [
+    "₹20,290 crore",
+    "₹2,029 crore",
+    "₹90,000 crore"
+   ],
+   "a": 0
+  },
+  {
+   "q": "The company got its present form in:",
+   "o": [
+    "1962",
+    "2020",
+    "2010"
+   ],
+   "a": 1
+  },
+  {
+   "q": "Growth businesses grew by how much in Q2 FY27?",
+   "o": [
+    "4%",
+    "14%",
+    "40%"
+   ],
+   "a": 2
+  }
+ ],
+ "checked": "25 Dec 2026"
+}

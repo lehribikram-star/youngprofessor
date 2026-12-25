@@ -1,0 +1,881 @@
+{
+ "id": "dabur",
+ "name": "Dabur India",
+ "short": "DB",
+ "color": "#00813E",
+ "line": "Ayurveda-based consumer goods company behind Real juice, Hajmola, Vatika and Dabur Honey",
+ "sector": "FMCG",
+ "hq": "Ghaziabad, Uttar Pradesh",
+ "listed": "NSE: DABUR · BSE: 500096",
+ "website": "https://www.dabur.com",
+ "news_query": "Dabur India",
+ "src": {
+  "q2": {
+   "label": "Q2 FY27 results (Business Today)",
+   "url": "https://www.businesstoday.in/markets/stocks/story/dabur-q2-results-net-profit-rises-12-revenue-at-rs-3563-crore-565730-2026-11-04"
+  },
+  "q2b": {
+   "label": "Q2 FY27 results (Upstox)",
+   "url": "https://upstox.com/news/market-news/earnings/dabur-india-q2-profit-soars-12-yo-y-to-505-crore-international-business-grows-20-dividend-declared/article-202992/"
+  },
+  "q2c": {
+   "label": "Q2 FY27 results (JM Financial)",
+   "url": "https://www.jmfinancialservices.in/market-news-and-insights/1745007"
+  },
+  "fy": {
+   "label": "FY26 results (Outlook Business)",
+   "url": "https://www.outlookbusiness.com/corporate/dabur-q4fy26-cons-pat-rises-15-yoy-550-dividend-announced"
+  },
+  "fyb": {
+   "label": "FY26 results (Kotak Neo)",
+   "url": "https://www.kotakneo.com/news/market-news/dabur-q4-fy26-results-profit-rises-16-percent-revenue-growth-strong/"
+  },
+  "ceo": {
+   "label": "Leadership transition, Nov 2026 (Outlook Business)",
+   "url": "https://www.outlookbusiness.com/spotlight/news-wire/dabur-announces-leadership-transition-elevates-herjit-s-bhalla-to-the-board"
+  },
+  "ceo2": {
+   "label": "Bhalla named Whole-time Director; Malhotra steps down (exchange4media)",
+   "url": "https://www.exchange4media.com/people-movement-news/dabur-names-herjit-singh-bhalla-as-whole-time-director-mohit-malhotra-to-step-down-159860.html"
+  },
+  "wiki": {
+   "label": "Wikipedia (with citations)",
+   "url": "https://en.wikipedia.org/wiki/Dabur"
+  }
+ },
+ "tiles": [
+  {
+   "v": 13193,
+   "fmt": "cr",
+   "label": "Revenue FY26",
+   "sub": "Year to Mar 2026 · +5.0%",
+   "term": "Revenue"
+  },
+  {
+   "v": 1869,
+   "fmt": "cr",
+   "label": "Net profit FY26",
+   "sub": "Year to Mar 2026 · +7.4%",
+   "term": "Net profit"
+  },
+  {
+   "v": 506,
+   "fmt": "cr",
+   "label": "Net profit Q2 FY27",
+   "sub": "Jul–Sep 2026 · +11.7%",
+   "term": "Net profit"
+  }
+ ],
+ "kpis": [
+  {
+   "v": "₹3,563 cr",
+   "k": "Revenue Q2 FY27",
+   "s": "+11.6%"
+  },
+  {
+   "v": "₹506 cr",
+   "k": "Net profit Q2 FY27",
+   "s": "+11.7%"
+  },
+  {
+   "v": "+20%",
+   "k": "International growth",
+   "s": "Q2 FY27"
+  },
+  {
+   "v": "₹3.50",
+   "k": "Interim dividend",
+   "s": "per share, FY27"
+  }
+ ],
+ "brief": [
+  {
+   "t": "Dabur was started in Kolkata in 1884 by Dr S. K. Burman and is still linked to the Burman family; Mohit Burman is Chairman.",
+   "s": [
+    "wiki"
+   ]
+  },
+  {
+   "t": "It sells health, personal-care and food brands such as Real, Hajmola, Babool and Odonil.",
+   "s": [
+    "wiki"
+   ]
+  },
+  {
+   "t": "New leader: Herjit S. Bhalla heads the company after global CEO Mohit Malhotra left on 13 November 2026.",
+   "s": [
+    "ceo",
+    "ceo2"
+   ]
+  },
+  {
+   "t": "Q2 FY27 revenue rose 11.6% to ₹3,563 crore and profit 11.7% to ₹506 crore; international business grew 20%.",
+   "s": [
+    "q2",
+    "q2b"
+   ]
+  },
+  {
+   "t": "FY26 was slower: revenue grew 5% to ₹13,193 crore.",
+   "s": [
+    "fy",
+    "fyb"
+   ]
+  }
+ ],
+ "timeline": [
+  {
+   "y": "1884",
+   "t": "Dr S. K. Burman starts the business in Kolkata.",
+   "s": [
+    "wiki"
+   ]
+  },
+  {
+   "y": "1997",
+   "t": "Launches Real fruit juice through Dabur Foods.",
+   "s": [
+    "wiki"
+   ]
+  },
+  {
+   "y": "2005",
+   "t": "Buys three Balsara companies, adding Babool and Promise.",
+   "s": [
+    "wiki"
+   ]
+  },
+  {
+   "y": "2022",
+   "t": "Buys 51% of Badshah Masala.",
+   "s": [
+    "wiki"
+   ]
+  },
+  {
+   "y": "Apr 2026",
+   "t": "Herjit S. Bhalla, earlier with Hershey, joins as CEO, India Business.",
+   "s": [
+    "ceo2"
+   ]
+  },
+  {
+   "y": "Nov 2026",
+   "t": "Mohit Malhotra leaves after about three decades; Bhalla joins the board.",
+   "s": [
+    "ceo",
+    "ceo2"
+   ]
+  }
+ ],
+ "model": {
+  "how": "Dabur makes health, personal-care and food products, many based on Ayurveda, and sells them in India and abroad. It earns from trusted brands, wide rural reach and overseas markets.",
+  "flow": [
+   "Buys herbs, honey, fruit and packing",
+   "Makes products in its factories",
+   "Sells through distributors, chemists, shops and apps",
+   "Profit after costs, ads and tax"
+  ],
+  "facts": [
+   {
+    "k": "International growth Q2 FY27",
+    "v": "+20%",
+    "s": [
+     "q2b"
+    ]
+   },
+   {
+    "k": "Material cost rise Q2 FY27",
+    "v": "+13%",
+    "term": "Input costs",
+    "s": [
+     "q2b"
+    ]
+   }
+  ]
+ },
+ "industry": {
+  "regulator": "FSSAI (food), BIS standards, and ASCI for advertising",
+  "points": [
+   "Demand depends on rural incomes, inflation and GST rates.",
+   "Quick-commerce apps and new digital-first brands are changing how everyday products are sold.",
+   "Dabur's material cost rose 13% in Q2 FY27, faster than its 11.6% revenue growth."
+  ],
+  "s": [
+   "q2b",
+   "q2"
+  ]
+ },
+ "people": [
+  {
+   "ini": "HB",
+   "name": "Herjit S. Bhalla",
+   "role": "CEO & Whole-time Director",
+   "since": "on the board since 14 Nov 2026",
+   "note": "Over 25 years in consumer goods; earlier at The Hershey Company.",
+   "s": [
+    "ceo",
+    "ceo2"
+   ]
+  },
+  {
+   "ini": "MB",
+   "name": "Mohit Burman",
+   "role": "Chairman",
+   "since": "",
+   "note": "From the founding Burman family.",
+   "s": [
+    "wiki"
+   ]
+  }
+ ],
+ "people_changes": [
+  {
+   "t": "Mohit Malhotra, with Dabur for about three decades, left on 13 November 2026 for a role overseas.",
+   "s": [
+    "ceo",
+    "ceo2"
+   ]
+  }
+ ],
+ "numbers": {
+  "fy": "FY 2025-26 (year to 31 Mar 2026, consolidated)",
+  "rows": [
+   {
+    "k": "Revenue FY26",
+    "v": "₹13,193 cr (+5.0%)",
+    "term": "Revenue",
+    "s": [
+     "fy",
+     "fyb"
+    ]
+   },
+   {
+    "k": "Net profit FY26",
+    "v": "₹1,869 cr (+7.4%)",
+    "term": "Net profit",
+    "s": [
+     "fy",
+     "fyb"
+    ]
+   },
+   {
+    "k": "Final dividend FY26",
+    "v": "₹5.50 per share",
+    "term": "Dividend",
+    "s": [
+     "fy"
+    ]
+   },
+   {
+    "k": "Revenue Q2 FY27",
+    "v": "₹3,563 cr (+11.6%)",
+    "term": "Revenue",
+    "s": [
+     "q2",
+     "q2b"
+    ]
+   },
+   {
+    "k": "Net profit Q2 FY27",
+    "v": "₹506 cr (+11.7%)",
+    "term": "Net profit",
+    "s": [
+     "q2",
+     "q2b"
+    ]
+   }
+  ],
+  "latest": {
+   "label": "Latest quarter: Q2 FY27 (Jul–Sep 2026, consolidated)",
+   "points": [
+    {
+     "t": "Revenue rose 11.6% to ₹3,563 crore and profit 11.7% to ₹506 crore.",
+     "s": [
+      "q2",
+      "q2c"
+     ],
+     "term": "Net profit"
+    },
+    {
+     "t": "International business grew 20%.",
+     "s": [
+      "q2b"
+     ]
+    },
+    {
+     "t": "The board declared an interim dividend of ₹3.50 per share.",
+     "s": [
+      "q2b",
+      "q2c"
+     ],
+     "term": "Dividend"
+    }
+   ]
+  },
+  "say": "Dabur's growth picked up to nearly 12% last quarter from 5% in FY26, helped by 20% growth abroad."
+ },
+ "rivals": {
+  "metric": "Main competitors",
+  "names": [
+   "Hindustan Unilever",
+   "Patanjali",
+   "Himalaya",
+   "Marico",
+   "Emami"
+  ],
+  "note": "Rivals change by product: Patanjali and Himalaya in Ayurveda, Colgate in toothpaste, Marico in hair oil."
+ },
+ "network": {
+  "rows": [
+   {
+    "k": "Founded",
+    "v": "1884"
+   },
+   {
+    "k": "Main brands",
+    "v": "Real, Hajmola, Vatika"
+   },
+   {
+    "k": "Head office",
+    "v": "Ghaziabad"
+   }
+  ],
+  "local": "Dabur is close to North India: head office in Ghaziabad and strong demand in Punjab, Haryana and UP. Sales roles often cover rural distributors.",
+  "s": [
+   "wiki"
+  ]
+ },
+ "employer": null,
+ "csr": {
+  "t": "We have not yet confirmed this company's CSR projects with two trusted sources, so we have left them out. Read the CSR section of its latest annual report before your interview.",
+  "s": []
+ },
+ "swot": {
+  "s": [
+   {
+    "t": "Trusted Ayurveda brand of over 140 years",
+    "s": [
+     "wiki"
+    ]
+   },
+   {
+    "t": "International business grew 20% in Q2 FY27",
+    "s": [
+     "q2b"
+    ]
+   }
+  ],
+  "w": [
+   {
+    "t": "Slow 5% revenue growth in FY26",
+    "s": [
+     "fy"
+    ]
+   },
+   {
+    "t": "Material cost grew faster than revenue in Q2 FY27",
+    "s": [
+     "q2b"
+    ]
+   }
+  ],
+  "o": [
+   {
+    "t": "Demand for natural and health products",
+    "s": [
+     "wiki"
+    ]
+   },
+   {
+    "t": "New CEO with global experience",
+    "s": [
+     "ceo2"
+    ]
+   }
+  ],
+  "t": [
+   {
+    "t": "Many Ayurveda and new digital brands",
+    "s": [
+     "wiki"
+    ]
+   },
+   {
+    "t": "Weather: honey, juice and glucose sales change with seasons",
+    "s": [
+     "wiki"
+    ]
+   }
+  ]
+ },
+ "bcg": null,
+ "bcg_note": "A BCG matrix needs market-share data for each category, which is not published in one official place, so we don't plot one. In interviews, discuss which category is growing fastest and why.",
+ "frameworks": {
+  "porter": [
+   {
+    "k": "Rivalry",
+    "v": "Very high. Many national, regional and new digital brands fight for shelf space."
+   },
+   {
+    "k": "New entrants",
+    "v": "Medium. D2C brands start easily online, but national distribution is hard to build."
+   },
+   {
+    "k": "Substitutes",
+    "v": "High. Shoppers switch between brands and private labels easily."
+   },
+   {
+    "k": "Buyer power",
+    "v": "Rising. Modern trade and quick-commerce apps negotiate harder on margins."
+   },
+   {
+    "k": "Supplier power",
+    "v": "Medium. Prices of palm oil, crude-linked chemicals and crops swing costs."
+   }
+  ],
+  "pestle": [
+   {
+    "k": "Political",
+    "v": "GST rates and government rural schemes affect demand."
+   },
+   {
+    "k": "Economic",
+    "v": "Inflation and rural incomes drive volumes."
+   },
+   {
+    "k": "Social",
+    "v": "Young consumers want premium, natural and convenient products."
+   },
+   {
+    "k": "Technological",
+    "v": "Quick commerce, e-commerce and AI-led consumer insights."
+   },
+   {
+    "k": "Legal",
+    "v": "Food safety, labelling and advertising rules."
+   },
+   {
+    "k": "Environmental",
+    "v": "Plastic packaging and water use are under scrutiny."
+   }
+  ],
+  "fourp": [
+   {
+    "k": "Product",
+    "v": "Many brands across price points and pack sizes."
+   },
+   {
+    "k": "Price",
+    "v": "Low-price small packs for rural India, premium variants for cities."
+   },
+   {
+    "k": "Place",
+    "v": "Kirana shops, modern trade, e-commerce and quick commerce."
+   },
+   {
+    "k": "Promotion",
+    "v": "TV and digital advertising, influencers, in-store displays."
+   }
+  ],
+  "ansoff": [
+   {
+    "k": "Market penetration",
+    "v": "Reach more shops and households with existing brands."
+   },
+   {
+    "k": "Market development",
+    "v": "Grow in rural India and exports."
+   },
+   {
+    "k": "Product development",
+    "v": "Premium and health-focused variants."
+   },
+   {
+    "k": "Diversification",
+    "v": "New categories and acquisitions of digital-first brands."
+   }
+  ],
+  "note": "Framework views are analysis built from the verified facts on this page, not company statements."
+ },
+ "glossary": {
+  "FMCG": "Fast-Moving Consumer Goods: everyday products like soap, tea, biscuits, sold quickly at low prices.",
+  "Net profit": "What is left after all costs and taxes. The company's final earnings.",
+  "EBITDA margin": "Operating profit before interest, tax and depreciation, as a % of sales. Shows how efficiently the core business runs.",
+  "Underlying sales growth": "Sales growth after removing one-off effects (like acquisitions or tax changes). Shows real demand.",
+  "Underlying volume growth": "Growth in the number of units sold, not just higher prices. The best sign of real consumer demand.",
+  "Distribution reach": "How many shops and outlets stock the company's products.",
+  "General trade": "Small neighbourhood kirana shops, the backbone of FMCG sales in India.",
+  "Modern trade": "Supermarkets and organised retail chains like DMart or Reliance Smart.",
+  "Quick commerce": "10–30 minute delivery apps like Blinkit, Zepto and Swiggy Instamart.",
+  "Premiumisation": "Consumers moving to higher-priced, better products, which raises profit per unit.",
+  "Brand equity": "The value a brand adds because people know, trust and prefer it.",
+  "Demerger": "Separating one business into a new, independent company.",
+  "Segment": "A separate business line reported on its own in the company's results.",
+  "Attrition": "The % of employees who leave in a year. Also called employee turnover.",
+  "Dividend": "Part of the profit paid to shareholders, per share.",
+  "BRSR": "Business Responsibility and Sustainability Report: an official yearly report on people, environment and governance that big listed companies must publish.",
+  "Revenue": "Total money earned from the business in a period, before costs.",
+  "Consolidated": "Figures for the company together with its subsidiaries. 'Standalone' means the parent company alone.",
+  "Market share": "A company's sales as a % of the total sales of its industry.",
+  "Exceptional items": "One-time gains or costs, like selling a business. Remove them to see how the normal business is doing.",
+  "Volume growth": "Growth in the number of units sold, not just higher prices. The best sign of real demand.",
+  "Input costs": "What the company pays for raw materials, packing and fuel. When these rise faster than prices, margins fall."
+ },
+ "roles": {
+  "Finance": {
+   "measured": [
+    "Accuracy of monthly closing",
+    "Cost savings found",
+    "Quality of business analysis"
+   ],
+   "skills": [
+    "Excel and financial modelling",
+    "Reading a P&L",
+    "Costing and margin analysis"
+   ],
+   "tip": "Know revenue, profit and margin, and why volume growth matters more than price growth.",
+   "kv": [
+    {
+     "k": "Revenue Q2 FY27",
+     "v": "₹3,563 cr",
+     "term": "Revenue"
+    },
+    {
+     "k": "Net profit Q2 FY27",
+     "v": "₹506 cr",
+     "term": "Net profit"
+    },
+    {
+     "k": "International growth",
+     "v": "+20%"
+    },
+    {
+     "k": "Interim dividend",
+     "v": "₹3.50",
+     "term": "Dividend"
+    }
+   ]
+  },
+  "Marketing": {
+   "measured": [
+    "Market share and brand growth",
+    "Campaign results",
+    "New product success"
+   ],
+   "skills": [
+    "Consumer insight",
+    "Brand positioning",
+    "Digital and quick-commerce marketing"
+   ],
+   "tip": "Pick one brand you use, know its target customer, and suggest one idea to grow it.",
+   "kv": [
+    {
+     "k": "Revenue Q2 FY27",
+     "v": "₹3,563 cr",
+     "term": "Revenue"
+    },
+    {
+     "k": "Net profit Q2 FY27",
+     "v": "₹506 cr",
+     "term": "Net profit"
+    },
+    {
+     "k": "International growth",
+     "v": "+20%"
+    },
+    {
+     "k": "Interim dividend",
+     "v": "₹3.50",
+     "term": "Dividend"
+    }
+   ]
+  },
+  "HR": {
+   "measured": [
+    "Hiring quality and speed",
+    "Retention of key talent",
+    "Engagement scores"
+   ],
+   "skills": [
+    "Talent acquisition",
+    "Performance management",
+    "HR analytics"
+   ],
+   "tip": "FMCG companies value leadership and frontline sales talent. Talk about building capability in sales teams.",
+   "kv": [
+    {
+     "k": "Revenue Q2 FY27",
+     "v": "₹3,563 cr",
+     "term": "Revenue"
+    },
+    {
+     "k": "Leader",
+     "v": "Herjit S. Bhalla"
+    },
+    {
+     "k": "HQ",
+     "v": "Ghaziabad"
+    },
+    {
+     "k": "Sector",
+     "v": "FMCG"
+    }
+   ]
+  },
+  "Sales": {
+   "measured": [
+    "Secondary sales and distribution reach",
+    "New outlets added",
+    "Collections and stock levels"
+   ],
+   "skills": [
+    "Distributor management",
+    "Retail negotiation",
+    "Data-based beat planning"
+   ],
+   "tip": "Expect 'How will you increase sales in a town where our brand is weak?' Talk about outlets, displays and schemes.",
+   "kv": [
+    {
+     "k": "Revenue Q2 FY27",
+     "v": "₹3,563 cr",
+     "term": "Revenue"
+    },
+    {
+     "k": "Leader",
+     "v": "Herjit S. Bhalla"
+    },
+    {
+     "k": "HQ",
+     "v": "Ghaziabad"
+    },
+    {
+     "k": "Sector",
+     "v": "FMCG"
+    }
+   ]
+  },
+  "Operations": {
+   "measured": [
+    "On-time, in-full delivery",
+    "Inventory days",
+    "Cost per unit"
+   ],
+   "skills": [
+    "Supply chain basics",
+    "Excel",
+    "Process improvement"
+   ],
+   "tip": "Talk about reducing stock-outs and wastage across many small shops.",
+   "kv": [
+    {
+     "k": "Revenue Q2 FY27",
+     "v": "₹3,563 cr",
+     "term": "Revenue"
+    },
+    {
+     "k": "Leader",
+     "v": "Herjit S. Bhalla"
+    },
+    {
+     "k": "HQ",
+     "v": "Ghaziabad"
+    },
+    {
+     "k": "Sector",
+     "v": "FMCG"
+    }
+   ]
+  },
+  "Other": {
+   "measured": [
+    "Depends on the role"
+   ],
+   "skills": [
+    "Business basics",
+    "Communication",
+    "Excel"
+   ],
+   "tip": "Pick a role above to see role-specific preparation.",
+   "kv": [
+    {
+     "k": "Revenue Q2 FY27",
+     "v": "₹3,563 cr",
+     "term": "Revenue"
+    },
+    {
+     "k": "Leader",
+     "v": "Herjit S. Bhalla"
+    },
+    {
+     "k": "HQ",
+     "v": "Ghaziabad"
+    },
+    {
+     "k": "Sector",
+     "v": "FMCG"
+    }
+   ]
+  }
+ },
+ "interview": {
+  "steps_label": "Commonly reported by students for campus hiring. Not published officially, so confirm with your placement cell.",
+  "steps": [
+   {
+    "t": "Online test",
+    "d": "Aptitude, reasoning and English"
+   },
+   {
+    "t": "Group discussion",
+    "d": "For some roles, such as management trainee"
+   },
+   {
+    "t": "Personal interview",
+    "d": "Role knowledge, the company and HR questions"
+   }
+  ],
+  "questions": {
+   "Finance": [
+    {
+     "q": "Dabur's profit grew almost exactly as fast as revenue in Q2 FY27. What does it mean?",
+     "a": "Margins stayed about the same. Material costs rose 13%, so the company controlled other costs to protect profit."
+    },
+    {
+     "q": "Why does overseas business add risk as well as growth?",
+     "a": "Growth is faster, but exchange rates, local rules and conflicts can change results."
+    }
+   ],
+   "Marketing": [
+    {
+     "q": "How would you make an Ayurveda brand attractive to young people?",
+     "a": "Use simple proof of benefits, modern packs, single-use sizes and honest creators, without big health claims."
+    },
+    {
+     "q": "Real juice faces low-price rivals. What would you do?",
+     "a": "Protect the taste and quality message, add small packs and push school and travel occasions."
+    }
+   ],
+   "HR": [
+    {
+     "q": "How would you keep good salespeople at Dabur?",
+     "a": "Fair territories, quick incentive payouts, training, and a clear path from sales officer to area manager."
+    }
+   ],
+   "Sales": [
+    {
+     "q": "How would you increase Dabur's sales in a town where the brand is weak?",
+     "a": "Map the shops, add new outlets, fix display and stock, run a small trade scheme and track sales by beat every week."
+    }
+   ],
+   "Operations": [
+    {
+     "q": "How would you reduce stock-outs in small shops?",
+     "a": "Better demand forecasting, tracking distributor stock daily, fixed delivery days and faster replenishment."
+    }
+   ],
+   "Other": [
+    {
+     "q": "What is general trade, modern trade and quick commerce?",
+     "a": "General trade is kirana shops, modern trade is supermarket chains, and quick commerce is 10 to 30 minute delivery apps. Each needs different packs and margins."
+    }
+   ],
+   "common": [
+    {
+     "q": "Who leads Dabur?",
+     "a": "Herjit S. Bhalla is CEO & Whole-time Director; Mohit Burman is Chairman."
+    },
+    {
+     "q": "What recent news caught your attention?",
+     "a": "For example: Revenue rose 11.6% to ₹3,563 crore and profit 11.7% to ₹506 crore."
+    },
+    {
+     "q": "Why Dabur?",
+     "a": "Use the 'Why us?' draft and add your own reason."
+    }
+   ]
+  },
+  "why_us": "Dabur has kept its place in Indian homes for over 140 years and is now growing 20% abroad. It has a new leader and a clear need to grow faster, so a fresher can learn a lot here. I want to help bring natural products to more young customers through [your role].",
+  "ask": [
+   "What are the first priorities under the new leadership?",
+   "How is quick commerce changing the way your sales teams work?",
+   "What does success look like for a new joiner in the first six months?"
+  ],
+  "gd": [
+   {
+    "t": "Will quick commerce kill the kirana store?",
+    "for": "City shoppers like 10-minute delivery and app offers.",
+    "against": "Kiranas know their customers, give credit and still serve most of small-town India."
+   },
+   {
+    "t": "Should food brands print bigger health warnings on packs?",
+    "for": "Clear labels help people make healthy choices.",
+    "against": "One label can mislead; portion size and habits matter more."
+   }
+  ],
+  "avoid": [
+   "Don't name Mohit Malhotra as CEO; he left on 13 November 2026.",
+   "Don't confuse Chairman Mohit Burman with former CEO Mohit Malhotra.",
+   "Don't say Dabur is only a medicine company; juices, foods and personal care are big."
+  ],
+  "night": [
+   "CEO & Whole-time Director: Herjit S. Bhalla",
+   "HQ: Ghaziabad · NSE: DABUR",
+   "Revenue Q2 FY27: ₹3,563 cr (+11.6%)",
+   "Net profit Q2 FY27: ₹506 cr (+11.7%)",
+   "International growth: +20% (Q2 FY27)",
+   "Rivals: Hindustan Unilever, Patanjali, Himalaya, Marico",
+   "Read 2 headlines from the live news",
+   "Practise 'Why us?' in under 60 seconds",
+   "Keep 2 questions ready to ask them",
+   "Know your role's 3 key terms"
+  ]
+ },
+ "quiz": [
+  {
+   "q": "Who leads Dabur now?",
+   "o": [
+    "Mohit Malhotra",
+    "Herjit S. Bhalla",
+    "Saugata Gupta"
+   ],
+   "a": 1
+  },
+  {
+   "q": "In which year did Dabur start?",
+   "o": [
+    "1947",
+    "1991",
+    "1884"
+   ],
+   "a": 2
+  },
+  {
+   "q": "Which is a Dabur brand?",
+   "o": [
+    "Hajmola",
+    "Parachute",
+    "Saffola"
+   ],
+   "a": 0
+  },
+  {
+   "q": "Dabur's international growth in Q2 FY27 was:",
+   "o": [
+    "2%",
+    "20%",
+    "50%"
+   ],
+   "a": 1
+  },
+  {
+   "q": "Dabur's head office is in:",
+   "o": [
+    "Mumbai",
+    "Ahmedabad",
+    "Ghaziabad"
+   ],
+   "a": 2
+  }
+ ],
+ "checked": "25 Dec 2026"
+}

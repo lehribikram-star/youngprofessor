@@ -1,0 +1,871 @@
+{
+ "id": "deloitte",
+ "name": "Deloitte",
+ "short": "DL",
+ "color": "#86BC25",
+ "line": "Big Four professional-services network: audit, consulting, tax, risk and deal advice",
+ "sector": "Consulting",
+ "hq": "Global network led from London; Indian offices in Mumbai, Gurugram, Bengaluru, Hyderabad and more",
+ "listed": "Not listed · owned by its partners",
+ "website": "https://www.deloitte.com/in/en.html",
+ "news_query": "Deloitte India",
+ "src": {
+  "fy": {
+   "label": "Global revenue FY26 (Deloitte, official)",
+   "url": "https://www.deloitte.com/global/en/pages/about-deloitte/articles/global-revenue-announcement.htm"
+  },
+  "fyb": {
+   "label": "Global revenue up 5.7% in FY26 (CPA Practice Advisor)",
+   "url": "https://www.cpapracticeadvisor.com/2026/09/29/deloitte-sees-5-7-increase-in-global-revenue-during-fy-2026/190714/"
+  },
+  "ceo": {
+   "label": "Romal Shetty gets a second term (Business Today)",
+   "url": "https://www.businesstoday.in/latest/corporate/story/romal-shetty-re-appointed-as-ceo-of-deloitte-india-and-south-asia-for-second-term-544116-2026-07-21"
+  },
+  "ceo2": {
+   "label": "Reappointment and workforce (SightsIn Plus)",
+   "url": "https://www.sightsinplus.com/news/appointments/deloitte-reappoints-romal-shetty-as-ceo-of-india-and-south-asia/"
+  },
+  "hire": {
+   "label": "50,000 more people to be hired in India (People Matters)",
+   "url": "https://www.peoplematters.in/news/talent-management/deloitte-to-hire-50000-employees-in-india-evaluates-mangaluru-for-future-expansion-48072"
+  },
+  "goal": {
+   "label": "Aim to be India's largest by 2028 (CAalley / ET)",
+   "url": "https://caalley.com/news-updates/indian-news/deloitte-india-aims-to-become-countrys-biggest-professional-services-firm-by-2028"
+  },
+  "wiki": {
+   "label": "Wikipedia (with citations)",
+   "url": "https://en.wikipedia.org/wiki/Deloitte"
+  }
+ },
+ "tiles": [
+  {
+   "v": 14500,
+   "fmt": "cr",
+   "label": "Deloitte India revenue",
+   "sub": "Year to May 2026",
+   "term": "Revenue"
+  },
+  {
+   "v": 55000,
+   "fmt": "num",
+   "label": "Deloitte India professionals",
+   "sub": "55,000+",
+   "term": "Headcount"
+  },
+  {
+   "v": 500000,
+   "fmt": "num",
+   "label": "People worldwide",
+   "sub": "about 5 lakh",
+   "term": "Headcount"
+  }
+ ],
+ "kpis": [
+  {
+   "v": "₹14,500 cr",
+   "k": "India revenue",
+   "s": "Year to May 2026"
+  },
+  {
+   "v": "+81%",
+   "k": "India revenue growth",
+   "s": "since April 2023"
+  },
+  {
+   "v": "55,000+",
+   "k": "India professionals",
+   "s": "July 2026"
+  },
+  {
+   "v": "$74.5 bn",
+   "k": "Global revenue FY26",
+   "s": "+5.7%"
+  }
+ ],
+ "brief": [
+  {
+   "t": "Deloitte is one of the Big Four, with roots in an accounting firm started in London in 1845. Each country has its own member firm.",
+   "s": [
+    "wiki"
+   ]
+  },
+  {
+   "t": "Romal Shetty is CEO of Deloitte South Asia. He has been given a second four-year term from 1 April 2027.",
+   "s": [
+    "ceo",
+    "ceo2"
+   ]
+  },
+  {
+   "t": "Deloitte India earned ₹14,500 crore in the year to May 2026, up 81% during his tenure.",
+   "s": [
+    "ceo",
+    "goal"
+   ]
+  },
+  {
+   "t": "It aims to be India's largest professional-services firm by 2028.",
+   "s": [
+    "goal"
+   ]
+  },
+  {
+   "t": "Worldwide revenue was $74.5 billion, up 5.7%.",
+   "s": [
+    "fy",
+    "fyb"
+   ]
+  }
+ ],
+ "timeline": [
+  {
+   "y": "1845",
+   "t": "William Welch Deloitte opens his firm in London.",
+   "s": [
+    "wiki"
+   ]
+  },
+  {
+   "y": "Apr 2023",
+   "t": "Romal Shetty becomes CEO, South Asia.",
+   "s": [
+    "ceo",
+    "ceo2"
+   ]
+  },
+  {
+   "y": "Jan 2026",
+   "t": "Says it will hire about 50,000 more people in India.",
+   "s": [
+    "hire"
+   ]
+  },
+  {
+   "y": "Jul 2026",
+   "t": "Romal Shetty is chosen for a second term.",
+   "s": [
+    "ceo",
+    "ceo2"
+   ]
+  },
+  {
+   "y": "Sep 2026",
+   "t": "Reports global FY26 revenue of $74.5 billion.",
+   "s": [
+    "fy",
+    "fyb"
+   ]
+  }
+ ],
+ "model": {
+  "how": "Clients pay Deloitte for audit, tax, consulting, technology, risk and deal advice. Teams bill for their time or for a fixed project. Partners own the firm and share the profit, so there are no public shareholders.",
+  "flow": [
+   "Partners win clients and projects",
+   "Teams of analysts and managers do the work",
+   "Clients pay by time or by project",
+   "Partners share the profit"
+  ],
+  "facts": [
+   {
+    "k": "People in India incl. global centres",
+    "v": "about 1.4 lakh",
+    "term": "GCC",
+    "s": [
+     "hire",
+     "goal"
+    ]
+   },
+   {
+    "k": "Asia Pacific growth FY26",
+    "v": "+7.5%",
+    "term": "Local currency",
+    "s": [
+     "fy"
+    ]
+   }
+  ]
+ },
+ "industry": {
+  "regulator": "Depends on the service: data and contract laws for consulting and technology; professional bodies for audit and tax",
+  "points": [
+   "Clients want help with AI, cost cutting and new regulations.",
+   "Consulting firms use India both as a market and as a place that serves clients all over the world.",
+   "Deloitte India's fast growth comes mainly from technology and consulting."
+  ],
+  "s": [
+   "goal",
+   "ceo"
+  ]
+ },
+ "people": [
+  {
+   "ini": "RS",
+   "name": "Romal Shetty",
+   "role": "CEO, Deloitte South Asia",
+   "since": "since Apr 2023",
+   "note": "Second term begins 1 April 2027.",
+   "s": [
+    "ceo",
+    "ceo2"
+   ]
+  },
+  {
+   "ini": "JU",
+   "name": "Joe Ucuzoglu",
+   "role": "Global CEO",
+   "since": "",
+   "note": "Leads the worldwide network.",
+   "s": [
+    "wiki",
+    "fyb"
+   ]
+  }
+ ],
+ "people_changes": [],
+ "numbers": {
+  "fy": "Year to 31 May 2026",
+  "rows": [
+   {
+    "k": "Deloitte India revenue",
+    "v": "₹14,500 cr",
+    "term": "Revenue",
+    "s": [
+     "ceo",
+     "goal"
+    ]
+   },
+   {
+    "k": "India professionals",
+    "v": "55,000+",
+    "term": "Headcount",
+    "s": [
+     "ceo",
+     "ceo2"
+    ]
+   },
+   {
+    "k": "Global revenue FY26",
+    "v": "$74.5 bn (+5.7%)",
+    "term": "Revenue",
+    "s": [
+     "fy",
+     "fyb"
+    ]
+   },
+   {
+    "k": "People worldwide",
+    "v": "about 5 lakh",
+    "term": "Headcount",
+    "s": [
+     "fy",
+     "fyb"
+    ]
+   }
+  ],
+  "latest": {
+   "label": "Latest updates (Deloitte does not publish quarterly results)",
+   "points": [
+    {
+     "t": "Global revenue for the year to May 2026 rose 5.7% to $74.5 billion.",
+     "s": [
+      "fy",
+      "fyb"
+     ],
+     "term": "Revenue"
+    },
+    {
+     "t": "Asia Pacific was the fastest-growing region, up 7.5%.",
+     "s": [
+      "fy"
+     ],
+     "term": "Local currency"
+    },
+    {
+     "t": "Deloitte India wants to double its workforce to 1 lakh and reach $5 billion revenue.",
+     "s": [
+      "goal"
+     ],
+     "term": "Headcount"
+    }
+   ]
+  },
+  "say": "Deloitte India's revenue has grown 81% since 2023 to ₹14,500 crore, and it plans to hire thousands more people in India."
+ },
+ "rivals": {
+  "metric": "Main competitors",
+  "names": [
+   "PwC",
+   "EY",
+   "KPMG",
+   "Accenture",
+   "Grant Thornton Bharat"
+  ],
+  "note": "PwC, EY and KPMG are the other three of the Big Four."
+ },
+ "network": {
+  "rows": [
+   {
+    "k": "India professionals",
+    "v": "55,000+"
+   },
+   {
+    "k": "Smaller cities being studied",
+    "v": "Mangaluru and others"
+   },
+   {
+    "k": "Head office",
+    "v": "London"
+   }
+  ],
+  "local": "Gurugram is the closest big office to Punjab. Deloitte has said it is looking at smaller cities too, so watch for new locations.",
+  "s": [
+   "ceo",
+   "hire"
+  ]
+ },
+ "employer": null,
+ "csr": {
+  "t": "We have not yet confirmed this company's CSR projects with two trusted sources, so we have left them out. Read the CSR section of its latest annual report before your interview.",
+  "s": []
+ },
+ "swot": {
+  "s": [
+   {
+    "t": "India revenue up 81% since 2023",
+    "s": [
+     "ceo"
+    ]
+   },
+   {
+    "t": "Wide range from audit to technology",
+    "s": [
+     "wiki"
+    ]
+   }
+  ],
+  "w": [
+   {
+    "t": "Must double its workforce to reach its 2028 goal",
+    "s": [
+     "goal"
+    ]
+   },
+   {
+    "t": "Audit rules limit what it can sell to some clients",
+    "s": [
+     "wiki"
+    ]
+   }
+  ],
+  "o": [
+   {
+    "t": "Plan to hire about 50,000 people in India",
+    "s": [
+     "hire"
+    ]
+   },
+   {
+    "t": "AI and technology consulting",
+    "s": [
+     "goal"
+    ]
+   }
+  ],
+  "t": [
+   {
+    "t": "PwC, EY, KPMG and Accenture",
+    "s": [
+     "wiki"
+    ]
+   },
+   {
+    "t": "Regulators watch auditors closely",
+    "s": [
+     "wiki"
+    ]
+   }
+  ]
+ },
+ "bcg": null,
+ "bcg_note": "A BCG matrix needs share and growth for each service line from one official source, so we don't plot one. In interviews, compare AI work, cloud, consulting and older maintenance work.",
+ "frameworks": {
+  "porter": [
+   {
+    "k": "Rivalry",
+    "v": "Very high. Indian and global IT firms bid for the same contracts."
+   },
+   {
+    "k": "New entrants",
+    "v": "Medium. Starting is easy, but winning large global clients is hard."
+   },
+   {
+    "k": "Substitutes",
+    "v": "Rising. Clients' own centres in India and AI tools."
+   },
+   {
+    "k": "Buyer power",
+    "v": "High. Big clients negotiate hard on price."
+   },
+   {
+    "k": "Supplier power",
+    "v": "Medium. Skilled people and cloud partners matter most."
+   }
+  ],
+  "pestle": [
+   {
+    "k": "Political",
+    "v": "US visa and trade rules."
+   },
+   {
+    "k": "Economic",
+    "v": "Client budgets fall when the US or Europe slows."
+   },
+   {
+    "k": "Social",
+    "v": "Demand for new skills and flexible work."
+   },
+   {
+    "k": "Technological",
+    "v": "Generative AI, cloud and cyber security."
+   },
+   {
+    "k": "Legal",
+    "v": "Data privacy, contracts and AI rules."
+   },
+   {
+    "k": "Environmental",
+    "v": "Green data centres and net-zero targets."
+   }
+  ],
+  "fourp": [
+   {
+    "k": "Product",
+    "v": "Software services, cloud, AI, consulting, engineering and platforms."
+   },
+   {
+    "k": "Price",
+    "v": "Per person, fixed price or outcome-based."
+   },
+   {
+    "k": "Place",
+    "v": "Delivery centres in India and offices near clients."
+   },
+   {
+    "k": "Promotion",
+    "v": "Client events, analyst ratings and case studies."
+   }
+  ],
+  "ansoff": [
+   {
+    "k": "Market penetration",
+    "v": "More work from current clients."
+   },
+   {
+    "k": "Market development",
+    "v": "New countries and mid-size clients."
+   },
+   {
+    "k": "Product development",
+    "v": "AI services and platforms."
+   },
+   {
+    "k": "Diversification",
+    "v": "Data centres, chips or software products."
+   }
+  ],
+  "note": "Framework views are analysis built from the verified facts on this page, not company statements."
+ },
+ "glossary": {
+  "Revenue": "Total money earned from the business in a period, before costs.",
+  "Net profit": "What is left after all costs and taxes. The company's final earnings.",
+  "Consolidated": "Figures for the company together with its subsidiaries. 'Standalone' means the parent company alone.",
+  "EBITDA margin": "Operating profit before interest, tax and depreciation, as a % of sales. Shows how efficiently the core business runs.",
+  "Market share": "A company's sales as a % of the total sales of its industry.",
+  "Dividend": "Part of the profit paid to shareholders, per share.",
+  "Exceptional items": "One-time gains or costs, like selling a business. Remove them to see how the normal business is doing.",
+  "Attrition": "The % of employees who leave in a year. Also called employee turnover.",
+  "Volume growth": "Growth in the number of units sold, not just higher prices. The best sign of real demand.",
+  "Input costs": "What the company pays for raw materials, packing and fuel. When these rise faster than prices, margins fall.",
+  "Demerger": "Separating one business into a new, independent company.",
+  "BRSR": "Business Responsibility and Sustainability Report: an official yearly report on people, environment and governance that big listed companies must publish.",
+  "TCV": "Total Contract Value: the full value of deals signed in a period. It shows future work.",
+  "Constant currency": "Growth after removing the effect of exchange rates. It shows the real growth.",
+  "Operating margin": "Operating profit as a % of revenue. In IT, mainly decided by salaries, utilisation and pricing.",
+  "Utilisation": "The % of employees working on client projects at a time.",
+  "Bench": "Employees who are waiting for a project.",
+  "Guidance": "The company's own estimate of its growth for the coming quarter or year.",
+  "Headcount": "The total number of employees.",
+  "BFSI": "Banking, Financial Services and Insurance, the biggest client group for Indian IT.",
+  "GCC": "Global Capability Centre: an office a foreign company opens in India to do its own technology and business work.",
+  "Offshoring": "Doing a client's work from another country, such as India, at a lower cost.",
+  "Generative AI": "AI that creates text, code or images. It speeds up work and changes how IT projects are priced.",
+  "Buyback": "When a company buys its own shares from shareholders, returning cash to them.",
+  "Bookings": "New contracts signed by clients in a period.",
+  "Big Four": "The four largest professional-services networks: Deloitte, PwC, EY and KPMG.",
+  "Managed services": "Running a part of a client's work every day for a fee, such as IT, finance or HR operations.",
+  "Local currency": "Growth after removing the effect of exchange rates.",
+  "Member firm": "A separate firm in each country that works under the same global brand.",
+  "Case interview": "An interview where you solve a business problem aloud, step by step.",
+  "Fiscal year": "A company's 12-month accounting year. It may not start in April."
+ },
+ "roles": {
+  "Finance": {
+   "measured": [
+    "Project margin",
+    "Billing on time",
+    "Forecast accuracy"
+   ],
+   "skills": [
+    "Excel",
+    "Revenue and margin analysis",
+    "Foreign-exchange basics"
+   ],
+   "tip": "Know revenue, margin and why constant-currency growth matters.",
+   "kv": [
+    {
+     "k": "India revenue",
+     "v": "₹14,500 cr",
+     "term": "Revenue"
+    },
+    {
+     "k": "India revenue growth",
+     "v": "+81%",
+     "term": "Revenue"
+    },
+    {
+     "k": "India professionals",
+     "v": "55,000+",
+     "term": "Headcount"
+    },
+    {
+     "k": "Global revenue FY26",
+     "v": "$74.5 bn",
+     "term": "Fiscal year"
+    }
+   ]
+  },
+  "Marketing": {
+   "measured": [
+    "Qualified leads",
+    "Win support",
+    "Brand visibility"
+   ],
+   "skills": [
+    "B2B marketing",
+    "Content writing",
+    "Research"
+   ],
+   "tip": "Learn how business-to-business marketing differs from selling to consumers.",
+   "kv": [
+    {
+     "k": "India revenue",
+     "v": "₹14,500 cr",
+     "term": "Revenue"
+    },
+    {
+     "k": "India revenue growth",
+     "v": "+81%",
+     "term": "Revenue"
+    },
+    {
+     "k": "India professionals",
+     "v": "55,000+",
+     "term": "Headcount"
+    },
+    {
+     "k": "Global revenue FY26",
+     "v": "$74.5 bn",
+     "term": "Fiscal year"
+    }
+   ]
+  },
+  "HR": {
+   "measured": [
+    "Time to hire",
+    "Attrition",
+    "Training completion"
+   ],
+   "skills": [
+    "Talent acquisition",
+    "HR analytics",
+    "Learning platforms"
+   ],
+   "tip": "Know headcount and attrition, and talk about re-skilling people for AI.",
+   "kv": [
+    {
+     "k": "India revenue",
+     "v": "₹14,500 cr",
+     "term": "Revenue"
+    },
+    {
+     "k": "Leader",
+     "v": "Romal Shetty"
+    },
+    {
+     "k": "HQ",
+     "v": "London"
+    },
+    {
+     "k": "Sector",
+     "v": "Consulting"
+    }
+   ]
+  },
+  "Sales": {
+   "measured": [
+    "Deals won",
+    "Revenue per account",
+    "Pipeline"
+   ],
+   "skills": [
+    "Proposal writing",
+    "Presentation",
+    "Negotiation"
+   ],
+   "tip": "Non-tech graduates often start in pre-sales, inside sales or bid support. Know what an RFP is.",
+   "kv": [
+    {
+     "k": "India revenue",
+     "v": "₹14,500 cr",
+     "term": "Revenue"
+    },
+    {
+     "k": "Leader",
+     "v": "Romal Shetty"
+    },
+    {
+     "k": "HQ",
+     "v": "London"
+    },
+    {
+     "k": "Sector",
+     "v": "Consulting"
+    }
+   ]
+  },
+  "Operations": {
+   "measured": [
+    "Service-level targets",
+    "Process accuracy",
+    "Automation savings"
+   ],
+   "skills": [
+    "Process mapping",
+    "Excel or Power BI",
+    "Project coordination"
+   ],
+   "tip": "Business-process, PMO and analyst roles suit Management Students. Give one process you improved.",
+   "kv": [
+    {
+     "k": "India revenue",
+     "v": "₹14,500 cr",
+     "term": "Revenue"
+    },
+    {
+     "k": "Leader",
+     "v": "Romal Shetty"
+    },
+    {
+     "k": "HQ",
+     "v": "London"
+    },
+    {
+     "k": "Sector",
+     "v": "Consulting"
+    }
+   ]
+  },
+  "Other": {
+   "measured": [
+    "Depends on the role"
+   ],
+   "skills": [
+    "Business basics",
+    "Communication",
+    "Excel"
+   ],
+   "tip": "Pick a role above to see role-specific preparation.",
+   "kv": [
+    {
+     "k": "India revenue",
+     "v": "₹14,500 cr",
+     "term": "Revenue"
+    },
+    {
+     "k": "Leader",
+     "v": "Romal Shetty"
+    },
+    {
+     "k": "HQ",
+     "v": "London"
+    },
+    {
+     "k": "Sector",
+     "v": "Consulting"
+    }
+   ]
+  }
+ },
+ "interview": {
+  "steps_label": "Commonly reported by students for campus hiring. Not published officially, so confirm with your placement cell.",
+  "steps": [
+   {
+    "t": "Online test",
+    "d": "Aptitude, reasoning and English"
+   },
+   {
+    "t": "Group discussion",
+    "d": "For some roles, such as management trainee"
+   },
+   {
+    "t": "Personal interview",
+    "d": "Role knowledge, the company and HR questions"
+   }
+  ],
+  "questions": {
+   "Finance": [
+    {
+     "q": "Why can't an audit firm freely sell consulting to the same client?",
+     "a": "It could lose independence. The auditor must judge the accounts without any fear of losing other business."
+    },
+    {
+     "q": "Deloitte is not listed. Who gets the profit?",
+     "a": "The partners who own the firm. That is why you will not find a share price or quarterly results."
+    }
+   ],
+   "Marketing": [
+    {
+     "q": "How would you increase awareness of Deloitte among students?",
+     "a": "Case competitions, campus talks by young employees and practical workshops, with honest detail on roles."
+    },
+    {
+     "q": "How does a consulting firm build its brand?",
+     "a": "By publishing useful reports, speaking at events and, most of all, by doing good work that clients recommend."
+    }
+   ],
+   "HR": [
+    {
+     "q": "Why do consulting firms have high attrition and how would you reduce it?",
+     "a": "Long hours and many outside offers. Balance workloads, give early learning, honest feedback and clear promotion rules."
+    }
+   ],
+   "Sales": [
+    {
+     "q": "How do consulting firms win clients?",
+     "a": "Relationships, a strong point of view, proof from past work and a clear proposal that shows value for money."
+    }
+   ],
+   "Operations": [
+    {
+     "q": "A client's order processing takes 10 days. How will you find the problem?",
+     "a": "Map the steps, measure waiting time at each, find the biggest delay, test a fix and track the new time."
+    }
+   ],
+   "Other": [
+    {
+     "q": "How would you estimate the number of tea stalls in your city?",
+     "a": "Start with population, split by area, assume one stall for a number of people, add offices and stations, then check if the total feels right."
+    }
+   ],
+   "common": [
+    {
+     "q": "Who leads Deloitte?",
+     "a": "Romal Shetty is CEO, Deloitte South Asia; Joe Ucuzoglu is Global CEO."
+    },
+    {
+     "q": "What recent news caught your attention?",
+     "a": "For example: Global revenue for the year to May 2026 rose 5.7% to $74.5 billion."
+    },
+    {
+     "q": "Why Deloitte?",
+     "a": "Use the 'Why us?' draft and add your own reason."
+    }
+   ]
+  },
+  "why_us": "Deloitte India has grown 81% in about three years and gives young people exposure to many industries early in their career. I enjoy solving problems in a team and learning fast. I want to build strong professional habits here and contribute to [your role].",
+  "ask": [
+   "Which services will need the most new graduates in the next two years?",
+   "How is AI changing entry-level roles in your teams?",
+   "What does success look like for a new joiner in the first six months?"
+  ],
+  "gd": [
+   {
+    "t": "Will AI reduce IT jobs in India?",
+    "for": "Routine coding, testing and support can be automated.",
+    "against": "New work in AI, data, security and consulting will need trained people."
+   },
+   {
+    "t": "Work from office or hybrid work?",
+    "for": "Office helps freshers learn faster and build teams.",
+    "against": "Hybrid saves travel time and widens hiring to small towns."
+   }
+  ],
+  "avoid": [
+   "Don't call Deloitte a listed company; its partners own it.",
+   "Don't mix up Deloitte India's 55,000+ professionals with about 1.4 lakh people in India including global centres.",
+   "Don't say you know a role until you check which service line it is in: audit, tax, consulting or risk."
+  ],
+  "night": [
+   "CEO, Deloitte South Asia: Romal Shetty",
+   "HQ: London · Not listed",
+   "India revenue: ₹14,500 cr (Year to May 2026)",
+   "India revenue growth: +81% (since April 2023)",
+   "India professionals: 55,000+ (July 2026)",
+   "Rivals: PwC, EY, KPMG, Accenture",
+   "Read 2 headlines from the live news",
+   "Practise 'Why us?' in under 60 seconds",
+   "Keep 2 questions ready to ask them",
+   "Know your role's 3 key terms"
+  ]
+ },
+ "quiz": [
+  {
+   "q": "Who is CEO of Deloitte South Asia?",
+   "o": [
+    "Joe Ucuzoglu",
+    "Romal Shetty",
+    "Julie Sweet"
+   ],
+   "a": 1
+  },
+  {
+   "q": "Which is NOT a Big Four firm?",
+   "o": [
+    "KPMG",
+    "EY",
+    "Accenture"
+   ],
+   "a": 2
+  },
+  {
+   "q": "Deloitte India's revenue (year to May 2026) was about:",
+   "o": [
+    "₹14,500 crore",
+    "₹1,450 crore",
+    "₹74,500 crore"
+   ],
+   "a": 0
+  },
+  {
+   "q": "Who owns Deloitte firms?",
+   "o": [
+    "The stock market",
+    "Their partners",
+    "The Government"
+   ],
+   "a": 1
+  },
+  {
+   "q": "Deloitte's roots go back to:",
+   "o": [
+    "1945",
+    "1991",
+    "1845"
+   ],
+   "a": 2
+  }
+ ],
+ "checked": "25 Dec 2026"
+}

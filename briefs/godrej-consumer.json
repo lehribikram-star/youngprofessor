@@ -1,0 +1,888 @@
+{
+ "id": "godrej-consumer",
+ "name": "Godrej Consumer Products",
+ "short": "GC",
+ "color": "#7AB800",
+ "line": "Home and personal care company behind Good knight, HIT, Cinthol and Godrej No.1",
+ "sector": "FMCG",
+ "hq": "Mumbai, Maharashtra",
+ "listed": "NSE: GODREJCP · BSE: 532424",
+ "website": "https://www.godrejcp.com",
+ "news_query": "Godrej Consumer Products",
+ "src": {
+  "q2": {
+   "label": "Q2 FY27 results (Free Press Journal)",
+   "url": "https://www.freepressjournal.in/business/godrej-consumer-products-reports-14-rise-in-q2-fy27-net-profit-to-523-crore-on-strong-volume-growth"
+  },
+  "q2b": {
+   "label": "Q2 FY27 results (HDFC Sky)",
+   "url": "https://hdfcsky.com/news/godrej-consumer-q2-net-profit-rises-nearly-14-pc-to-rs-523-cr"
+  },
+  "q2c": {
+   "label": "Q2 FY27: margins under pressure (Upstox)",
+   "url": "https://upstox.com/news/market-news/earnings/godrej-consumer-products-q2-results-profit-rises-14-to-523-crore-5-share-dividend-declared-margins-under-pressure/article-202647/"
+  },
+  "fy": {
+   "label": "FY26 results (Indian Television)",
+   "url": "https://indiantelevision.com/mam/godrej-consumer-posts-rs-15100-crore-fy26-revenue-profit-rises/"
+  },
+  "fyb": {
+   "label": "FY26 results (Outlook Business)",
+   "url": "https://www.outlookbusiness.com/corporate/gcpl-q4-profit-rises-96-to-45177-cr-fy26-revenue-up-79-to-15444-cr"
+  },
+  "ceo": {
+   "label": "Aasif Malbari named MD & CEO (CEO Review)",
+   "url": "https://ceoreviewmagazine.com/appointment-announcements/godrej-consumer-products-aasif-malbari-md-ceo/"
+  },
+  "ceo2": {
+   "label": "FMCG CEO changes in 2026 (Entrepreneur India)",
+   "url": "https://india.entrepreneur.com/leadership/fmcg-ceos-rejig-and-what-it-means-for-the-sector"
+  },
+  "csr": {
+   "label": "CSR report FY25 (India CSR)",
+   "url": "https://indiacsr.in/godrej-consumer-products-invests-rs-38-56-crore-in-csr-initiatives-in-fy-2025/"
+  },
+  "csr2": {
+   "label": "Project EMBED (CSRBOX)",
+   "url": "https://csrbox.org/Impact-stories_full_Godrej's-Project-EMBED--A-Transformative-Force-in-Malaria-Eradication_613"
+  },
+  "wiki": {
+   "label": "Wikipedia (with citations)",
+   "url": "https://en.wikipedia.org/wiki/Godrej_Consumer_Products"
+  }
+ },
+ "tiles": [
+  {
+   "v": 15100,
+   "fmt": "cr",
+   "label": "Sales FY26",
+   "sub": "Year to Mar 2026 · +8.5%",
+   "term": "Revenue"
+  },
+  {
+   "v": 1861,
+   "fmt": "cr",
+   "label": "Net profit FY26",
+   "sub": "Year to Mar 2026 · +0.5%",
+   "term": "Net profit"
+  },
+  {
+   "v": 523,
+   "fmt": "cr",
+   "label": "Net profit Q2 FY27",
+   "sub": "Jul–Sep 2026 · +14%",
+   "term": "Net profit"
+  }
+ ],
+ "kpis": [
+  {
+   "v": "₹4,413 cr",
+   "k": "Revenue Q2 FY27",
+   "s": "+19%"
+  },
+  {
+   "v": "₹523 cr",
+   "k": "Net profit Q2 FY27",
+   "s": "+14%"
+  },
+  {
+   "v": "8%",
+   "k": "Volume growth",
+   "s": "Q2 FY27"
+  },
+  {
+   "v": "₹5",
+   "k": "Interim dividend",
+   "s": "per share, Q2 FY27"
+  }
+ ],
+ "brief": [
+  {
+   "t": "Godrej Consumer sells soaps, hair colour, air fresheners and mosquito repellents in India, Indonesia, Africa and other markets.",
+   "s": [
+    "wiki",
+    "ceo"
+   ]
+  },
+  {
+   "t": "Aasif Malbari became MD & CEO on 12 August 2026 after Sudhir Sitapati resigned. He was the finance head (CFO).",
+   "s": [
+    "ceo",
+    "ceo2"
+   ]
+  },
+  {
+   "t": "Q2 FY27 revenue rose 19% to ₹4,413 crore and profit 14% to ₹523 crore, with 8% volume growth.",
+   "s": [
+    "q2",
+    "q2b"
+   ]
+  },
+  {
+   "t": "Raw material costs hurt margins, and the share fell to a 52-week low after the results.",
+   "s": [
+    "q2c"
+   ]
+  },
+  {
+   "t": "FY26 profit was almost flat at ₹1,861 crore.",
+   "s": [
+    "fy",
+    "fyb"
+   ]
+  }
+ ],
+ "timeline": [
+  {
+   "y": "2001",
+   "t": "Formed when the consumer business was separated from Godrej Soaps.",
+   "s": [
+    "wiki"
+   ]
+  },
+  {
+   "y": "2005",
+   "t": "Buys UK-based Keyline Brands.",
+   "s": [
+    "wiki"
+   ]
+  },
+  {
+   "y": "2012",
+   "t": "Enters air fresheners with aer.",
+   "s": [
+    "wiki"
+   ]
+  },
+  {
+   "y": "2024",
+   "t": "Launches Godrej Fab liquid detergent in South India.",
+   "s": [
+    "wiki"
+   ]
+  },
+  {
+   "y": "Aug 2026",
+   "t": "Aasif Malbari becomes MD & CEO.",
+   "s": [
+    "ceo"
+   ]
+  },
+  {
+   "y": "Oct 2026",
+   "t": "Q2 FY27 revenue grows 19%.",
+   "s": [
+    "q2",
+    "q2b"
+   ]
+  }
+ ],
+ "model": {
+  "how": "Godrej Consumer makes daily-use home and personal-care products and sells them in India and other growing countries. It earns by leading in a few categories, such as household insecticides and hair colour, and by selling at large volume.",
+  "flow": [
+   "Buys palm oil, chemicals and packing",
+   "Makes soaps, repellents and hair colour",
+   "Sells in India, Indonesia, Africa and more",
+   "Profit after costs, ads and tax"
+  ],
+  "facts": [
+   {
+    "k": "Volume growth Q2 FY27",
+    "v": "8%",
+    "term": "Volume growth",
+    "s": [
+     "q2",
+     "q2b"
+    ]
+   },
+   {
+    "k": "Advertising FY26",
+    "v": "₹1,172 cr",
+    "term": "Brand equity",
+    "s": [
+     "fy"
+    ]
+   }
+  ]
+ },
+ "industry": {
+  "regulator": "FSSAI (food), BIS standards, and ASCI for advertising",
+  "points": [
+   "Demand depends on rural incomes, inflation and GST rates.",
+   "Quick-commerce apps and new digital-first brands are changing how everyday products are sold.",
+   "Palm oil is a key raw material for soap, so its price moves the company's margin."
+  ],
+  "s": [
+   "q2c",
+   "fy"
+  ]
+ },
+ "people": [
+  {
+   "ini": "AM",
+   "name": "Aasif Malbari",
+   "role": "MD & CEO",
+   "since": "since 12 Aug 2026",
+   "note": "Was CFO; has worked at Hindustan Unilever and Tata Motors.",
+   "s": [
+    "ceo",
+    "ceo2"
+   ]
+  },
+  {
+   "ini": "NG",
+   "name": "Nisaba Godrej",
+   "role": "Chairperson",
+   "since": "",
+   "note": "From the Godrej family.",
+   "s": [
+    "wiki"
+   ]
+  }
+ ],
+ "people_changes": [
+  {
+   "t": "Sudhir Sitapati, MD & CEO since October 2021, resigned in August 2026.",
+   "s": [
+    "ceo",
+    "ceo2"
+   ]
+  }
+ ],
+ "numbers": {
+  "fy": "FY 2025-26 (year to 31 Mar 2026, consolidated)",
+  "rows": [
+   {
+    "k": "Sales FY26",
+    "v": "₹15,100 cr (+8.5%)",
+    "term": "Revenue",
+    "s": [
+     "fy"
+    ]
+   },
+   {
+    "k": "Net profit FY26",
+    "v": "₹1,861 cr (+0.5%)",
+    "term": "Net profit",
+    "s": [
+     "fy",
+     "fyb"
+    ]
+   },
+   {
+    "k": "Revenue Q2 FY27",
+    "v": "₹4,413 cr (+19%)",
+    "term": "Revenue",
+    "s": [
+     "q2b"
+    ]
+   },
+   {
+    "k": "Net profit Q2 FY27",
+    "v": "₹523 cr (+14%)",
+    "term": "Net profit",
+    "s": [
+     "q2",
+     "q2b"
+    ]
+   }
+  ],
+  "latest": {
+   "label": "Latest quarter: Q2 FY27 (Jul–Sep 2026, consolidated)",
+   "points": [
+    {
+     "t": "Revenue rose 19% to ₹4,413 crore and profit 14% to ₹523 crore.",
+     "s": [
+      "q2",
+      "q2b"
+     ],
+     "term": "Net profit"
+    },
+    {
+     "t": "Volumes grew 8% across the business.",
+     "s": [
+      "q2",
+      "q2b"
+     ],
+     "term": "Volume growth"
+    },
+    {
+     "t": "Higher raw material cost put margins under pressure.",
+     "s": [
+      "q2c"
+     ],
+     "term": "Input costs"
+    }
+   ]
+  },
+  "say": "Godrej Consumer grew revenue 19% and volumes 8% last quarter under its new CEO, but raw material costs squeezed margins."
+ },
+ "rivals": {
+  "metric": "Main competitors",
+  "names": [
+   "Hindustan Unilever",
+   "Reckitt",
+   "Jyothy Labs",
+   "SC Johnson",
+   "Dabur"
+  ],
+  "note": "Reckitt (Mortein), SC Johnson (All Out) and Jyothy Labs in repellents; HUL in soaps and detergents."
+ },
+ "network": {
+  "rows": [
+   {
+    "k": "Formed",
+    "v": "2001"
+   },
+   {
+    "k": "Main brands",
+    "v": "Good knight, Cinthol"
+   },
+   {
+    "k": "Head office",
+    "v": "Mumbai"
+   }
+  ],
+  "local": "Good knight and Cinthol sell in most North Indian shops. Demand for repellents rises in the rainy season.",
+  "s": [
+   "wiki"
+  ]
+ },
+ "employer": null,
+ "csr": {
+  "t": "Project EMBED works to prevent malaria and other mosquito-borne diseases through community awareness. The company spent ₹38.56 crore on CSR in FY25.",
+  "s": [
+   "csr",
+   "csr2"
+  ]
+ },
+ "swot": {
+  "s": [
+   {
+    "t": "Strong brands in repellents, soaps and hair colour",
+    "s": [
+     "wiki"
+    ]
+   },
+   {
+    "t": "8% volume growth in Q2 FY27",
+    "s": [
+     "q2"
+    ]
+   }
+  ],
+  "w": [
+   {
+    "t": "FY26 profit almost flat",
+    "s": [
+     "fy"
+    ]
+   },
+   {
+    "t": "Margins under pressure from raw materials",
+    "s": [
+     "q2c"
+    ]
+   }
+  ],
+  "o": [
+   {
+    "t": "Growing markets in Indonesia and Africa",
+    "s": [
+     "wiki"
+    ]
+   },
+   {
+    "t": "New products like liquid detergent",
+    "s": [
+     "wiki"
+    ]
+   }
+  ],
+  "t": [
+   {
+    "t": "Palm oil price swings",
+    "s": [
+     "q2c"
+    ]
+   },
+   {
+    "t": "Leadership change in 2026",
+    "s": [
+     "ceo"
+    ]
+   }
+  ]
+ },
+ "bcg": null,
+ "bcg_note": "A BCG matrix needs market-share data for each category, which is not published in one official place, so we don't plot one. In interviews, discuss which category is growing fastest and why.",
+ "frameworks": {
+  "porter": [
+   {
+    "k": "Rivalry",
+    "v": "Very high. Many national, regional and new digital brands fight for shelf space."
+   },
+   {
+    "k": "New entrants",
+    "v": "Medium. D2C brands start easily online, but national distribution is hard to build."
+   },
+   {
+    "k": "Substitutes",
+    "v": "High. Shoppers switch between brands and private labels easily."
+   },
+   {
+    "k": "Buyer power",
+    "v": "Rising. Modern trade and quick-commerce apps negotiate harder on margins."
+   },
+   {
+    "k": "Supplier power",
+    "v": "Medium. Prices of palm oil, crude-linked chemicals and crops swing costs."
+   }
+  ],
+  "pestle": [
+   {
+    "k": "Political",
+    "v": "GST rates and government rural schemes affect demand."
+   },
+   {
+    "k": "Economic",
+    "v": "Inflation and rural incomes drive volumes."
+   },
+   {
+    "k": "Social",
+    "v": "Young consumers want premium, natural and convenient products."
+   },
+   {
+    "k": "Technological",
+    "v": "Quick commerce, e-commerce and AI-led consumer insights."
+   },
+   {
+    "k": "Legal",
+    "v": "Food safety, labelling and advertising rules."
+   },
+   {
+    "k": "Environmental",
+    "v": "Plastic packaging and water use are under scrutiny."
+   }
+  ],
+  "fourp": [
+   {
+    "k": "Product",
+    "v": "Many brands across price points and pack sizes."
+   },
+   {
+    "k": "Price",
+    "v": "Low-price small packs for rural India, premium variants for cities."
+   },
+   {
+    "k": "Place",
+    "v": "Kirana shops, modern trade, e-commerce and quick commerce."
+   },
+   {
+    "k": "Promotion",
+    "v": "TV and digital advertising, influencers, in-store displays."
+   }
+  ],
+  "ansoff": [
+   {
+    "k": "Market penetration",
+    "v": "Reach more shops and households with existing brands."
+   },
+   {
+    "k": "Market development",
+    "v": "Grow in rural India and exports."
+   },
+   {
+    "k": "Product development",
+    "v": "Premium and health-focused variants."
+   },
+   {
+    "k": "Diversification",
+    "v": "New categories and acquisitions of digital-first brands."
+   }
+  ],
+  "note": "Framework views are analysis built from the verified facts on this page, not company statements."
+ },
+ "glossary": {
+  "FMCG": "Fast-Moving Consumer Goods: everyday products like soap, tea, biscuits, sold quickly at low prices.",
+  "Net profit": "What is left after all costs and taxes. The company's final earnings.",
+  "EBITDA margin": "Operating profit before interest, tax and depreciation, as a % of sales. Shows how efficiently the core business runs.",
+  "Underlying sales growth": "Sales growth after removing one-off effects (like acquisitions or tax changes). Shows real demand.",
+  "Underlying volume growth": "Growth in the number of units sold, not just higher prices. The best sign of real consumer demand.",
+  "Distribution reach": "How many shops and outlets stock the company's products.",
+  "General trade": "Small neighbourhood kirana shops, the backbone of FMCG sales in India.",
+  "Modern trade": "Supermarkets and organised retail chains like DMart or Reliance Smart.",
+  "Quick commerce": "10–30 minute delivery apps like Blinkit, Zepto and Swiggy Instamart.",
+  "Premiumisation": "Consumers moving to higher-priced, better products, which raises profit per unit.",
+  "Brand equity": "The value a brand adds because people know, trust and prefer it.",
+  "Demerger": "Separating one business into a new, independent company.",
+  "Segment": "A separate business line reported on its own in the company's results.",
+  "Attrition": "The % of employees who leave in a year. Also called employee turnover.",
+  "Dividend": "Part of the profit paid to shareholders, per share.",
+  "BRSR": "Business Responsibility and Sustainability Report: an official yearly report on people, environment and governance that big listed companies must publish.",
+  "Revenue": "Total money earned from the business in a period, before costs.",
+  "Consolidated": "Figures for the company together with its subsidiaries. 'Standalone' means the parent company alone.",
+  "Market share": "A company's sales as a % of the total sales of its industry.",
+  "Exceptional items": "One-time gains or costs, like selling a business. Remove them to see how the normal business is doing.",
+  "Volume growth": "Growth in the number of units sold, not just higher prices. The best sign of real demand.",
+  "Input costs": "What the company pays for raw materials, packing and fuel. When these rise faster than prices, margins fall."
+ },
+ "roles": {
+  "Finance": {
+   "measured": [
+    "Accuracy of monthly closing",
+    "Cost savings found",
+    "Quality of business analysis"
+   ],
+   "skills": [
+    "Excel and financial modelling",
+    "Reading a P&L",
+    "Costing and margin analysis"
+   ],
+   "tip": "Know revenue, profit and margin, and why volume growth matters more than price growth.",
+   "kv": [
+    {
+     "k": "Revenue Q2 FY27",
+     "v": "₹4,413 cr",
+     "term": "Revenue"
+    },
+    {
+     "k": "Net profit Q2 FY27",
+     "v": "₹523 cr",
+     "term": "Net profit"
+    },
+    {
+     "k": "Volume growth",
+     "v": "8%",
+     "term": "Volume growth"
+    },
+    {
+     "k": "Interim dividend",
+     "v": "₹5",
+     "term": "Dividend"
+    }
+   ]
+  },
+  "Marketing": {
+   "measured": [
+    "Market share and brand growth",
+    "Campaign results",
+    "New product success"
+   ],
+   "skills": [
+    "Consumer insight",
+    "Brand positioning",
+    "Digital and quick-commerce marketing"
+   ],
+   "tip": "Pick one brand you use, know its target customer, and suggest one idea to grow it.",
+   "kv": [
+    {
+     "k": "Revenue Q2 FY27",
+     "v": "₹4,413 cr",
+     "term": "Revenue"
+    },
+    {
+     "k": "Net profit Q2 FY27",
+     "v": "₹523 cr",
+     "term": "Net profit"
+    },
+    {
+     "k": "Volume growth",
+     "v": "8%",
+     "term": "Volume growth"
+    },
+    {
+     "k": "Interim dividend",
+     "v": "₹5",
+     "term": "Dividend"
+    }
+   ]
+  },
+  "HR": {
+   "measured": [
+    "Hiring quality and speed",
+    "Retention of key talent",
+    "Engagement scores"
+   ],
+   "skills": [
+    "Talent acquisition",
+    "Performance management",
+    "HR analytics"
+   ],
+   "tip": "FMCG companies value leadership and frontline sales talent. Talk about building capability in sales teams.",
+   "kv": [
+    {
+     "k": "Revenue Q2 FY27",
+     "v": "₹4,413 cr",
+     "term": "Revenue"
+    },
+    {
+     "k": "Leader",
+     "v": "Aasif Malbari"
+    },
+    {
+     "k": "HQ",
+     "v": "Mumbai"
+    },
+    {
+     "k": "Sector",
+     "v": "FMCG"
+    }
+   ]
+  },
+  "Sales": {
+   "measured": [
+    "Secondary sales and distribution reach",
+    "New outlets added",
+    "Collections and stock levels"
+   ],
+   "skills": [
+    "Distributor management",
+    "Retail negotiation",
+    "Data-based beat planning"
+   ],
+   "tip": "Expect 'How will you increase sales in a town where our brand is weak?' Talk about outlets, displays and schemes.",
+   "kv": [
+    {
+     "k": "Revenue Q2 FY27",
+     "v": "₹4,413 cr",
+     "term": "Revenue"
+    },
+    {
+     "k": "Leader",
+     "v": "Aasif Malbari"
+    },
+    {
+     "k": "HQ",
+     "v": "Mumbai"
+    },
+    {
+     "k": "Sector",
+     "v": "FMCG"
+    }
+   ]
+  },
+  "Operations": {
+   "measured": [
+    "On-time, in-full delivery",
+    "Inventory days",
+    "Cost per unit"
+   ],
+   "skills": [
+    "Supply chain basics",
+    "Excel",
+    "Process improvement"
+   ],
+   "tip": "Talk about reducing stock-outs and wastage across many small shops.",
+   "kv": [
+    {
+     "k": "Revenue Q2 FY27",
+     "v": "₹4,413 cr",
+     "term": "Revenue"
+    },
+    {
+     "k": "Leader",
+     "v": "Aasif Malbari"
+    },
+    {
+     "k": "HQ",
+     "v": "Mumbai"
+    },
+    {
+     "k": "Sector",
+     "v": "FMCG"
+    }
+   ]
+  },
+  "Other": {
+   "measured": [
+    "Depends on the role"
+   ],
+   "skills": [
+    "Business basics",
+    "Communication",
+    "Excel"
+   ],
+   "tip": "Pick a role above to see role-specific preparation.",
+   "kv": [
+    {
+     "k": "Revenue Q2 FY27",
+     "v": "₹4,413 cr",
+     "term": "Revenue"
+    },
+    {
+     "k": "Leader",
+     "v": "Aasif Malbari"
+    },
+    {
+     "k": "HQ",
+     "v": "Mumbai"
+    },
+    {
+     "k": "Sector",
+     "v": "FMCG"
+    }
+   ]
+  }
+ },
+ "interview": {
+  "steps_label": "Commonly reported by students for campus hiring. Not published officially, so confirm with your placement cell.",
+  "steps": [
+   {
+    "t": "Online test",
+    "d": "Aptitude, reasoning and English"
+   },
+   {
+    "t": "Group discussion",
+    "d": "For some roles, such as management trainee"
+   },
+   {
+    "t": "Personal interview",
+    "d": "Role knowledge, the company and HR questions"
+   }
+  ],
+  "questions": {
+   "Finance": [
+    {
+     "q": "Revenue rose 19% but profit 14%. What happened?",
+     "a": "Raw material costs grew faster than sales, so margins fell. Volume growth of 8% shows demand is still healthy."
+    },
+    {
+     "q": "Why would a board choose its CFO as CEO?",
+     "a": "It signals focus on profit, cost control and execution, and the person already knows the business."
+    }
+   ],
+   "Marketing": [
+    {
+     "q": "How would you grow Good knight outside the rainy season?",
+     "a": "Talk about all-year protection, use local disease alerts, small packs and school awareness drives."
+    },
+    {
+     "q": "How would you sell liquid detergent to families who use powder?",
+     "a": "Show cost per wash, give small trial packs and demonstrate easy use in bucket and machine."
+    }
+   ],
+   "HR": [
+    {
+     "q": "How would you keep good salespeople at Godrej Consumer?",
+     "a": "Fair territories, quick incentive payouts, training, and a clear path from sales officer to area manager."
+    }
+   ],
+   "Sales": [
+    {
+     "q": "How would you increase Godrej Consumer's sales in a town where the brand is weak?",
+     "a": "Map the shops, add new outlets, fix display and stock, run a small trade scheme and track sales by beat every week."
+    }
+   ],
+   "Operations": [
+    {
+     "q": "How would you reduce stock-outs in small shops?",
+     "a": "Better demand forecasting, tracking distributor stock daily, fixed delivery days and faster replenishment."
+    }
+   ],
+   "Other": [
+    {
+     "q": "What is general trade, modern trade and quick commerce?",
+     "a": "General trade is kirana shops, modern trade is supermarket chains, and quick commerce is 10 to 30 minute delivery apps. Each needs different packs and margins."
+    }
+   ],
+   "common": [
+    {
+     "q": "Who leads Godrej Consumer?",
+     "a": "Aasif Malbari is MD & CEO; Nisaba Godrej is Chairperson."
+    },
+    {
+     "q": "What recent news caught your attention?",
+     "a": "For example: Revenue rose 19% to ₹4,413 crore and profit 14% to ₹523 crore."
+    },
+    {
+     "q": "Why Godrej Consumer?",
+     "a": "Use the 'Why us?' draft and add your own reason."
+    }
+   ]
+  },
+  "why_us": "Godrej Consumer builds useful products for homes in India and other growing countries, and its volumes grew 8% last quarter. With a new CEO and new categories such as liquid detergent, it is a good time to learn and contribute. I want to grow with the company in [your role].",
+  "ask": [
+   "What has changed in priorities since the new CEO took charge in August 2026?",
+   "How is quick commerce changing the way your sales teams work?",
+   "What does success look like for a new joiner in the first six months?"
+  ],
+  "gd": [
+   {
+    "t": "Will quick commerce kill the kirana store?",
+    "for": "City shoppers like 10-minute delivery and app offers.",
+    "against": "Kiranas know their customers, give credit and still serve most of small-town India."
+   },
+   {
+    "t": "Should food brands print bigger health warnings on packs?",
+    "for": "Clear labels help people make healthy choices.",
+    "against": "One label can mislead; portion size and habits matter more."
+   }
+  ],
+  "avoid": [
+   "Don't name Sudhir Sitapati as CEO; Aasif Malbari took over on 12 August 2026.",
+   "Don't mix it up with Godrej Properties or Godrej Agrovet; they are separate companies.",
+   "Don't say FY26 profit grew strongly; it was almost flat."
+  ],
+  "night": [
+   "MD & CEO: Aasif Malbari",
+   "HQ: Mumbai · NSE: GODREJCP",
+   "Revenue Q2 FY27: ₹4,413 cr (+19%)",
+   "Net profit Q2 FY27: ₹523 cr (+14%)",
+   "Volume growth: 8% (Q2 FY27)",
+   "Rivals: Hindustan Unilever, Reckitt, Jyothy Labs, SC Johnson",
+   "Read 2 headlines from the live news",
+   "Practise 'Why us?' in under 60 seconds",
+   "Keep 2 questions ready to ask them",
+   "Know your role's 3 key terms"
+  ]
+ },
+ "quiz": [
+  {
+   "q": "Who is MD & CEO now?",
+   "o": [
+    "Sudhir Sitapati",
+    "Aasif Malbari",
+    "Adi Godrej"
+   ],
+   "a": 1
+  },
+  {
+   "q": "Which is a Godrej Consumer brand?",
+   "o": [
+    "Mortein",
+    "Lifebuoy",
+    "Good knight"
+   ],
+   "a": 2
+  },
+  {
+   "q": "Volume growth in Q2 FY27 was:",
+   "o": [
+    "8%",
+    "0%",
+    "25%"
+   ],
+   "a": 0
+  },
+  {
+   "q": "The company was formed in:",
+   "o": [
+    "1950",
+    "2001",
+    "2015"
+   ],
+   "a": 1
+  },
+  {
+   "q": "Project EMBED fights:",
+   "o": [
+    "Diabetes",
+    "Road accidents",
+    "Malaria"
+   ],
+   "a": 2
+  }
+ ],
+ "checked": "25 Dec 2026"
+}

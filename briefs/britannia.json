@@ -1,0 +1,870 @@
+{
+ "id": "britannia",
+ "name": "Britannia Industries",
+ "short": "BI",
+ "color": "#C8102E",
+ "line": "Wadia Group food company behind Good Day, Marie Gold, Bourbon and Milk Bikis",
+ "sector": "FMCG",
+ "hq": "Bengaluru (corporate office); registered office in Kolkata",
+ "listed": "NSE: BRITANNIA · BSE: 500825",
+ "website": "https://www.britannia.co.in",
+ "news_query": "Britannia Industries",
+ "src": {
+  "q2": {
+   "label": "Q2 FY27 results (Upstox)",
+   "url": "https://upstox.com/news/market-news/earnings/britannia-industries-q2-fy-27-results-net-profit-jumps-10-yo-y-revenue-grows-to-5-598-crore/article-203081/"
+  },
+  "q2b": {
+   "label": "Q2 FY27 results (Business Today)",
+   "url": "https://www.businesstoday.in/markets/stocks/story/britannia-q2-results-revenue-climbs-to-rs-5542-crore-profit-rises-10-stock-reacts-566107-2026-11-06"
+  },
+  "q2c": {
+   "label": "Q2 FY27 sales and channels (exchange4media)",
+   "url": "https://www.exchange4media.com/marketing-news/britannia-industries-q2-net-sales-rise-166-to-rs-5542-crore-159961.html"
+  },
+  "fy": {
+   "label": "FY26 results (Angel One)",
+   "url": "https://www.angelone.in/news/stocks/britannia-share-price-in-focus-net-profit-climbs-in-fy26-results-board-recommends-dividend"
+  },
+  "fyb": {
+   "label": "FY26 results reaction (Outlook Business)",
+   "url": "https://www.outlookbusiness.com/markets/west-asia-disruptions-weigh-on-britannia-shares-despite-strong-q4-profit-growth"
+  },
+  "ceo": {
+   "label": "Rakshit Hargave appointed CEO (Business Today)",
+   "url": "https://www.businesstoday.in/markets/stocks/story/britannia-shares-jump-5-after-q2-results-appoints-rakshit-hargave-as-new-ceo-500957-2025-11-06"
+  },
+  "wiki": {
+   "label": "Wikipedia (with citations)",
+   "url": "https://en.wikipedia.org/wiki/Britannia_Industries"
+  }
+ },
+ "tiles": [
+  {
+   "v": 18858,
+   "fmt": "cr",
+   "label": "Sales FY26",
+   "sub": "Year to Mar 2026 · +7.5%",
+   "term": "Revenue"
+  },
+  {
+   "v": 2537,
+   "fmt": "cr",
+   "label": "Net profit FY26",
+   "sub": "Year to Mar 2026 · +16.5%",
+   "term": "Net profit"
+  },
+  {
+   "v": 721,
+   "fmt": "cr",
+   "label": "Net profit Q2 FY27",
+   "sub": "Jul–Sep 2026 · +10%",
+   "term": "Net profit"
+  }
+ ],
+ "kpis": [
+  {
+   "v": "₹5,542 cr",
+   "k": "Sales Q2 FY27",
+   "s": "+16.6%"
+  },
+  {
+   "v": "₹721 cr",
+   "k": "Net profit Q2 FY27",
+   "s": "+10%"
+  },
+  {
+   "v": "17%",
+   "k": "Operating margin",
+   "s": "Q2 FY27"
+  },
+  {
+   "v": "~7%",
+   "k": "E-commerce share",
+   "s": "of business, Q2 FY27"
+  }
+ ],
+ "brief": [
+  {
+   "t": "Started in Kolkata in 1892, Britannia is one of India's best-known biscuit companies and is controlled by the Wadia Group; Nusli Wadia is Chairman.",
+   "s": [
+    "wiki"
+   ]
+  },
+  {
+   "t": "Rakshit Hargave, who came from Birla Opus paints, is CEO. His appointment was announced in November 2025.",
+   "s": [
+    "ceo"
+   ]
+  },
+  {
+   "t": "Q2 FY27 sales rose 16.6% to ₹5,542 crore; profit for owners rose about 10% to ₹721 crore.",
+   "s": [
+    "q2",
+    "q2b",
+    "q2c"
+   ]
+  },
+  {
+   "t": "Newer channels grew 1.8 times as fast as kirana shops, and e-commerce is about 7% of business.",
+   "s": [
+    "q2c"
+   ]
+  },
+  {
+   "t": "FY26 sales were ₹18,858 crore and profit ₹2,537 crore.",
+   "s": [
+    "fy"
+   ]
+  }
+ ],
+ "timeline": [
+  {
+   "y": "1892",
+   "t": "Starts as a small biscuit business in Kolkata.",
+   "s": [
+    "wiki"
+   ]
+  },
+  {
+   "y": "1979",
+   "t": "Takes the name Britannia Industries Limited.",
+   "s": [
+    "wiki"
+   ]
+  },
+  {
+   "y": "1993",
+   "t": "The Wadia Group takes control.",
+   "s": [
+    "wiki"
+   ]
+  },
+  {
+   "y": "2022",
+   "t": "Buys a controlling stake in Kenya's Kenafric Biscuits.",
+   "s": [
+    "wiki"
+   ]
+  },
+  {
+   "y": "Nov 2025",
+   "t": "Board names Rakshit Hargave as CEO.",
+   "s": [
+    "ceo"
+   ]
+  },
+  {
+   "y": "Nov 2026",
+   "t": "Reports 16.6% sales growth for Q2 FY27.",
+   "s": [
+    "q2b",
+    "q2c"
+   ]
+  }
+ ],
+ "model": {
+  "how": "Britannia buys wheat flour, sugar, palm oil and milk, bakes biscuits, bread, cake and rusk, and sells them in packs starting from ₹5. It earns through very large volumes, efficient factories and wide reach.",
+  "flow": [
+   "Buys flour, sugar, oil and milk",
+   "Bakes biscuits, bread, cake and rusk",
+   "Sells through distributors, shops and apps",
+   "Profit after costs, ads and tax"
+  ],
+  "facts": [
+   {
+    "k": "Growth of newer channels vs kirana",
+    "v": "1.8 times",
+    "term": "General trade",
+    "s": [
+     "q2c"
+    ]
+   },
+   {
+    "k": "Operating margin Q2 FY27",
+    "v": "17%",
+    "term": "EBITDA margin",
+    "s": [
+     "q2b"
+    ]
+   }
+  ]
+ },
+ "industry": {
+  "regulator": "FSSAI (food), BIS standards, and ASCI for advertising",
+  "points": [
+   "Demand depends on rural incomes, inflation and GST rates.",
+   "Quick-commerce apps and new digital-first brands are changing how everyday products are sold.",
+   "Wheat, palm oil and sugar prices decide biscuit margins because pack prices like ₹5 and ₹10 are hard to change."
+  ],
+  "s": [
+   "q2b",
+   "q2c"
+  ]
+ },
+ "people": [
+  {
+   "ini": "RH",
+   "name": "Rakshit Hargave",
+   "role": "Chief Executive Officer",
+   "since": "named Nov 2025",
+   "note": "Earlier led Birla Opus, the Aditya Birla Group's paints business.",
+   "s": [
+    "ceo"
+   ]
+  },
+  {
+   "ini": "NW",
+   "name": "Nusli Wadia",
+   "role": "Chairman",
+   "since": "",
+   "note": "Heads the Wadia Group.",
+   "s": [
+    "wiki"
+   ]
+  }
+ ],
+ "people_changes": [],
+ "numbers": {
+  "fy": "FY 2025-26 (year to 31 Mar 2026, consolidated)",
+  "rows": [
+   {
+    "k": "Sales FY26",
+    "v": "₹18,858 cr (+7.5%)",
+    "term": "Revenue",
+    "s": [
+     "fy",
+     "fyb"
+    ]
+   },
+   {
+    "k": "Net profit FY26",
+    "v": "₹2,537 cr (+16.5%)",
+    "term": "Net profit",
+    "s": [
+     "fy"
+    ]
+   },
+   {
+    "k": "Dividend FY26",
+    "v": "₹90.50 per share",
+    "term": "Dividend",
+    "s": [
+     "fy"
+    ]
+   },
+   {
+    "k": "Sales Q2 FY27",
+    "v": "₹5,542 cr (+16.6%)",
+    "term": "Revenue",
+    "s": [
+     "q2b",
+     "q2c"
+    ]
+   },
+   {
+    "k": "Net profit Q2 FY27 (owners)",
+    "v": "₹721 cr (+10%)",
+    "term": "Net profit",
+    "s": [
+     "q2",
+     "q2b"
+    ]
+   }
+  ],
+  "latest": {
+   "label": "Latest quarter: Q2 FY27 (Jul–Sep 2026, consolidated)",
+   "points": [
+    {
+     "t": "Sales rose 16.6% to ₹5,542 crore; profit for owners rose about 10% to ₹721 crore.",
+     "s": [
+      "q2b",
+      "q2c"
+     ],
+     "term": "Net profit"
+    },
+    {
+     "t": "Operating margin was 17%, better than 15.3% in the previous quarter.",
+     "s": [
+      "q2b"
+     ],
+     "term": "EBITDA margin"
+    },
+    {
+     "t": "Half-year profit was ₹1,312 crore, up 12%.",
+     "s": [
+      "q2"
+     ],
+     "term": "Net profit"
+    }
+   ]
+  },
+  "say": "Britannia's sales grew 16.6% last quarter, and newer channels grew 1.8 times as fast as kirana shops."
+ },
+ "rivals": {
+  "metric": "Main competitors",
+  "names": [
+   "Parle Products",
+   "ITC (Sunfeast)",
+   "Mondelez India",
+   "Nestlé India",
+   "Anmol"
+  ],
+  "note": "Parle is not listed, so its results are not reported every quarter."
+ },
+ "network": {
+  "rows": [
+   {
+    "k": "Founded",
+    "v": "1892, Kolkata"
+   },
+   {
+    "k": "Main brands",
+    "v": "Good Day, Marie Gold"
+   },
+   {
+    "k": "Head office",
+    "v": "Bengaluru"
+   }
+  ],
+  "local": "Biscuits reach almost every shop in Punjab and North India. Sales jobs often start with a territory of distributors and daily shop visits.",
+  "s": [
+   "wiki"
+  ]
+ },
+ "employer": null,
+ "csr": {
+  "t": "We have not yet confirmed this company's CSR projects with two trusted sources, so we have left them out. Read the CSR section of its latest annual report before your interview.",
+  "s": []
+ },
+ "swot": {
+  "s": [
+   {
+    "t": "Household biscuit brands with deep reach",
+    "s": [
+     "wiki"
+    ]
+   },
+   {
+    "t": "16.6% sales growth in Q2 FY27",
+    "s": [
+     "q2c"
+    ]
+   }
+  ],
+  "w": [
+   {
+    "t": "Profit grew slower than sales in Q2 FY27",
+    "s": [
+     "q2",
+     "q2b"
+    ]
+   },
+   {
+    "t": "Biscuits still dominate the business",
+    "s": [
+     "wiki"
+    ]
+   }
+  ],
+  "o": [
+   {
+    "t": "E-commerce and other new channels growing fast",
+    "s": [
+     "q2c"
+    ]
+   },
+   {
+    "t": "Dairy, cake, rusk and overseas markets",
+    "s": [
+     "wiki"
+    ]
+   }
+  ],
+  "t": [
+   {
+    "t": "Costly wheat and palm oil",
+    "s": [
+     "q2b"
+    ]
+   },
+   {
+    "t": "Strong rivals Parle and ITC",
+    "s": [
+     "wiki"
+    ]
+   }
+  ]
+ },
+ "bcg": null,
+ "bcg_note": "A BCG matrix needs market-share data for each category, which is not published in one official place, so we don't plot one. In interviews, discuss which category is growing fastest and why.",
+ "frameworks": {
+  "porter": [
+   {
+    "k": "Rivalry",
+    "v": "Very high. Many national, regional and new digital brands fight for shelf space."
+   },
+   {
+    "k": "New entrants",
+    "v": "Medium. D2C brands start easily online, but national distribution is hard to build."
+   },
+   {
+    "k": "Substitutes",
+    "v": "High. Shoppers switch between brands and private labels easily."
+   },
+   {
+    "k": "Buyer power",
+    "v": "Rising. Modern trade and quick-commerce apps negotiate harder on margins."
+   },
+   {
+    "k": "Supplier power",
+    "v": "Medium. Prices of palm oil, crude-linked chemicals and crops swing costs."
+   }
+  ],
+  "pestle": [
+   {
+    "k": "Political",
+    "v": "GST rates and government rural schemes affect demand."
+   },
+   {
+    "k": "Economic",
+    "v": "Inflation and rural incomes drive volumes."
+   },
+   {
+    "k": "Social",
+    "v": "Young consumers want premium, natural and convenient products."
+   },
+   {
+    "k": "Technological",
+    "v": "Quick commerce, e-commerce and AI-led consumer insights."
+   },
+   {
+    "k": "Legal",
+    "v": "Food safety, labelling and advertising rules."
+   },
+   {
+    "k": "Environmental",
+    "v": "Plastic packaging and water use are under scrutiny."
+   }
+  ],
+  "fourp": [
+   {
+    "k": "Product",
+    "v": "Many brands across price points and pack sizes."
+   },
+   {
+    "k": "Price",
+    "v": "Low-price small packs for rural India, premium variants for cities."
+   },
+   {
+    "k": "Place",
+    "v": "Kirana shops, modern trade, e-commerce and quick commerce."
+   },
+   {
+    "k": "Promotion",
+    "v": "TV and digital advertising, influencers, in-store displays."
+   }
+  ],
+  "ansoff": [
+   {
+    "k": "Market penetration",
+    "v": "Reach more shops and households with existing brands."
+   },
+   {
+    "k": "Market development",
+    "v": "Grow in rural India and exports."
+   },
+   {
+    "k": "Product development",
+    "v": "Premium and health-focused variants."
+   },
+   {
+    "k": "Diversification",
+    "v": "New categories and acquisitions of digital-first brands."
+   }
+  ],
+  "note": "Framework views are analysis built from the verified facts on this page, not company statements."
+ },
+ "glossary": {
+  "FMCG": "Fast-Moving Consumer Goods: everyday products like soap, tea, biscuits, sold quickly at low prices.",
+  "Net profit": "What is left after all costs and taxes. The company's final earnings.",
+  "EBITDA margin": "Operating profit before interest, tax and depreciation, as a % of sales. Shows how efficiently the core business runs.",
+  "Underlying sales growth": "Sales growth after removing one-off effects (like acquisitions or tax changes). Shows real demand.",
+  "Underlying volume growth": "Growth in the number of units sold, not just higher prices. The best sign of real consumer demand.",
+  "Distribution reach": "How many shops and outlets stock the company's products.",
+  "General trade": "Small neighbourhood kirana shops, the backbone of FMCG sales in India.",
+  "Modern trade": "Supermarkets and organised retail chains like DMart or Reliance Smart.",
+  "Quick commerce": "10–30 minute delivery apps like Blinkit, Zepto and Swiggy Instamart.",
+  "Premiumisation": "Consumers moving to higher-priced, better products, which raises profit per unit.",
+  "Brand equity": "The value a brand adds because people know, trust and prefer it.",
+  "Demerger": "Separating one business into a new, independent company.",
+  "Segment": "A separate business line reported on its own in the company's results.",
+  "Attrition": "The % of employees who leave in a year. Also called employee turnover.",
+  "Dividend": "Part of the profit paid to shareholders, per share.",
+  "BRSR": "Business Responsibility and Sustainability Report: an official yearly report on people, environment and governance that big listed companies must publish.",
+  "Revenue": "Total money earned from the business in a period, before costs.",
+  "Consolidated": "Figures for the company together with its subsidiaries. 'Standalone' means the parent company alone.",
+  "Market share": "A company's sales as a % of the total sales of its industry.",
+  "Exceptional items": "One-time gains or costs, like selling a business. Remove them to see how the normal business is doing.",
+  "Volume growth": "Growth in the number of units sold, not just higher prices. The best sign of real demand.",
+  "Input costs": "What the company pays for raw materials, packing and fuel. When these rise faster than prices, margins fall."
+ },
+ "roles": {
+  "Finance": {
+   "measured": [
+    "Accuracy of monthly closing",
+    "Cost savings found",
+    "Quality of business analysis"
+   ],
+   "skills": [
+    "Excel and financial modelling",
+    "Reading a P&L",
+    "Costing and margin analysis"
+   ],
+   "tip": "Know revenue, profit and margin, and why volume growth matters more than price growth.",
+   "kv": [
+    {
+     "k": "Sales Q2 FY27",
+     "v": "₹5,542 cr",
+     "term": "Revenue"
+    },
+    {
+     "k": "Net profit Q2 FY27",
+     "v": "₹721 cr",
+     "term": "Net profit"
+    },
+    {
+     "k": "Operating margin",
+     "v": "17%",
+     "term": "EBITDA margin"
+    },
+    {
+     "k": "E-commerce share",
+     "v": "~7%",
+     "term": "Quick commerce"
+    }
+   ]
+  },
+  "Marketing": {
+   "measured": [
+    "Market share and brand growth",
+    "Campaign results",
+    "New product success"
+   ],
+   "skills": [
+    "Consumer insight",
+    "Brand positioning",
+    "Digital and quick-commerce marketing"
+   ],
+   "tip": "Pick one brand you use, know its target customer, and suggest one idea to grow it.",
+   "kv": [
+    {
+     "k": "Sales Q2 FY27",
+     "v": "₹5,542 cr",
+     "term": "Revenue"
+    },
+    {
+     "k": "Net profit Q2 FY27",
+     "v": "₹721 cr",
+     "term": "Net profit"
+    },
+    {
+     "k": "Operating margin",
+     "v": "17%",
+     "term": "EBITDA margin"
+    },
+    {
+     "k": "E-commerce share",
+     "v": "~7%",
+     "term": "Quick commerce"
+    }
+   ]
+  },
+  "HR": {
+   "measured": [
+    "Hiring quality and speed",
+    "Retention of key talent",
+    "Engagement scores"
+   ],
+   "skills": [
+    "Talent acquisition",
+    "Performance management",
+    "HR analytics"
+   ],
+   "tip": "FMCG companies value leadership and frontline sales talent. Talk about building capability in sales teams.",
+   "kv": [
+    {
+     "k": "Sales Q2 FY27",
+     "v": "₹5,542 cr",
+     "term": "Revenue"
+    },
+    {
+     "k": "Leader",
+     "v": "Rakshit Hargave"
+    },
+    {
+     "k": "HQ",
+     "v": "Bengaluru"
+    },
+    {
+     "k": "Sector",
+     "v": "FMCG"
+    }
+   ]
+  },
+  "Sales": {
+   "measured": [
+    "Secondary sales and distribution reach",
+    "New outlets added",
+    "Collections and stock levels"
+   ],
+   "skills": [
+    "Distributor management",
+    "Retail negotiation",
+    "Data-based beat planning"
+   ],
+   "tip": "Expect 'How will you increase sales in a town where our brand is weak?' Talk about outlets, displays and schemes.",
+   "kv": [
+    {
+     "k": "Sales Q2 FY27",
+     "v": "₹5,542 cr",
+     "term": "Revenue"
+    },
+    {
+     "k": "Leader",
+     "v": "Rakshit Hargave"
+    },
+    {
+     "k": "HQ",
+     "v": "Bengaluru"
+    },
+    {
+     "k": "Sector",
+     "v": "FMCG"
+    }
+   ]
+  },
+  "Operations": {
+   "measured": [
+    "On-time, in-full delivery",
+    "Inventory days",
+    "Cost per unit"
+   ],
+   "skills": [
+    "Supply chain basics",
+    "Excel",
+    "Process improvement"
+   ],
+   "tip": "Talk about reducing stock-outs and wastage across many small shops.",
+   "kv": [
+    {
+     "k": "Sales Q2 FY27",
+     "v": "₹5,542 cr",
+     "term": "Revenue"
+    },
+    {
+     "k": "Leader",
+     "v": "Rakshit Hargave"
+    },
+    {
+     "k": "HQ",
+     "v": "Bengaluru"
+    },
+    {
+     "k": "Sector",
+     "v": "FMCG"
+    }
+   ]
+  },
+  "Other": {
+   "measured": [
+    "Depends on the role"
+   ],
+   "skills": [
+    "Business basics",
+    "Communication",
+    "Excel"
+   ],
+   "tip": "Pick a role above to see role-specific preparation.",
+   "kv": [
+    {
+     "k": "Sales Q2 FY27",
+     "v": "₹5,542 cr",
+     "term": "Revenue"
+    },
+    {
+     "k": "Leader",
+     "v": "Rakshit Hargave"
+    },
+    {
+     "k": "HQ",
+     "v": "Bengaluru"
+    },
+    {
+     "k": "Sector",
+     "v": "FMCG"
+    }
+   ]
+  }
+ },
+ "interview": {
+  "steps_label": "Commonly reported by students for campus hiring. Not published officially, so confirm with your placement cell.",
+  "steps": [
+   {
+    "t": "Online test",
+    "d": "Aptitude, reasoning and English"
+   },
+   {
+    "t": "Group discussion",
+    "d": "For some roles, such as management trainee"
+   },
+   {
+    "t": "Personal interview",
+    "d": "Role knowledge, the company and HR questions"
+   }
+  ],
+  "questions": {
+   "Finance": [
+    {
+     "q": "Britannia's sales grew 16.6% but profit only 10%. Why?",
+     "a": "Costs rose faster than sales. In biscuits, prices of flour and oil matter, and small packs cannot be repriced easily."
+    },
+    {
+     "q": "What does a ₹5 pack teach you about pricing?",
+     "a": "The price point is fixed in the buyer's mind, so companies change the grams in the pack or cut cost instead of raising the price."
+    }
+   ],
+   "Marketing": [
+    {
+     "q": "How would you launch a healthy biscuit for young adults?",
+     "a": "Keep taste first, one clear benefit, a ₹10 trial pack, and sampling at offices, gyms and colleges."
+    },
+    {
+     "q": "Why do newer channels grow faster than kirana shops?",
+     "a": "City shoppers use supermarkets and quick delivery more, and these channels show more variety and bigger packs."
+    }
+   ],
+   "HR": [
+    {
+     "q": "How would you keep good salespeople at Britannia?",
+     "a": "Fair territories, quick incentive payouts, training, and a clear path from sales officer to area manager."
+    }
+   ],
+   "Sales": [
+    {
+     "q": "How would you increase Britannia's sales in a town where the brand is weak?",
+     "a": "Map the shops, add new outlets, fix display and stock, run a small trade scheme and track sales by beat every week."
+    }
+   ],
+   "Operations": [
+    {
+     "q": "How would you reduce stock-outs in small shops?",
+     "a": "Better demand forecasting, tracking distributor stock daily, fixed delivery days and faster replenishment."
+    }
+   ],
+   "Other": [
+    {
+     "q": "What is general trade, modern trade and quick commerce?",
+     "a": "General trade is kirana shops, modern trade is supermarket chains, and quick commerce is 10 to 30 minute delivery apps. Each needs different packs and margins."
+    }
+   ],
+   "common": [
+    {
+     "q": "Who leads Britannia?",
+     "a": "Rakshit Hargave is Chief Executive Officer; Nusli Wadia is Chairman."
+    },
+    {
+     "q": "What recent news caught your attention?",
+     "a": "For example: Sales rose 16.6% to ₹5,542 crore; profit for owners rose about 10% to ₹721 crore."
+    },
+    {
+     "q": "Why Britannia?",
+     "a": "Use the 'Why us?' draft and add your own reason."
+    }
+   ]
+  },
+  "why_us": "Britannia has been part of Indian tea-time since 1892 and still grew sales 16.6% last quarter. It is moving into new channels while keeping its reach in every small shop. I want to learn sales and brand building at this scale and contribute to [your role].",
+  "ask": [
+   "How is the company balancing kirana shops with quick commerce?",
+   "How is quick commerce changing the way your sales teams work?",
+   "What does success look like for a new joiner in the first six months?"
+  ],
+  "gd": [
+   {
+    "t": "Will quick commerce kill the kirana store?",
+    "for": "City shoppers like 10-minute delivery and app offers.",
+    "against": "Kiranas know their customers, give credit and still serve most of small-town India."
+   },
+   {
+    "t": "Should food brands print bigger health warnings on packs?",
+    "for": "Clear labels help people make healthy choices.",
+    "against": "One label can mislead; portion size and habits matter more."
+   }
+  ],
+  "avoid": [
+   "Don't name Varun Berry as the head; Rakshit Hargave is CEO now.",
+   "Don't say Sunfeast is a Britannia brand; it belongs to ITC.",
+   "Don't mix profit of ₹721 crore (owners' share) with ₹726 crore (total profit)."
+  ],
+  "night": [
+   "Chief Executive Officer: Rakshit Hargave",
+   "HQ: Bengaluru · NSE: BRITANNIA",
+   "Sales Q2 FY27: ₹5,542 cr (+16.6%)",
+   "Net profit Q2 FY27: ₹721 cr (+10%)",
+   "Operating margin: 17% (Q2 FY27)",
+   "Rivals: Parle Products, ITC (Sunfeast), Mondelez India, Nestlé India",
+   "Read 2 headlines from the live news",
+   "Practise 'Why us?' in under 60 seconds",
+   "Keep 2 questions ready to ask them",
+   "Know your role's 3 key terms"
+  ]
+ },
+ "quiz": [
+  {
+   "q": "Who is Britannia's CEO?",
+   "o": [
+    "Varun Berry",
+    "Rakshit Hargave",
+    "Nusli Wadia"
+   ],
+   "a": 1
+  },
+  {
+   "q": "Which group controls Britannia?",
+   "o": [
+    "Tata Group",
+    "Godrej Group",
+    "Wadia Group"
+   ],
+   "a": 2
+  },
+  {
+   "q": "Which is a Britannia brand?",
+   "o": [
+    "Good Day",
+    "Hide & Seek",
+    "Dark Fantasy"
+   ],
+   "a": 0
+  },
+  {
+   "q": "Sales growth in Q2 FY27 was about:",
+   "o": [
+    "6%",
+    "16.6%",
+    "30%"
+   ],
+   "a": 1
+  },
+  {
+   "q": "Britannia started in:",
+   "o": [
+    "1947",
+    "1979",
+    "1892"
+   ],
+   "a": 2
+  }
+ ],
+ "checked": "25 Dec 2026"
+}

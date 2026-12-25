@@ -1,0 +1,885 @@
+{
+ "id": "marico",
+ "name": "Marico",
+ "short": "MR",
+ "color": "#E4002B",
+ "line": "Mumbai consumer goods company behind Parachute, Saffola, Livon and Set Wet",
+ "sector": "FMCG",
+ "hq": "Mumbai, Maharashtra",
+ "listed": "NSE: MARICO · BSE: 531642",
+ "website": "https://marico.com",
+ "news_query": "Marico Limited",
+ "src": {
+  "q2": {
+   "label": "Q2 FY27 results (Upstox)",
+   "url": "https://upstox.com/news/market-news/earnings/marico-q2-fy-27-results-net-profit-jumps-31-yo-y-firm-expects-mid-twenties-ebitda-growth-in-fy-27/article-202839/"
+  },
+  "q2b": {
+   "label": "Q2 FY27: guidance raised, shares jump (Upstox)",
+   "url": "https://upstox.com/news/market-news/stocks/marico-shares-jump-8-as-company-raises-fy-27-growth-guidance-analysts-highlight-strong-q2-results/article-202872/"
+  },
+  "q2c": {
+   "label": "Q2 FY27 results (JM Financial)",
+   "url": "https://www.jmfinancialservices.in/market-news-and-insights/1743436"
+  },
+  "q2d": {
+   "label": "Marico company page: ad spend and board news (exchange4media)",
+   "url": "https://www.exchange4media.com/companies/marico.html"
+  },
+  "fy": {
+   "label": "FY26 results (Outlook Business)",
+   "url": "https://www.outlookbusiness.com/corporate/marico-q4-profit-rises-14-margins-under-pressure-from-rising-costs"
+  },
+  "ceo": {
+   "label": "Saugata Gupta re-appointed to March 2028 (People Matters)",
+   "url": "https://www.peoplematters.in/news/appointments/marico-board-re-appoints-saugata-gupta-as-md-ceo-for-two-more-years-45416"
+  },
+  "csr": {
+   "label": "CSR report FY26 (India CSR)",
+   "url": "https://indiacsr.in/marico-csr-spending-report-fy26/"
+  },
+  "wiki": {
+   "label": "Wikipedia (with citations)",
+   "url": "https://en.wikipedia.org/wiki/Marico"
+  }
+ },
+ "tiles": [
+  {
+   "v": 13611,
+   "fmt": "cr",
+   "label": "Revenue FY26",
+   "sub": "Year to Mar 2026 · +26%",
+   "term": "Revenue"
+  },
+  {
+   "v": 1813,
+   "fmt": "cr",
+   "label": "Net profit FY26",
+   "sub": "Year to Mar 2026",
+   "term": "Net profit"
+  },
+  {
+   "v": 550,
+   "fmt": "cr",
+   "label": "Net profit Q2 FY27",
+   "sub": "Jul–Sep 2026 · +31%",
+   "term": "Net profit"
+  }
+ ],
+ "kpis": [
+  {
+   "v": "₹3,897 cr",
+   "k": "Revenue Q2 FY27",
+   "s": "+13%"
+  },
+  {
+   "v": "₹550 cr",
+   "k": "Net profit Q2 FY27",
+   "s": "+31%"
+  },
+  {
+   "v": "10%",
+   "k": "India volume growth",
+   "s": "Q2 FY27"
+  },
+  {
+   "v": "18.2%",
+   "k": "EBITDA margin",
+   "s": "Q2 FY27 (16.2% a year ago)"
+  }
+ ],
+ "brief": [
+  {
+   "t": "Marico was started by Harsh Mariwala, who is Chairman. Its biggest brands are Parachute coconut oil and Saffola.",
+   "s": [
+    "wiki"
+   ]
+  },
+  {
+   "t": "Saugata Gupta has been MD & CEO since 2014; his current term runs to 31 March 2028.",
+   "s": [
+    "ceo"
+   ]
+  },
+  {
+   "t": "Q2 FY27 profit jumped 31% to ₹550 crore on 13% higher revenue of ₹3,897 crore.",
+   "s": [
+    "q2",
+    "q2b"
+   ]
+  },
+  {
+   "t": "India volumes grew 10%, and lower copra prices helped margins. The company raised its FY27 profit-growth guidance.",
+   "s": [
+    "q2",
+    "q2b"
+   ]
+  },
+  {
+   "t": "FY26 revenue rose 26% to ₹13,611 crore, but costs kept margins under pressure.",
+   "s": [
+    "fy"
+   ]
+  }
+ ],
+ "timeline": [
+  {
+   "y": "1990",
+   "t": "Marico is set up by Harsh Mariwala.",
+   "s": [
+    "wiki"
+   ]
+  },
+  {
+   "y": "1996",
+   "t": "Lists on the Indian stock exchanges.",
+   "s": [
+    "wiki"
+   ]
+  },
+  {
+   "y": "2010",
+   "t": "Launches Saffola Masala Oats.",
+   "s": [
+    "wiki"
+   ]
+  },
+  {
+   "y": "2017",
+   "t": "Buys 45% of the company behind Beardo.",
+   "s": [
+    "wiki"
+   ]
+  },
+  {
+   "y": "Apr 2026",
+   "t": "Saugata Gupta's new two-year term begins.",
+   "s": [
+    "ceo"
+   ]
+  },
+  {
+   "y": "Nov 2026",
+   "t": "Raises FY27 guidance after a strong second quarter.",
+   "s": [
+    "q2",
+    "q2b"
+   ]
+  }
+ ],
+ "model": {
+  "how": "Marico buys copra and other oils, makes hair oils, edible oils, foods and grooming products, and sells them in India and abroad. When copra gets costly, margins fall; when it gets cheaper, profit rises quickly.",
+  "flow": [
+   "Buys copra and edible oils",
+   "Makes oils, foods and grooming products",
+   "Sells through shops, chains and apps",
+   "Profit after costs, ads and tax"
+  ],
+  "facts": [
+   {
+    "k": "India volume growth Q2 FY27",
+    "v": "10%",
+    "term": "Volume growth",
+    "s": [
+     "q2"
+    ]
+   },
+   {
+    "k": "Ad spend growth Q2 FY27",
+    "v": "+44%",
+    "term": "Brand equity",
+    "s": [
+     "q2",
+     "q2d"
+    ]
+   }
+  ]
+ },
+ "industry": {
+  "regulator": "FSSAI (food), BIS standards, and ASCI for advertising",
+  "points": [
+   "Demand depends on rural incomes, inflation and GST rates.",
+   "Quick-commerce apps and new digital-first brands are changing how everyday products are sold.",
+   "Copra (dried coconut) prices decide much of Marico's margin; they eased in 2026."
+  ],
+  "s": [
+   "q2",
+   "q2b"
+  ]
+ },
+ "people": [
+  {
+   "ini": "SG",
+   "name": "Saugata Gupta",
+   "role": "MD & CEO",
+   "since": "since 2014",
+   "note": "Joined in 2004 as Head of Marketing; term runs to March 2028.",
+   "s": [
+    "ceo"
+   ]
+  },
+  {
+   "ini": "HM",
+   "name": "Harsh Mariwala",
+   "role": "Chairman",
+   "since": "",
+   "note": "Founder of Marico.",
+   "s": [
+    "wiki"
+   ]
+  }
+ ],
+ "people_changes": [
+  {
+   "t": "Former HUL chief Rohit Jawa was announced as an Independent Director in November 2026.",
+   "s": [
+    "q2d"
+   ]
+  }
+ ],
+ "numbers": {
+  "fy": "FY 2025-26 (year to 31 Mar 2026, consolidated)",
+  "rows": [
+   {
+    "k": "Revenue FY26",
+    "v": "₹13,611 cr (+26%)",
+    "term": "Revenue",
+    "s": [
+     "fy"
+    ]
+   },
+   {
+    "k": "Net profit FY26",
+    "v": "₹1,813 cr",
+    "term": "Net profit",
+    "s": [
+     "fy"
+    ]
+   },
+   {
+    "k": "Revenue Q2 FY27",
+    "v": "₹3,897 cr (+13%)",
+    "term": "Revenue",
+    "s": [
+     "q2",
+     "q2c"
+    ]
+   },
+   {
+    "k": "Net profit Q2 FY27",
+    "v": "₹550 cr (+31%)",
+    "term": "Net profit",
+    "s": [
+     "q2",
+     "q2c"
+    ]
+   },
+   {
+    "k": "EBITDA margin Q2 FY27",
+    "v": "18.2%",
+    "term": "EBITDA margin",
+    "s": [
+     "q2b",
+     "q2c"
+    ]
+   }
+  ],
+  "latest": {
+   "label": "Latest quarter: Q2 FY27 (Jul–Sep 2026, consolidated)",
+   "points": [
+    {
+     "t": "Profit rose 31% to ₹550 crore; revenue rose 13% to ₹3,897 crore.",
+     "s": [
+      "q2",
+      "q2b"
+     ],
+     "term": "Net profit"
+    },
+    {
+     "t": "India volumes grew 10% and advertising spend rose 44%.",
+     "s": [
+      "q2",
+      "q2d"
+     ],
+     "term": "Volume growth"
+    },
+    {
+     "t": "Half-year profit was ₹1,180 crore, up 28%.",
+     "s": [
+      "q2b"
+     ],
+     "term": "Net profit"
+    }
+   ]
+  },
+  "say": "Marico's profit grew 31% last quarter with 10% volume growth in India, and it raised its guidance for the year."
+ },
+ "rivals": {
+  "metric": "Main competitors",
+  "names": [
+   "Dabur",
+   "Hindustan Unilever",
+   "Emami",
+   "Adani Wilmar (AWL)",
+   "Bajaj Consumer Care"
+  ],
+  "note": "Dabur and Emami in hair oil, AWL (Fortune) in edible oil, HUL in hair care."
+ },
+ "network": {
+  "rows": [
+   {
+    "k": "Main brands",
+    "v": "Parachute, Saffola"
+   },
+   {
+    "k": "Listed since",
+    "v": "1996"
+   },
+   {
+    "k": "Head office",
+    "v": "Mumbai"
+   }
+  ],
+  "local": "Saffola and hair-care brands sell well in North Indian cities. Sales roles cover kirana shops, chemists and modern stores.",
+  "s": [
+   "wiki"
+  ]
+ },
+ "employer": null,
+ "csr": {
+  "t": "Nihar Shanti Pathshala Funwala is Marico's flagship education programme for children's reading, maths and English. Marico spent ₹26.70 crore on CSR in FY26.",
+  "s": [
+   "csr"
+  ]
+ },
+ "swot": {
+  "s": [
+   {
+    "t": "Household brands Parachute and Saffola",
+    "s": [
+     "wiki"
+    ]
+   },
+   {
+    "t": "10% India volume growth in Q2 FY27",
+    "s": [
+     "q2"
+    ]
+   }
+  ],
+  "w": [
+   {
+    "t": "Profit depends a lot on copra prices",
+    "s": [
+     "q2"
+    ]
+   },
+   {
+    "t": "Coconut and edible oils still matter heavily",
+    "s": [
+     "wiki"
+    ]
+   }
+  ],
+  "o": [
+   {
+    "t": "Foods and digital-first brands",
+    "s": [
+     "wiki"
+    ]
+   },
+   {
+    "t": "Guidance raised for FY27",
+    "s": [
+     "q2",
+     "q2b"
+    ]
+   }
+  ],
+  "t": [
+   {
+    "t": "Copra price can rise again",
+    "s": [
+     "fy"
+    ]
+   },
+   {
+    "t": "Low-price local oil brands",
+    "s": [
+     "wiki"
+    ]
+   }
+  ]
+ },
+ "bcg": null,
+ "bcg_note": "A BCG matrix needs market-share data for each category, which is not published in one official place, so we don't plot one. In interviews, discuss which category is growing fastest and why.",
+ "frameworks": {
+  "porter": [
+   {
+    "k": "Rivalry",
+    "v": "Very high. Many national, regional and new digital brands fight for shelf space."
+   },
+   {
+    "k": "New entrants",
+    "v": "Medium. D2C brands start easily online, but national distribution is hard to build."
+   },
+   {
+    "k": "Substitutes",
+    "v": "High. Shoppers switch between brands and private labels easily."
+   },
+   {
+    "k": "Buyer power",
+    "v": "Rising. Modern trade and quick-commerce apps negotiate harder on margins."
+   },
+   {
+    "k": "Supplier power",
+    "v": "Medium. Prices of palm oil, crude-linked chemicals and crops swing costs."
+   }
+  ],
+  "pestle": [
+   {
+    "k": "Political",
+    "v": "GST rates and government rural schemes affect demand."
+   },
+   {
+    "k": "Economic",
+    "v": "Inflation and rural incomes drive volumes."
+   },
+   {
+    "k": "Social",
+    "v": "Young consumers want premium, natural and convenient products."
+   },
+   {
+    "k": "Technological",
+    "v": "Quick commerce, e-commerce and AI-led consumer insights."
+   },
+   {
+    "k": "Legal",
+    "v": "Food safety, labelling and advertising rules."
+   },
+   {
+    "k": "Environmental",
+    "v": "Plastic packaging and water use are under scrutiny."
+   }
+  ],
+  "fourp": [
+   {
+    "k": "Product",
+    "v": "Many brands across price points and pack sizes."
+   },
+   {
+    "k": "Price",
+    "v": "Low-price small packs for rural India, premium variants for cities."
+   },
+   {
+    "k": "Place",
+    "v": "Kirana shops, modern trade, e-commerce and quick commerce."
+   },
+   {
+    "k": "Promotion",
+    "v": "TV and digital advertising, influencers, in-store displays."
+   }
+  ],
+  "ansoff": [
+   {
+    "k": "Market penetration",
+    "v": "Reach more shops and households with existing brands."
+   },
+   {
+    "k": "Market development",
+    "v": "Grow in rural India and exports."
+   },
+   {
+    "k": "Product development",
+    "v": "Premium and health-focused variants."
+   },
+   {
+    "k": "Diversification",
+    "v": "New categories and acquisitions of digital-first brands."
+   }
+  ],
+  "note": "Framework views are analysis built from the verified facts on this page, not company statements."
+ },
+ "glossary": {
+  "FMCG": "Fast-Moving Consumer Goods: everyday products like soap, tea, biscuits, sold quickly at low prices.",
+  "Net profit": "What is left after all costs and taxes. The company's final earnings.",
+  "EBITDA margin": "Operating profit before interest, tax and depreciation, as a % of sales. Shows how efficiently the core business runs.",
+  "Underlying sales growth": "Sales growth after removing one-off effects (like acquisitions or tax changes). Shows real demand.",
+  "Underlying volume growth": "Growth in the number of units sold, not just higher prices. The best sign of real consumer demand.",
+  "Distribution reach": "How many shops and outlets stock the company's products.",
+  "General trade": "Small neighbourhood kirana shops, the backbone of FMCG sales in India.",
+  "Modern trade": "Supermarkets and organised retail chains like DMart or Reliance Smart.",
+  "Quick commerce": "10–30 minute delivery apps like Blinkit, Zepto and Swiggy Instamart.",
+  "Premiumisation": "Consumers moving to higher-priced, better products, which raises profit per unit.",
+  "Brand equity": "The value a brand adds because people know, trust and prefer it.",
+  "Demerger": "Separating one business into a new, independent company.",
+  "Segment": "A separate business line reported on its own in the company's results.",
+  "Attrition": "The % of employees who leave in a year. Also called employee turnover.",
+  "Dividend": "Part of the profit paid to shareholders, per share.",
+  "BRSR": "Business Responsibility and Sustainability Report: an official yearly report on people, environment and governance that big listed companies must publish.",
+  "Revenue": "Total money earned from the business in a period, before costs.",
+  "Consolidated": "Figures for the company together with its subsidiaries. 'Standalone' means the parent company alone.",
+  "Market share": "A company's sales as a % of the total sales of its industry.",
+  "Exceptional items": "One-time gains or costs, like selling a business. Remove them to see how the normal business is doing.",
+  "Volume growth": "Growth in the number of units sold, not just higher prices. The best sign of real demand.",
+  "Input costs": "What the company pays for raw materials, packing and fuel. When these rise faster than prices, margins fall."
+ },
+ "roles": {
+  "Finance": {
+   "measured": [
+    "Accuracy of monthly closing",
+    "Cost savings found",
+    "Quality of business analysis"
+   ],
+   "skills": [
+    "Excel and financial modelling",
+    "Reading a P&L",
+    "Costing and margin analysis"
+   ],
+   "tip": "Know revenue, profit and margin, and why volume growth matters more than price growth.",
+   "kv": [
+    {
+     "k": "Revenue Q2 FY27",
+     "v": "₹3,897 cr",
+     "term": "Revenue"
+    },
+    {
+     "k": "Net profit Q2 FY27",
+     "v": "₹550 cr",
+     "term": "Net profit"
+    },
+    {
+     "k": "India volume growth",
+     "v": "10%",
+     "term": "Volume growth"
+    },
+    {
+     "k": "EBITDA margin",
+     "v": "18.2%",
+     "term": "EBITDA margin"
+    }
+   ]
+  },
+  "Marketing": {
+   "measured": [
+    "Market share and brand growth",
+    "Campaign results",
+    "New product success"
+   ],
+   "skills": [
+    "Consumer insight",
+    "Brand positioning",
+    "Digital and quick-commerce marketing"
+   ],
+   "tip": "Pick one brand you use, know its target customer, and suggest one idea to grow it.",
+   "kv": [
+    {
+     "k": "Revenue Q2 FY27",
+     "v": "₹3,897 cr",
+     "term": "Revenue"
+    },
+    {
+     "k": "Net profit Q2 FY27",
+     "v": "₹550 cr",
+     "term": "Net profit"
+    },
+    {
+     "k": "India volume growth",
+     "v": "10%",
+     "term": "Volume growth"
+    },
+    {
+     "k": "EBITDA margin",
+     "v": "18.2%",
+     "term": "EBITDA margin"
+    }
+   ]
+  },
+  "HR": {
+   "measured": [
+    "Hiring quality and speed",
+    "Retention of key talent",
+    "Engagement scores"
+   ],
+   "skills": [
+    "Talent acquisition",
+    "Performance management",
+    "HR analytics"
+   ],
+   "tip": "FMCG companies value leadership and frontline sales talent. Talk about building capability in sales teams.",
+   "kv": [
+    {
+     "k": "Revenue Q2 FY27",
+     "v": "₹3,897 cr",
+     "term": "Revenue"
+    },
+    {
+     "k": "Leader",
+     "v": "Saugata Gupta"
+    },
+    {
+     "k": "HQ",
+     "v": "Mumbai"
+    },
+    {
+     "k": "Sector",
+     "v": "FMCG"
+    }
+   ]
+  },
+  "Sales": {
+   "measured": [
+    "Secondary sales and distribution reach",
+    "New outlets added",
+    "Collections and stock levels"
+   ],
+   "skills": [
+    "Distributor management",
+    "Retail negotiation",
+    "Data-based beat planning"
+   ],
+   "tip": "Expect 'How will you increase sales in a town where our brand is weak?' Talk about outlets, displays and schemes.",
+   "kv": [
+    {
+     "k": "Revenue Q2 FY27",
+     "v": "₹3,897 cr",
+     "term": "Revenue"
+    },
+    {
+     "k": "Leader",
+     "v": "Saugata Gupta"
+    },
+    {
+     "k": "HQ",
+     "v": "Mumbai"
+    },
+    {
+     "k": "Sector",
+     "v": "FMCG"
+    }
+   ]
+  },
+  "Operations": {
+   "measured": [
+    "On-time, in-full delivery",
+    "Inventory days",
+    "Cost per unit"
+   ],
+   "skills": [
+    "Supply chain basics",
+    "Excel",
+    "Process improvement"
+   ],
+   "tip": "Talk about reducing stock-outs and wastage across many small shops.",
+   "kv": [
+    {
+     "k": "Revenue Q2 FY27",
+     "v": "₹3,897 cr",
+     "term": "Revenue"
+    },
+    {
+     "k": "Leader",
+     "v": "Saugata Gupta"
+    },
+    {
+     "k": "HQ",
+     "v": "Mumbai"
+    },
+    {
+     "k": "Sector",
+     "v": "FMCG"
+    }
+   ]
+  },
+  "Other": {
+   "measured": [
+    "Depends on the role"
+   ],
+   "skills": [
+    "Business basics",
+    "Communication",
+    "Excel"
+   ],
+   "tip": "Pick a role above to see role-specific preparation.",
+   "kv": [
+    {
+     "k": "Revenue Q2 FY27",
+     "v": "₹3,897 cr",
+     "term": "Revenue"
+    },
+    {
+     "k": "Leader",
+     "v": "Saugata Gupta"
+    },
+    {
+     "k": "HQ",
+     "v": "Mumbai"
+    },
+    {
+     "k": "Sector",
+     "v": "FMCG"
+    }
+   ]
+  }
+ },
+ "interview": {
+  "steps_label": "Commonly reported by students for campus hiring. Not published officially, so confirm with your placement cell.",
+  "steps": [
+   {
+    "t": "Online test",
+    "d": "Aptitude, reasoning and English"
+   },
+   {
+    "t": "Group discussion",
+    "d": "For some roles, such as management trainee"
+   },
+   {
+    "t": "Personal interview",
+    "d": "Role knowledge, the company and HR questions"
+   }
+  ],
+  "questions": {
+   "Finance": [
+    {
+     "q": "Why did Marico's profit grow 31% when revenue grew only 13%?",
+     "a": "Copra became cheaper and the product mix improved, so EBITDA margin rose to about 18.2% from 16.2%."
+    },
+    {
+     "q": "FY26 revenue jumped 26%. Was it all from more units sold?",
+     "a": "No. A large part came from higher prices after copra became costly. That is why we look at volume growth too."
+    }
+   ],
+   "Marketing": [
+    {
+     "q": "How would you grow Saffola beyond cooking oil?",
+     "a": "Use the healthy-heart image to sell oats, honey and snacks, with small trial packs and gym or office sampling."
+    },
+    {
+     "q": "Why spend 44% more on ads when profits are good?",
+     "a": "It builds the brand while the company can afford it, and makes it harder for rivals to catch up."
+    }
+   ],
+   "HR": [
+    {
+     "q": "How would you keep good salespeople at Marico?",
+     "a": "Fair territories, quick incentive payouts, training, and a clear path from sales officer to area manager."
+    }
+   ],
+   "Sales": [
+    {
+     "q": "How would you increase Marico's sales in a town where the brand is weak?",
+     "a": "Map the shops, add new outlets, fix display and stock, run a small trade scheme and track sales by beat every week."
+    }
+   ],
+   "Operations": [
+    {
+     "q": "How would you reduce stock-outs in small shops?",
+     "a": "Better demand forecasting, tracking distributor stock daily, fixed delivery days and faster replenishment."
+    }
+   ],
+   "Other": [
+    {
+     "q": "What is general trade, modern trade and quick commerce?",
+     "a": "General trade is kirana shops, modern trade is supermarket chains, and quick commerce is 10 to 30 minute delivery apps. Each needs different packs and margins."
+    }
+   ],
+   "common": [
+    {
+     "q": "Who leads Marico?",
+     "a": "Saugata Gupta is MD & CEO; Harsh Mariwala is Chairman."
+    },
+    {
+     "q": "What recent news caught your attention?",
+     "a": "For example: Profit rose 31% to ₹550 crore; revenue rose 13% to ₹3,897 crore."
+    },
+    {
+     "q": "Why Marico?",
+     "a": "Use the 'Why us?' draft and add your own reason."
+    }
+   ]
+  },
+  "why_us": "Marico turned a simple coconut oil into one of India's most trusted brands and is now building foods and digital brands. Its volumes grew 10% last quarter, which shows real demand. I want to learn how a focused company builds new categories, and contribute to [your role].",
+  "ask": [
+   "How do teams for Parachute and for newer digital brands work differently?",
+   "How is quick commerce changing the way your sales teams work?",
+   "What does success look like for a new joiner in the first six months?"
+  ],
+  "gd": [
+   {
+    "t": "Will quick commerce kill the kirana store?",
+    "for": "City shoppers like 10-minute delivery and app offers.",
+    "against": "Kiranas know their customers, give credit and still serve most of small-town India."
+   },
+   {
+    "t": "Should food brands print bigger health warnings on packs?",
+    "for": "Clear labels help people make healthy choices.",
+    "against": "One label can mislead; portion size and habits matter more."
+   }
+  ],
+  "avoid": [
+   "Don't say Marico is owned by a foreign company; it was founded by Harsh Mariwala.",
+   "Don't mix up Parachute (Marico) with Vatika (Dabur).",
+   "Don't call the 26% FY26 growth volume growth; prices played a big part."
+  ],
+  "night": [
+   "MD & CEO: Saugata Gupta",
+   "HQ: Mumbai · NSE: MARICO",
+   "Revenue Q2 FY27: ₹3,897 cr (+13%)",
+   "Net profit Q2 FY27: ₹550 cr (+31%)",
+   "India volume growth: 10% (Q2 FY27)",
+   "Rivals: Dabur, Hindustan Unilever, Emami, Adani Wilmar (AWL)",
+   "Read 2 headlines from the live news",
+   "Practise 'Why us?' in under 60 seconds",
+   "Keep 2 questions ready to ask them",
+   "Know your role's 3 key terms"
+  ]
+ },
+ "quiz": [
+  {
+   "q": "Who is Marico's MD & CEO?",
+   "o": [
+    "Harsh Mariwala",
+    "Saugata Gupta",
+    "Rohit Jawa"
+   ],
+   "a": 1
+  },
+  {
+   "q": "Which is a Marico brand?",
+   "o": [
+    "Fortune",
+    "Vatika",
+    "Saffola"
+   ],
+   "a": 2
+  },
+  {
+   "q": "Which raw material affects Marico the most?",
+   "o": [
+    "Copra",
+    "Cocoa",
+    "Tea"
+   ],
+   "a": 0
+  },
+  {
+   "q": "Profit growth in Q2 FY27 was:",
+   "o": [
+    "3%",
+    "31%",
+    "13%"
+   ],
+   "a": 1
+  },
+  {
+   "q": "Who founded Marico?",
+   "o": [
+    "Adi Godrej",
+    "Balvant Parekh",
+    "Harsh Mariwala"
+   ],
+   "a": 2
+  }
+ ],
+ "checked": "25 Dec 2026"
+}

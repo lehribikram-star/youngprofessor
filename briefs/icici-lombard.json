@@ -1,0 +1,888 @@
+{
+ "id": "icici-lombard",
+ "name": "ICICI Lombard",
+ "short": "IL",
+ "color": "#F06321",
+ "line": "General insurer from the ICICI group selling motor, health, travel, home, fire and crop cover",
+ "sector": "General insurance",
+ "hq": "Mumbai, Maharashtra",
+ "listed": "NSE: ICICIGI · BSE: 540716",
+ "website": "https://www.icicilombard.com",
+ "news_query": "ICICI Lombard General Insurance",
+ "src": {
+  "q2": {
+   "label": "Q2 FY27 results and key ratios (ScanX)",
+   "url": "https://scanx.trade/stock-market-news/companies/icici-lombard-q2fy27-results-net-profit-rises-15-yoy-946-crore/53532289"
+  },
+  "q2b": {
+   "label": "Q2 FY27: combined ratio and investment income (Business Today)",
+   "url": "https://www.businesstoday.in/amp/markets/stocks/story/icici-lombard-shares-outperform-rating-maintained-after-q2-results-check-stock-reaction-561776-2026-10-15"
+  },
+  "fy": {
+   "label": "FY26 press release (ICICI Lombard, official)",
+   "url": "https://www.icicilombard.com/docs/default-source/financial-information/12a-icici-lombard-press-release-q4-fy2026.pdf"
+  },
+  "fyb": {
+   "label": "FY26 results (FinTech BizNews)",
+   "url": "https://fintechbiznews.com/finserv-insurance/icici-lombards-gdpi-up-7-at-rs287-bn-in-fy2026"
+  },
+  "call": {
+   "label": "April 2026 earnings call: leadership (NSE filing)",
+   "url": "https://nsearchives.nseindia.com/corporate/ICICIGI_20042026170101_SE_Intimation_Earnings_Call_Transcript.pdf"
+  },
+  "hr": {
+   "label": "Branches and employees, Mar 2026 (ICICI Lombard, official)",
+   "url": "https://www.icicilombard.com/docs/default-source/financial-information/12a-icici-lombard-press-release-q4-fy2026.pdf"
+  },
+  "wiki": {
+   "label": "Wikipedia (with citations)",
+   "url": "https://en.wikipedia.org/wiki/ICICI_Lombard"
+  }
+ },
+ "tiles": [
+  {
+   "v": 28712,
+   "fmt": "cr",
+   "label": "Direct premium FY26",
+   "sub": "Year to Mar 2026 · +7.0%",
+   "term": "GDPI"
+  },
+  {
+   "v": 2772,
+   "fmt": "cr",
+   "label": "Net profit FY26",
+   "sub": "Year to Mar 2026 · +10.5%",
+   "term": "Net profit"
+  },
+  {
+   "v": 946,
+   "fmt": "cr",
+   "label": "Net profit Q2 FY27",
+   "sub": "Jul–Sep 2026 · +15.5%",
+   "term": "Net profit"
+  }
+ ],
+ "kpis": [
+  {
+   "v": "₹946 cr",
+   "k": "Net profit Q2 FY27",
+   "s": "+15.5%"
+  },
+  {
+   "v": "107.0%",
+   "k": "Combined ratio",
+   "s": "Q2 FY27 (105.1% a year ago)"
+  },
+  {
+   "v": "2.67x",
+   "k": "Solvency ratio",
+   "s": "Mar 2026 (minimum 1.5x)"
+  },
+  {
+   "v": "₹13.50",
+   "k": "Dividend FY26",
+   "s": "per share, total"
+  }
+ ],
+ "brief": [
+  {
+   "t": "ICICI Lombard began in 2001 and is part of the ICICI Bank group. It insures vehicles, health, travel, homes and businesses, not lives.",
+   "s": [
+    "wiki"
+   ]
+  },
+  {
+   "t": "Sanjeev Mantri is MD & CEO and Gopal Balachandran is CFO.",
+   "s": [
+    "call",
+    "wiki"
+   ]
+  },
+  {
+   "t": "Q2 FY27 profit rose 15.5% to ₹946 crore, helped by investment income.",
+   "s": [
+    "q2",
+    "q2b"
+   ]
+  },
+  {
+   "t": "Its combined ratio was 107%, so claims and expenses were higher than premium in the quarter.",
+   "s": [
+    "q2",
+    "q2b"
+   ]
+  },
+  {
+   "t": "FY26 direct premium grew 7% to ₹28,712 crore, and profit 10.5% to ₹2,772 crore.",
+   "s": [
+    "fy",
+    "fyb"
+   ]
+  }
+ ],
+ "timeline": [
+  {
+   "y": "2001",
+   "t": "The company starts business.",
+   "s": [
+    "wiki"
+   ]
+  },
+  {
+   "y": "Mar 2026",
+   "t": "FY26 profit reaches ₹2,772 crore.",
+   "s": [
+    "fy",
+    "fyb"
+   ]
+  },
+  {
+   "y": "Apr 2026",
+   "t": "Declares a final dividend of ₹7 per share.",
+   "s": [
+    "fyb"
+   ]
+  },
+  {
+   "y": "Oct 2026",
+   "t": "Q2 FY27 profit rises 15.5%.",
+   "s": [
+    "q2",
+    "q2b"
+   ]
+  }
+ ],
+ "model": {
+  "how": "Customers pay premium for cover. The company pays claims and expenses and invests the money it holds. If claims and expenses are higher than premium, it can still make a profit from investment income.",
+  "flow": [
+   "Sells through agents, dealers, banks and app",
+   "Collects premium and checks risk",
+   "Pays claims and shares big risks with reinsurers",
+   "Earns investment income on money it holds"
+  ],
+  "facts": [
+   {
+    "k": "Combined ratio FY26",
+    "v": "103.4%",
+    "term": "Combined ratio",
+    "s": [
+     "fy",
+     "fyb"
+    ]
+   },
+   {
+    "k": "Solvency ratio Mar 2026",
+    "v": "2.67x",
+    "term": "Solvency ratio",
+    "s": [
+     "fy"
+    ]
+   }
+  ]
+ },
+ "industry": {
+  "regulator": "Insurance Regulatory and Development Authority of India (IRDAI)",
+  "points": [
+   "GST on individual life and health policies was removed from 22 September 2025, making them cheaper to buy.",
+   "India still has low insurance cover, so there is long-term room to grow.",
+   "Motor insurance is very competitive, while retail health insurance is growing fast."
+  ],
+  "s": [
+   "fy",
+   "q2"
+  ]
+ },
+ "people": [
+  {
+   "ini": "SM",
+   "name": "Sanjeev Mantri",
+   "role": "MD & CEO",
+   "since": "",
+   "note": "Leads the company; earlier headed its retail business.",
+   "s": [
+    "call",
+    "wiki"
+   ]
+  },
+  {
+   "ini": "GB",
+   "name": "Gopal Balachandran",
+   "role": "Chief Financial Officer",
+   "since": "",
+   "note": "Heads finance.",
+   "s": [
+    "call"
+   ]
+  },
+  {
+   "ini": "GN",
+   "name": "Girish Nayak",
+   "role": "Chief, Enterprise AI & Technology",
+   "since": "",
+   "note": "Leads digital and AI work.",
+   "s": [
+    "call"
+   ]
+  }
+ ],
+ "people_changes": [],
+ "numbers": {
+  "fy": "FY 2025-26 (year to 31 Mar 2026)",
+  "rows": [
+   {
+    "k": "Direct premium (GDPI) FY26",
+    "v": "₹28,712 cr (+7.0%)",
+    "term": "GDPI",
+    "s": [
+     "fy",
+     "fyb"
+    ]
+   },
+   {
+    "k": "Net profit FY26",
+    "v": "₹2,772 cr (+10.5%)",
+    "term": "Net profit",
+    "s": [
+     "fy",
+     "fyb"
+    ]
+   },
+   {
+    "k": "Combined ratio FY26",
+    "v": "103.4%",
+    "term": "Combined ratio",
+    "s": [
+     "fy",
+     "fyb"
+    ]
+   },
+   {
+    "k": "Net profit Q2 FY27",
+    "v": "₹946 cr (+15.5%)",
+    "term": "Net profit",
+    "s": [
+     "q2",
+     "q2b"
+    ]
+   },
+   {
+    "k": "Combined ratio Q2 FY27",
+    "v": "107.0%",
+    "term": "Combined ratio",
+    "s": [
+     "q2"
+    ]
+   }
+  ],
+  "latest": {
+   "label": "Latest quarter: Q2 FY27 (Jul–Sep 2026)",
+   "points": [
+    {
+     "t": "Profit rose 15.5% to ₹946 crore from ₹820 crore.",
+     "s": [
+      "q2",
+      "q2b"
+     ],
+     "term": "Net profit"
+    },
+    {
+     "t": "Combined ratio rose to 107.0% from 105.1%.",
+     "s": [
+      "q2"
+     ],
+     "term": "Combined ratio"
+    },
+    {
+     "t": "The board declared an interim dividend of ₹7 per share.",
+     "s": [
+      "q2"
+     ],
+     "term": "Dividend"
+    }
+   ]
+  },
+  "say": "ICICI Lombard's profit rose 15.5% last quarter, though its combined ratio of 107% shows that insurance itself is still under pressure."
+ },
+ "rivals": {
+  "metric": "Main competitors",
+  "names": [
+   "New India Assurance",
+   "Bajaj General Insurance",
+   "HDFC ERGO",
+   "Tata AIG",
+   "Digit Insurance"
+  ],
+  "note": "Star Health and other health insurers also compete in health cover."
+ },
+ "network": {
+  "rows": [
+   {
+    "k": "Branches (Mar 2026)",
+    "v": "341"
+   },
+   {
+    "k": "Employees (Mar 2026)",
+    "v": "15,008"
+   },
+   {
+    "k": "Head office",
+    "v": "Mumbai"
+   }
+  ],
+  "local": "Roles in Punjab include motor claims, agency sales, bank and car-dealer tie-ups, and health insurance sales.",
+  "s": [
+   "fy"
+  ]
+ },
+ "employer": {
+  "rows": [
+   {
+    "k": "Employees (Mar 2026)",
+    "v": "15,008"
+   },
+   {
+    "k": "Branches (Mar 2026)",
+    "v": "341"
+   }
+  ],
+  "note": "From the company's FY26 press release."
+ },
+ "csr": {
+  "t": "We have not yet confirmed this company's CSR projects with two trusted sources, so we have left them out. Read the CSR section of its latest annual report before your interview.",
+  "s": []
+ },
+ "swot": {
+  "s": [
+   {
+    "t": "Strong ICICI brand and healthy solvency of 2.67x",
+    "s": [
+     "fy"
+    ]
+   },
+   {
+    "t": "Profit growth in FY26 and Q2 FY27",
+    "s": [
+     "fy",
+     "q2"
+    ]
+   }
+  ],
+  "w": [
+   {
+    "t": "Combined ratio above 100%",
+    "s": [
+     "fy",
+     "q2"
+    ]
+   },
+   {
+    "t": "FY26 premium growth was slower than the industry",
+    "s": [
+     "fy"
+    ]
+   }
+  ],
+  "o": [
+   {
+    "t": "Retail health demand after GST removal",
+    "s": [
+     "q2",
+     "fy"
+    ]
+   },
+   {
+    "t": "Low insurance cover in India",
+    "s": [
+     "wiki"
+    ]
+   }
+  ],
+  "t": [
+   {
+    "t": "Price war in motor insurance",
+    "s": [
+     "fy"
+    ]
+   },
+   {
+    "t": "Natural disasters and hospital inflation",
+    "s": [
+     "q2"
+    ]
+   }
+  ]
+ },
+ "bcg": null,
+ "bcg_note": "A BCG matrix needs share and growth for each line from one official source, so we don't plot one. In interviews, compare motor, health, fire and crop insurance.",
+ "frameworks": {
+  "porter": [
+   {
+    "k": "Rivalry",
+    "v": "High. Many private and public insurers fight on price, especially in motor."
+   },
+   {
+    "k": "New entrants",
+    "v": "Medium. Licences and capital are needed, but digital insurers have entered."
+   },
+   {
+    "k": "Substitutes",
+    "v": "Low to medium. Savings, employer cover and government schemes."
+   },
+   {
+    "k": "Buyer power",
+    "v": "High. Customers compare prices online and switch at renewal."
+   },
+   {
+    "k": "Supplier power",
+    "v": "Medium. Hospitals, garages and reinsurers affect cost."
+   }
+  ],
+  "pestle": [
+   {
+    "k": "Political",
+    "v": "Government target of wider insurance cover and crop insurance schemes."
+   },
+   {
+    "k": "Economic",
+    "v": "Vehicle sales and rising hospital costs."
+   },
+   {
+    "k": "Social",
+    "v": "More health awareness after COVID."
+   },
+   {
+    "k": "Technological",
+    "v": "App-based claims, telematics and AI checks."
+   },
+   {
+    "k": "Legal",
+    "v": "IRDAI rules and compulsory third-party motor cover."
+   },
+   {
+    "k": "Environmental",
+    "v": "Floods and storms increase claims."
+   }
+  ],
+  "fourp": [
+   {
+    "k": "Product",
+    "v": "Motor, health, travel, home, fire, marine and cyber cover."
+   },
+   {
+    "k": "Price",
+    "v": "Based on risk; no-claim bonus for safe customers."
+   },
+   {
+    "k": "Place",
+    "v": "Agents, car dealers, banks, brokers, website and app."
+   },
+   {
+    "k": "Promotion",
+    "v": "Digital ads, app features and claim-service stories."
+   }
+  ],
+  "ansoff": [
+   {
+    "k": "Market penetration",
+    "v": "Better renewal of current customers."
+   },
+   {
+    "k": "Market development",
+    "v": "Small towns and small businesses."
+   },
+   {
+    "k": "Product development",
+    "v": "Add-ons, wellness and cyber covers."
+   },
+   {
+    "k": "Diversification",
+    "v": "New risk services for companies."
+   }
+  ],
+  "note": "Framework views are analysis built from the verified facts on this page, not company statements."
+ },
+ "glossary": {
+  "Revenue": "Total money earned from the business in a period, before costs.",
+  "Net profit": "What is left after all costs and taxes. The company's final earnings.",
+  "Consolidated": "Figures for the company together with its subsidiaries. 'Standalone' means the parent company alone.",
+  "EBITDA margin": "Operating profit before interest, tax and depreciation, as a % of sales. Shows how efficiently the core business runs.",
+  "Market share": "A company's sales as a % of the total sales of its industry.",
+  "Dividend": "Part of the profit paid to shareholders, per share.",
+  "Exceptional items": "One-time gains or costs, like selling a business. Remove them to see how the normal business is doing.",
+  "Attrition": "The % of employees who leave in a year. Also called employee turnover.",
+  "Volume growth": "Growth in the number of units sold, not just higher prices. The best sign of real demand.",
+  "Input costs": "What the company pays for raw materials, packing and fuel. When these rise faster than prices, margins fall.",
+  "Demerger": "Separating one business into a new, independent company.",
+  "BRSR": "Business Responsibility and Sustainability Report: an official yearly report on people, environment and governance that big listed companies must publish.",
+  "IRDAI": "Insurance Regulatory and Development Authority of India: the regulator of all insurance companies.",
+  "Premium": "The money a customer pays to buy an insurance policy.",
+  "Solvency ratio": "Available capital compared with the capital the regulator requires. IRDAI's minimum is 150% (1.5 times).",
+  "Claim settlement ratio": "The % of claims an insurer pays out of those it receives. Higher means more claims paid.",
+  "Bima Sugam": "An IRDAI online marketplace planned to let customers buy, compare and service insurance in one place.",
+  "GDPI": "Gross Direct Premium Income: premium an insurer collects directly from customers.",
+  "Combined ratio": "Claims plus expenses as a % of premium. Above 100% means the insurance business alone loses money and depends on investment income.",
+  "Incurred claim ratio": "Claims as a % of premium earned.",
+  "General insurance": "Insurance for things other than life: vehicles, health, travel, home and business.",
+  "Reinsurance": "Insurance bought by an insurer to share its own big risks.",
+  "Underwriting": "Deciding whether to accept a risk and what premium to charge.",
+  "1/n basis": "A rule that spreads premium of long-term policies over their full period, so new figures are not directly comparable with old ones."
+ },
+ "roles": {
+  "Finance": {
+   "measured": [
+    "Report accuracy",
+    "Expense control",
+    "Investment income tracking"
+   ],
+   "skills": [
+    "Excel",
+    "Combined ratio",
+    "IRDAI basics"
+   ],
+   "tip": "Know combined ratio and explain why an insurer can be profitable even when it is above 100%.",
+   "kv": [
+    {
+     "k": "Net profit Q2 FY27",
+     "v": "₹946 cr",
+     "term": "Net profit"
+    },
+    {
+     "k": "Combined ratio",
+     "v": "107.0%",
+     "term": "Combined ratio"
+    },
+    {
+     "k": "Solvency ratio",
+     "v": "2.67x",
+     "term": "Solvency ratio"
+    },
+    {
+     "k": "Dividend FY26",
+     "v": "₹13.50",
+     "term": "Dividend"
+    }
+   ]
+  },
+  "Marketing": {
+   "measured": [
+    "New policies",
+    "Renewals",
+    "App users"
+   ],
+   "skills": [
+    "Digital marketing",
+    "Segmentation",
+    "Simple writing"
+   ],
+   "tip": "Show how you would explain health insurance to a first-time buyer.",
+   "kv": [
+    {
+     "k": "Net profit Q2 FY27",
+     "v": "₹946 cr",
+     "term": "Net profit"
+    },
+    {
+     "k": "Combined ratio",
+     "v": "107.0%",
+     "term": "Combined ratio"
+    },
+    {
+     "k": "Solvency ratio",
+     "v": "2.67x",
+     "term": "Solvency ratio"
+    },
+    {
+     "k": "Dividend FY26",
+     "v": "₹13.50",
+     "term": "Dividend"
+    }
+   ]
+  },
+  "HR": {
+   "measured": [
+    "Time to hire",
+    "Attrition",
+    "Training"
+   ],
+   "skills": [
+    "Recruitment",
+    "Learning design",
+    "HR analytics"
+   ],
+   "tip": "Talk about training people for honest selling and caring claim service.",
+   "kv": [
+    {
+     "k": "Net profit Q2 FY27",
+     "v": "₹946 cr",
+     "term": "Net profit"
+    },
+    {
+     "k": "Leader",
+     "v": "Sanjeev Mantri"
+    },
+    {
+     "k": "HQ",
+     "v": "Mumbai"
+    },
+    {
+     "k": "Sector",
+     "v": "General insurance"
+    }
+   ]
+  },
+  "Sales": {
+   "measured": [
+    "Premium",
+    "Renewal rate",
+    "Active partners"
+   ],
+   "skills": [
+    "Channel sales",
+    "Need-based selling",
+    "Follow-up"
+   ],
+   "tip": "Know how car dealers, banks and agents sell motor and health cover.",
+   "kv": [
+    {
+     "k": "Net profit Q2 FY27",
+     "v": "₹946 cr",
+     "term": "Net profit"
+    },
+    {
+     "k": "Leader",
+     "v": "Sanjeev Mantri"
+    },
+    {
+     "k": "HQ",
+     "v": "Mumbai"
+    },
+    {
+     "k": "Sector",
+     "v": "General insurance"
+    }
+   ]
+  },
+  "Operations": {
+   "measured": [
+    "Claim time",
+    "Fraud caught",
+    "Customer rating"
+   ],
+   "skills": [
+    "Process mapping",
+    "Attention to detail",
+    "Excel"
+   ],
+   "tip": "Walk through a motor claim from accident to payment.",
+   "kv": [
+    {
+     "k": "Net profit Q2 FY27",
+     "v": "₹946 cr",
+     "term": "Net profit"
+    },
+    {
+     "k": "Leader",
+     "v": "Sanjeev Mantri"
+    },
+    {
+     "k": "HQ",
+     "v": "Mumbai"
+    },
+    {
+     "k": "Sector",
+     "v": "General insurance"
+    }
+   ]
+  },
+  "Other": {
+   "measured": [
+    "Depends on the role"
+   ],
+   "skills": [
+    "Business basics",
+    "Communication",
+    "Excel"
+   ],
+   "tip": "Pick a role above to see role-specific preparation.",
+   "kv": [
+    {
+     "k": "Net profit Q2 FY27",
+     "v": "₹946 cr",
+     "term": "Net profit"
+    },
+    {
+     "k": "Leader",
+     "v": "Sanjeev Mantri"
+    },
+    {
+     "k": "HQ",
+     "v": "Mumbai"
+    },
+    {
+     "k": "Sector",
+     "v": "General insurance"
+    }
+   ]
+  }
+ },
+ "interview": {
+  "steps_label": "Commonly reported by students for campus hiring. Not published officially, so confirm with your placement cell.",
+  "steps": [
+   {
+    "t": "Online test",
+    "d": "Aptitude, reasoning and English"
+   },
+   {
+    "t": "Group discussion",
+    "d": "For some roles, such as management trainee"
+   },
+   {
+    "t": "Personal interview",
+    "d": "Role knowledge, the company and HR questions"
+   }
+  ],
+  "questions": {
+   "Finance": [
+    {
+     "q": "How can an insurer with a combined ratio of 107% make a profit?",
+     "a": "It loses about ₹7 on every ₹100 of premium in insurance, but earns more than that by investing the money it holds."
+    },
+    {
+     "q": "Why does a solvency ratio of 2.67x matter?",
+     "a": "It shows the insurer has far more capital than the 1.5x the regulator asks for, so it can pay large claims."
+    }
+   ],
+   "Marketing": [
+    {
+     "q": "How would you explain health insurance to a 22-year-old?",
+     "a": "One hospital stay can finish the family's savings. Buying young means a lower premium and waiting periods get over early."
+    },
+    {
+     "q": "How can you increase motor policy renewals?",
+     "a": "Remind early, show the no-claim bonus, make renewal one-tap and share a real quick-claim story."
+    }
+   ],
+   "HR": [
+    {
+     "q": "How would you reduce early attrition of insurance advisors?",
+     "a": "Better selection, a mentor for the first 90 days, early small wins and quick commission payouts."
+    }
+   ],
+   "Sales": [
+    {
+     "q": "Sell me a policy.",
+     "a": "Ask about family, loans and income first, show the risk in simple numbers, suggest a suitable cover and explain what is not covered."
+    }
+   ],
+   "Operations": [
+    {
+     "q": "How can an insurer settle claims faster?",
+     "a": "Digital documents, clear checklists, early checks for simple claims and regular updates to the family."
+    }
+   ],
+   "Other": [
+    {
+     "q": "Why do many Indians avoid insurance?",
+     "a": "They find it complex, see it as a cost and fear claim rejection. Simple words, honest selling and quick claims build trust."
+    }
+   ],
+   "common": [
+    {
+     "q": "Who leads ICICI Lombard?",
+     "a": "Sanjeev Mantri is MD & CEO; Gopal Balachandran is Chief Financial Officer; Girish Nayak is Chief, Enterprise AI & Technology."
+    },
+    {
+     "q": "What recent news caught your attention?",
+     "a": "For example: Profit rose 15.5% to ₹946 crore from ₹820 crore."
+    },
+    {
+     "q": "Why ICICI Lombard?",
+     "a": "Use the 'Why us?' draft and add your own reason."
+    }
+   ]
+  },
+  "why_us": "ICICI Lombard helps people on their worst days: an accident, an illness or a flood. It has a strong brand, good capital and is investing in AI for faster claims. I want to learn how risk and customer trust work together, and contribute to [your role].",
+  "ask": [
+   "How is AI changing claims and underwriting work here?",
+   "Which channel do you see growing fastest: agents, banks or online?",
+   "What does success look like for a new joiner in the first six months?"
+  ],
+  "gd": [
+   {
+    "t": "Should insurance commissions be capped?",
+    "for": "Lower costs for customers and less mis-selling of high-commission products.",
+    "against": "Insurance is 'sold, not bought'; lower pay may reduce advisors and slow the spread of cover."
+   },
+   {
+    "t": "Should banks sell insurance to their customers?",
+    "for": "Banks have trust and reach, so more people get insured quickly.",
+    "against": "Risk of mis-selling and pushing products along with loans."
+   }
+  ],
+  "avoid": [
+   "Don't mix it up with ICICI Life Insurance; this company sells general insurance.",
+   "Don't say 107% combined ratio means the company made a loss; it still had a profit.",
+   "Don't name Bhargav Dasgupta as CEO; Sanjeev Mantri leads now."
+  ],
+  "night": [
+   "MD & CEO: Sanjeev Mantri",
+   "HQ: Mumbai · NSE: ICICIGI",
+   "Net profit Q2 FY27: ₹946 cr (+15.5%)",
+   "Combined ratio: 107.0% (Q2 FY27 (105.1% a year ago))",
+   "Solvency ratio: 2.67x (Mar 2026 (minimum 1.5x))",
+   "Rivals: New India Assurance, Bajaj General Insurance, HDFC ERGO, Tata AIG",
+   "Read 2 headlines from the live news",
+   "Practise 'Why us?' in under 60 seconds",
+   "Keep 2 questions ready to ask them",
+   "Know your role's 3 key terms"
+  ]
+ },
+ "quiz": [
+  {
+   "q": "What does ICICI Lombard sell?",
+   "o": [
+    "Life insurance",
+    "General insurance",
+    "Home loans"
+   ],
+   "a": 1
+  },
+  {
+   "q": "Who is MD & CEO?",
+   "o": [
+    "Bhargav Dasgupta",
+    "Sandeep Bakhshi",
+    "Sanjeev Mantri"
+   ],
+   "a": 2
+  },
+  {
+   "q": "A combined ratio above 100% means:",
+   "o": [
+    "Claims and expenses are more than premium",
+    "The company is closed",
+    "Premium is tax-free"
+   ],
+   "a": 0
+  },
+  {
+   "q": "Q2 FY27 profit was about:",
+   "o": [
+    "₹96 crore",
+    "₹946 crore",
+    "₹9,460 crore"
+   ],
+   "a": 1
+  },
+  {
+   "q": "Who regulates insurers in India?",
+   "o": [
+    "TRAI",
+    "SEBI only",
+    "IRDAI"
+   ],
+   "a": 2
+  }
+ ],
+ "checked": "25 Dec 2026"
+}

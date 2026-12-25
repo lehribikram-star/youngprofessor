@@ -1,0 +1,897 @@
+{
+ "id": "jio",
+ "name": "Jio Platforms",
+ "short": "JO",
+ "color": "#0A2885",
+ "line": "Reliance's digital company: Jio mobile, JioFiber, AirFiber, apps and cloud, listed in October 2026",
+ "sector": "Telecom",
+ "hq": "Mumbai, Maharashtra",
+ "listed": "NSE: JPL · BSE: 545004",
+ "website": "https://www.jio.com",
+ "news_query": "Jio Platforms",
+ "src": {
+  "q2": {
+   "label": "Q2 FY27: first results after listing (Devdiscourse)",
+   "url": "https://www.devdiscourse.com/article/business/3999664-jio-platforms-reports-137-rise-in-q2-fy27-profit-to-rs-8387-crore-in-first-results-after-listing"
+  },
+  "q2b": {
+   "label": "Q2 FY27 results (PSU Connect)",
+   "url": "https://www.psuconnect.in/financial/jio-platforms-q2-revenue-47485-cr-11-3-pat-8-387-cr"
+  },
+  "q2c": {
+   "label": "Q2 FY27 results analysis (Finology)",
+   "url": "https://ticker.finology.in/discover/market-update/jio-platforms-q2-fy27-results-analysis"
+  },
+  "fy": {
+   "label": "FY26 results (Inc42)",
+   "url": "https://inc42.com/buzz/jio-platform-q4-net-profit-increases-13-to-%E2%82%B97935-cr/"
+  },
+  "fyb": {
+   "label": "RIL Q4 and FY26 media release (Reliance, official)",
+   "url": "https://www.ril.com/sites/default/files/2026-04/24042026_Media_Release_RIL_Q4_FY2025-26_Financial_and_Operational_Performance.pdf"
+  },
+  "ipo": {
+   "label": "Listing day: shares open 21% higher (Groww)",
+   "url": "https://groww.in/blog/jio-platforms-shares-list-at-21-36-premium-on-nse-bse"
+  },
+  "ipo2": {
+   "label": "Jio Platforms soars on debut (Business Standard)",
+   "url": "https://www.business-standard.com/s/2gA9G4l"
+  },
+  "ipo3": {
+   "label": "IPO key facts (BestMediaInfo)",
+   "url": "https://bestmediainfo.com/mediainfo/mediainfo-digital/jio-platforms-share-price-ipo-listing-12903350"
+  },
+  "lead": {
+   "label": "Akash Ambani steps into the spotlight (Kuwait Times / AFP)",
+   "url": "https://kuwaittimes.com/article/52568/business/ambanis-heir-akash-steps-into-the-spotlight/"
+  },
+  "csr": {
+   "label": "Top CSR spenders, Reliance and Jio (India CSR)",
+   "url": "https://indiacsr.in/csr-spending-top-companies-invest-eliance-industries-ranks-first/"
+  },
+  "wiki": {
+   "label": "Wikipedia (with citations)",
+   "url": "https://en.wikipedia.org/wiki/Jio"
+  }
+ },
+ "tiles": [
+  {
+   "v": 172000,
+   "fmt": "cr",
+   "label": "Gross revenue FY26",
+   "sub": "about ₹1.72 lakh cr · +14.7%",
+   "term": "Gross revenue"
+  },
+  {
+   "v": 30053,
+   "fmt": "cr",
+   "label": "Net profit FY26",
+   "sub": "Year to Mar 2026 · +15%",
+   "term": "Net profit"
+  },
+  {
+   "v": 8387,
+   "fmt": "cr",
+   "label": "Net profit Q2 FY27",
+   "sub": "Jul–Sep 2026 · +13.7%",
+   "term": "Net profit"
+  }
+ ],
+ "kpis": [
+  {
+   "v": "₹40,475 cr",
+   "k": "Revenue Q2 FY27",
+   "s": "without GST · +11.4%"
+  },
+  {
+   "v": "₹8,387 cr",
+   "k": "Net profit Q2 FY27",
+   "s": "+13.7%"
+  },
+  {
+   "v": "₹218.8",
+   "k": "ARPU",
+   "s": "Q2 FY27 (₹211.4 a year ago)"
+  },
+  {
+   "v": "30 crore+",
+   "k": "5G users",
+   "s": "Sep 2026"
+  }
+ ],
+ "brief": [
+  {
+   "t": "Jio opened to the public in September 2016 and changed India's data market with very low prices.",
+   "s": [
+    "wiki"
+   ]
+  },
+  {
+   "t": "Jio Platforms listed on NSE and BSE on 28 October 2026 after a ₹30,213 crore IPO, reported as India's largest. Reliance remains the parent.",
+   "s": [
+    "ipo",
+    "ipo3"
+   ]
+  },
+  {
+   "t": "Akash Ambani is Managing Director; Mukesh Ambani chairs the board.",
+   "s": [
+    "ipo2",
+    "lead"
+   ]
+  },
+  {
+   "t": "Q2 FY27 profit rose 13.7% to ₹8,387 crore on revenue of ₹40,475 crore.",
+   "s": [
+    "q2",
+    "q2b"
+   ]
+  },
+  {
+   "t": "It has crossed 30 crore 5G users and 3 crore home broadband customers.",
+   "s": [
+    "q2b"
+   ]
+  }
+ ],
+ "timeline": [
+  {
+   "y": "Sep 2016",
+   "t": "Jio opens to the public.",
+   "s": [
+    "wiki"
+   ]
+  },
+  {
+   "y": "2022",
+   "t": "Akash Ambani becomes chairman of the telecom unit, Reliance Jio Infocomm.",
+   "s": [
+    "lead"
+   ]
+  },
+  {
+   "y": "Jun 2026",
+   "t": "Files draft papers for its IPO.",
+   "s": [
+    "ipo3"
+   ]
+  },
+  {
+   "y": "Oct 2026",
+   "t": "Lists at ₹1,358 against an issue price of ₹1,119.",
+   "s": [
+    "ipo",
+    "ipo3"
+   ]
+  },
+  {
+   "y": "Oct 2026",
+   "t": "Reports its first results as a listed company.",
+   "s": [
+    "q2"
+   ]
+  }
+ ],
+ "model": {
+  "how": "Jio earns from mobile recharges, home broadband and business services on its 4G and 5G network. Its huge user base keeps cost per user low. Apps, cloud and AI services add new income.",
+  "flow": [
+   "Builds 4G, 5G and fibre networks",
+   "Adds mobile and home customers",
+   "Earns recharges, broadband and business fees",
+   "Adds apps, cloud and AI services"
+  ],
+  "facts": [
+   {
+    "k": "EBITDA margin Q2 FY27",
+    "v": "54.1%",
+    "term": "EBITDA margin",
+    "s": [
+     "q2b",
+     "q2c"
+    ]
+   },
+   {
+    "k": "Digital services growth Q2 FY27",
+    "v": "+16%",
+    "s": [
+     "q2"
+    ]
+   }
+  ]
+ },
+ "industry": {
+  "regulator": "Telecom Regulatory Authority of India (TRAI) and the Department of Telecommunications (DoT)",
+  "points": [
+   "ARPU decides profit: networks cost almost the same whether users pay little or more.",
+   "Growth is moving from mobile connections to home broadband, 5G and business services.",
+   "Home broadband through 5G (AirFiber) is a key growth area for Jio."
+  ],
+  "s": [
+   "q2b",
+   "q2c"
+  ]
+ },
+ "people": [
+  {
+   "ini": "AA",
+   "name": "Akash Ambani",
+   "role": "Managing Director",
+   "since": "",
+   "note": "Also chairman of Reliance Jio Infocomm, the telecom unit.",
+   "s": [
+    "ipo2",
+    "lead"
+   ]
+  },
+  {
+   "ini": "MA",
+   "name": "Mukesh Ambani",
+   "role": "Chairman",
+   "since": "",
+   "note": "Chairman and MD of Reliance Industries.",
+   "s": [
+    "lead"
+   ]
+  },
+  {
+   "ini": "IA",
+   "name": "Isha Ambani",
+   "role": "Non-Executive Director",
+   "since": "",
+   "note": "Also leads Reliance Retail.",
+   "s": [
+    "ipo2"
+   ]
+  }
+ ],
+ "people_changes": [],
+ "numbers": {
+  "fy": "FY 2025-26 (year to 31 Mar 2026, consolidated)",
+  "rows": [
+   {
+    "k": "Gross revenue FY26",
+    "v": "~₹1.72 lakh cr (+14.7%)",
+    "term": "Gross revenue",
+    "s": [
+     "fy"
+    ]
+   },
+   {
+    "k": "Net profit FY26",
+    "v": "₹30,053 cr (+15%)",
+    "term": "Net profit",
+    "s": [
+     "fy"
+    ]
+   },
+   {
+    "k": "Revenue Q2 FY27",
+    "v": "₹40,475 cr (+11.4%)",
+    "term": "Revenue",
+    "s": [
+     "q2b",
+     "q2c"
+    ]
+   },
+   {
+    "k": "Net profit Q2 FY27",
+    "v": "₹8,387 cr (+13.7%)",
+    "term": "Net profit",
+    "s": [
+     "q2",
+     "q2b"
+    ]
+   },
+   {
+    "k": "EBITDA Q2 FY27",
+    "v": "₹21,879 cr (+16.6%)",
+    "term": "EBITDA margin",
+    "s": [
+     "q2b",
+     "q2c"
+    ]
+   }
+  ],
+  "latest": {
+   "label": "Latest quarter: Q2 FY27 (Jul–Sep 2026, consolidated)",
+   "points": [
+    {
+     "t": "Profit rose 13.7% to ₹8,387 crore in its first results after listing.",
+     "s": [
+      "q2",
+      "q2b"
+     ],
+     "term": "Net profit"
+    },
+    {
+     "t": "ARPU improved to ₹218.8 from ₹211.4.",
+     "s": [
+      "q2c"
+     ],
+     "term": "ARPU"
+    },
+    {
+     "t": "5G users crossed 30 crore and home broadband 3 crore.",
+     "s": [
+      "q2b"
+     ],
+     "term": "5G"
+    }
+   ]
+  },
+  "say": "Jio listed in October 2026 after a ₹30,213 crore IPO, and its first results showed profit up 13.7% with over 30 crore 5G users."
+ },
+ "rivals": {
+  "metric": "Main competitors",
+  "names": [
+   "Bharti Airtel",
+   "Vodafone Idea",
+   "BSNL",
+   "Starlink (satellite)",
+   "ACT Fibernet (broadband)"
+  ],
+  "note": "Airtel earns more per user (₹271), while Jio has more users in India."
+ },
+ "network": {
+  "rows": [
+   {
+    "k": "Users (Mar 2026)",
+    "v": "52.4 crore"
+   },
+   {
+    "k": "Listed on",
+    "v": "28 Oct 2026"
+   },
+   {
+    "k": "Head office",
+    "v": "Mumbai"
+   }
+  ],
+  "local": "Jio stores, home broadband teams and enterprise sales offices are present across Punjab and Chandigarh.",
+  "s": [
+   "fyb",
+   "ipo"
+  ]
+ },
+ "employer": null,
+ "csr": {
+  "t": "Social work runs at group level through Reliance Foundation. Reliance Industries and Reliance Jio together spent about ₹1,791 crore on CSR in FY25.",
+  "s": [
+   "csr"
+  ]
+ },
+ "swot": {
+  "s": [
+   {
+    "t": "Over 50 crore users and 30 crore on 5G",
+    "s": [
+     "fyb",
+     "q2b"
+    ]
+   },
+   {
+    "t": "High EBITDA margin of 54.1%",
+    "s": [
+     "q2b",
+     "q2c"
+    ]
+   }
+  ],
+  "w": [
+   {
+    "t": "Earns less per user than Airtel",
+    "s": [
+     "q2c"
+    ]
+   },
+   {
+    "t": "Depends mainly on India",
+    "s": [
+     "wiki"
+    ]
+   }
+  ],
+  "o": [
+   {
+    "t": "Home broadband, cloud and AI",
+    "s": [
+     "q2",
+     "q2b"
+    ]
+   },
+   {
+    "t": "Fresh money from the IPO",
+    "s": [
+     "ipo",
+     "ipo3"
+    ]
+   }
+  ],
+  "t": [
+   {
+    "t": "Airtel's strength in premium users",
+    "s": [
+     "q2c"
+    ]
+   },
+   {
+    "t": "Tariff rules and satellite internet",
+    "s": [
+     "wiki"
+    ]
+   }
+  ]
+ },
+ "bcg": null,
+ "bcg_note": "A BCG matrix needs share and growth for each service from one official source, so we don't plot one. In interviews, compare mobile, home broadband and business services.",
+ "frameworks": {
+  "porter": [
+   {
+    "k": "Rivalry",
+    "v": "High. A few large operators fight on price, speed and content."
+   },
+   {
+    "k": "New entrants",
+    "v": "Low. Spectrum and networks cost thousands of crores."
+   },
+   {
+    "k": "Substitutes",
+    "v": "Medium. Wi-Fi calls and satellite internet."
+   },
+   {
+    "k": "Buyer power",
+    "v": "High. Number portability makes switching easy."
+   },
+   {
+    "k": "Supplier power",
+    "v": "Medium. Few makers of network equipment and phones."
+   }
+  ],
+  "pestle": [
+   {
+    "k": "Political",
+    "v": "Spectrum auctions, licence fees and security rules."
+   },
+   {
+    "k": "Economic",
+    "v": "Tariff hikes raise income but can push users to leave."
+   },
+   {
+    "k": "Social",
+    "v": "Video, UPI and online study keep data use rising."
+   },
+   {
+    "k": "Technological",
+    "v": "5G, home broadband, AI and satellite internet."
+   },
+   {
+    "k": "Legal",
+    "v": "TRAI, data-protection and spam-control rules."
+   },
+   {
+    "k": "Environmental",
+    "v": "Towers need power; solar and battery use is growing."
+   }
+  ],
+  "fourp": [
+   {
+    "k": "Product",
+    "v": "Mobile, home broadband, TV or content, cloud and business services."
+   },
+   {
+    "k": "Price",
+    "v": "Prepaid packs, postpaid plans and bundles."
+   },
+   {
+    "k": "Place",
+    "v": "App, stores, recharge shops and business sales teams."
+   },
+   {
+    "k": "Promotion",
+    "v": "Cricket, content bundles and network-quality claims."
+   }
+  ],
+  "ansoff": [
+   {
+    "k": "Market penetration",
+    "v": "Move users to higher plans."
+   },
+   {
+    "k": "Market development",
+    "v": "Rural India and other countries."
+   },
+   {
+    "k": "Product development",
+    "v": "Home broadband, 5G plans and AI services."
+   },
+   {
+    "k": "Diversification",
+    "v": "Cloud, data centres and payments."
+   }
+  ],
+  "note": "Framework views are analysis built from the verified facts on this page, not company statements."
+ },
+ "glossary": {
+  "Revenue": "Total money earned from the business in a period, before costs.",
+  "Net profit": "What is left after all costs and taxes. The company's final earnings.",
+  "Consolidated": "Figures for the company together with its subsidiaries. 'Standalone' means the parent company alone.",
+  "EBITDA margin": "Operating profit before interest, tax and depreciation, as a % of sales. Shows how efficiently the core business runs.",
+  "Market share": "A company's sales as a % of the total sales of its industry.",
+  "Dividend": "Part of the profit paid to shareholders, per share.",
+  "Exceptional items": "One-time gains or costs, like selling a business. Remove them to see how the normal business is doing.",
+  "Attrition": "The % of employees who leave in a year. Also called employee turnover.",
+  "Volume growth": "Growth in the number of units sold, not just higher prices. The best sign of real demand.",
+  "Input costs": "What the company pays for raw materials, packing and fuel. When these rise faster than prices, margins fall.",
+  "Demerger": "Separating one business into a new, independent company.",
+  "BRSR": "Business Responsibility and Sustainability Report: an official yearly report on people, environment and governance that big listed companies must publish.",
+  "ARPU": "Average Revenue Per User: how much one customer pays the company in a month.",
+  "Churn": "The % of customers who leave for another operator in a month.",
+  "Spectrum": "Radio airwaves bought from the government to run mobile networks.",
+  "5G": "Fifth-generation mobile network with faster speed and quick response.",
+  "FWA": "Fixed Wireless Access: home internet through a 5G signal instead of a cable.",
+  "Postpaid": "Customers who pay a bill at the end of the month. They usually pay more and leave less.",
+  "TRAI": "Telecom Regulatory Authority of India, which makes rules on tariffs, quality and competition.",
+  "Capex": "Capital expenditure: money spent on towers, fibre, spectrum and equipment.",
+  "IPO": "Initial Public Offering: when a company first sells its shares to the public.",
+  "Gross revenue": "Sales value including GST. 'Revenue from operations' leaves GST out."
+ },
+ "roles": {
+  "Finance": {
+   "measured": [
+    "Revenue assurance",
+    "Capex tracking",
+    "Cost per site"
+   ],
+   "skills": [
+    "Excel",
+    "ARPU analysis",
+    "Budgeting"
+   ],
+   "tip": "Know ARPU and capex and explain how a small tariff hike adds a lot of profit.",
+   "kv": [
+    {
+     "k": "Revenue Q2 FY27",
+     "v": "₹40,475 cr",
+     "term": "Revenue"
+    },
+    {
+     "k": "Net profit Q2 FY27",
+     "v": "₹8,387 cr",
+     "term": "Net profit"
+    },
+    {
+     "k": "ARPU",
+     "v": "₹218.8",
+     "term": "ARPU"
+    },
+    {
+     "k": "5G users",
+     "v": "30 crore+",
+     "term": "5G"
+    }
+   ]
+  },
+  "Marketing": {
+   "measured": [
+    "New customers",
+    "Churn",
+    "Share of high-value plans"
+   ],
+   "skills": [
+    "Segmentation",
+    "Digital marketing",
+    "Pricing basics"
+   ],
+   "tip": "Suggest one plan for students and explain who will buy it and why.",
+   "kv": [
+    {
+     "k": "Revenue Q2 FY27",
+     "v": "₹40,475 cr",
+     "term": "Revenue"
+    },
+    {
+     "k": "Net profit Q2 FY27",
+     "v": "₹8,387 cr",
+     "term": "Net profit"
+    },
+    {
+     "k": "ARPU",
+     "v": "₹218.8",
+     "term": "ARPU"
+    },
+    {
+     "k": "5G users",
+     "v": "30 crore+",
+     "term": "5G"
+    }
+   ]
+  },
+  "HR": {
+   "measured": [
+    "Hiring speed",
+    "Digital skills training",
+    "Attrition"
+   ],
+   "skills": [
+    "Talent acquisition",
+    "HR analytics",
+    "Learning design"
+   ],
+   "tip": "Talk about training field and store teams for 5G and home broadband.",
+   "kv": [
+    {
+     "k": "Revenue Q2 FY27",
+     "v": "₹40,475 cr",
+     "term": "Revenue"
+    },
+    {
+     "k": "Leader",
+     "v": "Akash Ambani"
+    },
+    {
+     "k": "HQ",
+     "v": "Mumbai"
+    },
+    {
+     "k": "Sector",
+     "v": "Telecom"
+    }
+   ]
+  },
+  "Sales": {
+   "measured": [
+    "New connections",
+    "Recharge value",
+    "Distributor health"
+   ],
+   "skills": [
+    "Channel management",
+    "Field sales",
+    "Data tracking"
+   ],
+   "tip": "Prepare: 'How will you increase home broadband connections in a colony?'",
+   "kv": [
+    {
+     "k": "Revenue Q2 FY27",
+     "v": "₹40,475 cr",
+     "term": "Revenue"
+    },
+    {
+     "k": "Leader",
+     "v": "Akash Ambani"
+    },
+    {
+     "k": "HQ",
+     "v": "Mumbai"
+    },
+    {
+     "k": "Sector",
+     "v": "Telecom"
+    }
+   ]
+  },
+  "Operations": {
+   "measured": [
+    "Network uptime",
+    "Complaint resolution time",
+    "Installation time"
+   ],
+   "skills": [
+    "Process mapping",
+    "Vendor management",
+    "Excel"
+   ],
+   "tip": "Explain how you would cut the time to install broadband at home.",
+   "kv": [
+    {
+     "k": "Revenue Q2 FY27",
+     "v": "₹40,475 cr",
+     "term": "Revenue"
+    },
+    {
+     "k": "Leader",
+     "v": "Akash Ambani"
+    },
+    {
+     "k": "HQ",
+     "v": "Mumbai"
+    },
+    {
+     "k": "Sector",
+     "v": "Telecom"
+    }
+   ]
+  },
+  "Other": {
+   "measured": [
+    "Depends on the role"
+   ],
+   "skills": [
+    "Business basics",
+    "Communication",
+    "Excel"
+   ],
+   "tip": "Pick a role above to see role-specific preparation.",
+   "kv": [
+    {
+     "k": "Revenue Q2 FY27",
+     "v": "₹40,475 cr",
+     "term": "Revenue"
+    },
+    {
+     "k": "Leader",
+     "v": "Akash Ambani"
+    },
+    {
+     "k": "HQ",
+     "v": "Mumbai"
+    },
+    {
+     "k": "Sector",
+     "v": "Telecom"
+    }
+   ]
+  }
+ },
+ "interview": {
+  "steps_label": "Commonly reported by students for campus hiring. Not published officially, so confirm with your placement cell.",
+  "steps": [
+   {
+    "t": "Online test",
+    "d": "Aptitude, reasoning and English"
+   },
+   {
+    "t": "Group discussion",
+    "d": "For some roles, such as management trainee"
+   },
+   {
+    "t": "Personal interview",
+    "d": "Role knowledge, the company and HR questions"
+   }
+  ],
+  "questions": {
+   "Finance": [
+    {
+     "q": "What is an IPO and why did Jio do one?",
+     "a": "It is the first sale of shares to the public. Jio's IPO issued new shares, so the company itself got the money for growth."
+    },
+    {
+     "q": "Jio's gross revenue and revenue are different. Why?",
+     "a": "Gross revenue includes GST collected from users. Revenue from operations does not, so it shows what the company really earns."
+    }
+   ],
+   "Marketing": [
+    {
+     "q": "Airtel earns ₹271 per user and Jio ₹218.8. How can Jio increase ARPU?",
+     "a": "Move users to 5G and family plans, bundle home broadband and content, and add useful paid services."
+    },
+    {
+     "q": "How would you sell AirFiber in a small town?",
+     "a": "Free demo at a local shop, easy monthly plan, quick installation and a focus on study and TV."
+    }
+   ],
+   "HR": [
+    {
+     "q": "How would you train store teams for home broadband sales?",
+     "a": "Short product videos, role-play, a checklist for house visits and weekly coaching on real calls."
+    }
+   ],
+   "Sales": [
+    {
+     "q": "How would you sell home broadband in a new colony?",
+     "a": "List the societies, meet the RWA, run a weekend demo, offer quick installation and ask happy users for referrals."
+    }
+   ],
+   "Operations": [
+    {
+     "q": "How would you reduce broadband complaints?",
+     "a": "Find the top three causes, fix repeat faults first, track first-time resolution and tell the customer the exact visit time."
+    }
+   ],
+   "Other": [
+    {
+     "q": "What is churn and how do you control it?",
+     "a": "Churn is customers leaving. Find who is likely to leave, fix network or service issues and give a suitable plan before they port out."
+    }
+   ],
+   "common": [
+    {
+     "q": "Who leads Jio?",
+     "a": "Akash Ambani is Managing Director; Mukesh Ambani is Chairman; Isha Ambani is Non-Executive Director."
+    },
+    {
+     "q": "What recent news caught your attention?",
+     "a": "For example: Profit rose 13.7% to ₹8,387 crore in its first results after listing."
+    },
+    {
+     "q": "Why Jio?",
+     "a": "Use the 'Why us?' draft and add your own reason."
+    }
+   ]
+  },
+  "why_us": "Jio brought affordable internet to crores of Indians, and I have seen how it changed study and payments around me. As a newly listed company moving into home broadband, cloud and AI, it is at an exciting point. I want to contribute to [your role].",
+  "ask": [
+   "How has listing on the stock market changed the way teams plan and report?",
+   "Which will grow faster for you in the next three years: mobile, home broadband or business services?",
+   "What does success look like for a new joiner in the first six months?"
+  ],
+  "gd": [
+   {
+    "t": "Are mobile tariffs in India too low?",
+    "for": "Higher tariffs help pay for better networks.",
+    "against": "Low-income users depend on cheap data for study, work and payments."
+   },
+   {
+    "t": "Will satellite internet replace mobile networks?",
+    "for": "It can reach villages and mountains without towers.",
+    "against": "Cost and capacity are limits; it will mostly fill gaps."
+   }
+  ],
+  "avoid": [
+   "Don't say Jio is unlisted; Jio Platforms listed on 28 October 2026.",
+   "Don't confuse it with Jio Financial Services, a separate listed company.",
+   "Don't mix up Jio Platforms (parent) and Reliance Jio Infocomm (telecom unit)."
+  ],
+  "night": [
+   "Managing Director: Akash Ambani",
+   "HQ: Mumbai · NSE: JPL",
+   "Revenue Q2 FY27: ₹40,475 cr (without GST · +11.4%)",
+   "Net profit Q2 FY27: ₹8,387 cr (+13.7%)",
+   "ARPU: ₹218.8 (Q2 FY27 (₹211.4 a year ago))",
+   "Rivals: Bharti Airtel, Vodafone Idea, BSNL, Starlink (satellite)",
+   "Read 2 headlines from the live news",
+   "Practise 'Why us?' in under 60 seconds",
+   "Keep 2 questions ready to ask them",
+   "Know your role's 3 key terms"
+  ]
+ },
+ "quiz": [
+  {
+   "q": "When did Jio Platforms list?",
+   "o": [
+    "5 September 2016",
+    "28 October 2026",
+    "1 April 2025"
+   ],
+   "a": 1
+  },
+  {
+   "q": "Who is Managing Director?",
+   "o": [
+    "Isha Ambani",
+    "Shashwat Sharma",
+    "Akash Ambani"
+   ],
+   "a": 2
+  },
+  {
+   "q": "Its IPO size was about:",
+   "o": [
+    "₹30,213 crore",
+    "₹3,021 crore",
+    "₹3 lakh crore"
+   ],
+   "a": 0
+  },
+  {
+   "q": "ARPU in Q2 FY27 was:",
+   "o": [
+    "₹271",
+    "₹218.8",
+    "₹118"
+   ],
+   "a": 1
+  },
+  {
+   "q": "5G users crossed:",
+   "o": [
+    "3 crore",
+    "130 crore",
+    "30 crore"
+   ],
+   "a": 2
+  }
+ ],
+ "checked": "25 Dec 2026"
+}

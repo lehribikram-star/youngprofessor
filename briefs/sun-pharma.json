@@ -1,0 +1,880 @@
+{
+ "id": "sun-pharma",
+ "name": "Sun Pharma",
+ "short": "SP",
+ "color": "#F58220",
+ "line": "India's largest drug maker, strong in long-term illness, skin medicines and now women's health",
+ "sector": "Pharma",
+ "hq": "Mumbai, Maharashtra",
+ "listed": "NSE: SUNPHARMA · BSE: 524715",
+ "website": "https://sunpharma.com",
+ "news_query": "Sun Pharma",
+ "src": {
+  "q2": {
+   "label": "Q2 FY27 results (Upstox)",
+   "url": "https://upstox.com/news/market-news/earnings/sun-pharmaceutical-q2-fy-27-result-net-profit-declines-36-yo-y-us-formulation-sales-falls-to-455-million/article-202723/"
+  },
+  "q2b": {
+   "label": "Q2 FY27 adjusted profit (Indian Pharma Post)",
+   "url": "https://www.indianpharmapost.com/news/sun-pharma-q2-net-profit-jumps-to-rs-3162-cr-revenue-rises-118-to-rs-16100-cr-22294"
+  },
+  "fy": {
+   "label": "FY26 results (Outlook Business)",
+   "url": "https://www.outlookbusiness.com/corporate/sun-pharma-q4fy26-cons-net-profit-jumps-26-yoy-board-declares-5-dividend"
+  },
+  "fyb": {
+   "label": "FY26 results (Indian Pharma Post)",
+   "url": "https://www.indianpharmapost.com/news/sun-pharma-reports-fy26-revenue-of-rs-58220-crore-net-profit-at-rs-11479-crore-20314"
+  },
+  "fyc": {
+   "label": "Innovative medicines and R&D (Business Today)",
+   "url": "https://www.businesstoday.in/amp/industry/pharma/story/how-sun-pharma-is-expanding-innovative-medicines-business-as-organon-deal-adds-new-therapies-532952-2026-05-22"
+  },
+  "org": {
+   "label": "Sun Pharma completes Organon acquisition (company release, SEC filing)",
+   "url": "https://www.sec.gov/Archives/edgar/data/0001821825/000119312526493929/d269449dex991.htm"
+  },
+  "org2": {
+   "label": "Organon deal closes at $11.75 bn (M&A News)",
+   "url": "https://www.acquisitionsnews.com/deals/sun-pharma-organon"
+  },
+  "hr": {
+   "label": "Wikipedia (with citations)",
+   "url": "https://en.wikipedia.org/wiki/Sun_Pharma"
+  }
+ },
+ "tiles": [
+  {
+   "v": 58220,
+   "fmt": "cr",
+   "label": "Revenue FY26",
+   "sub": "Year to Mar 2026 · +11.9%",
+   "term": "Revenue"
+  },
+  {
+   "v": 11479,
+   "fmt": "cr",
+   "label": "Net profit FY26",
+   "sub": "Year to Mar 2026 · +5%",
+   "term": "Net profit"
+  },
+  {
+   "v": 3162,
+   "fmt": "cr",
+   "label": "Adjusted profit Q2 FY27",
+   "sub": "before one-time items",
+   "term": "Adjusted profit"
+  }
+ ],
+ "kpis": [
+  {
+   "v": "₹16,199 cr",
+   "k": "Revenue Q2 FY27",
+   "s": "+12%"
+  },
+  {
+   "v": "₹1,989 cr",
+   "k": "Net profit Q2 FY27",
+   "s": "−36%, after one-time costs"
+  },
+  {
+   "v": "₹3,162 cr",
+   "k": "Adjusted profit Q2 FY27",
+   "s": "before one-time costs"
+  },
+  {
+   "v": "$11.75 bn",
+   "k": "Organon deal value",
+   "s": "closed 11 Dec 2026"
+  }
+ ],
+ "brief": [
+  {
+   "t": "Dilip Shanghvi started Sun Pharma in 1983. It is India's largest drug maker.",
+   "s": [
+    "hr",
+    "q2b"
+   ]
+  },
+  {
+   "t": "Big news: on 11 December 2026 it completed the $11.75 billion purchase of US-based Organon, known for women's health.",
+   "s": [
+    "org",
+    "org2"
+   ]
+  },
+  {
+   "t": "Kirti Ganorkar is Managing Director and Dilip Shanghvi is Executive Chairman.",
+   "s": [
+    "fyb",
+    "hr"
+   ]
+  },
+  {
+   "t": "Q2 FY27 revenue rose 12% to ₹16,199 crore. Reported profit fell 36% because of one-time costs; adjusted profit was ₹3,162 crore.",
+   "s": [
+    "q2",
+    "q2b"
+   ]
+  },
+  {
+   "t": "Its patented 'innovative medicines' were about 21% of FY26 sales.",
+   "s": [
+    "fyc",
+    "fyb"
+   ]
+  }
+ ],
+ "timeline": [
+  {
+   "y": "1983",
+   "t": "Dilip Shanghvi starts the company.",
+   "s": [
+    "hr"
+   ]
+  },
+  {
+   "y": "1994",
+   "t": "Lists on the stock exchange.",
+   "s": [
+    "hr"
+   ]
+  },
+  {
+   "y": "2014",
+   "t": "Announces the purchase of Ranbaxy.",
+   "s": [
+    "hr"
+   ]
+  },
+  {
+   "y": "Apr 2026",
+   "t": "Signs the deal to buy Organon.",
+   "s": [
+    "org2"
+   ]
+  },
+  {
+   "y": "Dec 2026",
+   "t": "Completes the Organon purchase.",
+   "s": [
+    "org",
+    "org2"
+   ]
+  }
+ ],
+ "model": {
+  "how": "Sun Pharma sells branded medicines in India through doctors and chemists, generics in the US and other countries, and its own patented medicines, mainly for skin problems. Patented medicines take longer to build but earn better margins.",
+  "flow": [
+   "Develops generics and new medicines",
+   "Makes them in approved factories",
+   "Sells in India, the US and other markets",
+   "Puts part of the profit back into research"
+  ],
+  "facts": [
+   {
+    "k": "R&D spend FY26",
+    "v": "₹3,554 cr",
+    "term": "R&D",
+    "s": [
+     "fyc"
+    ]
+   },
+   {
+    "k": "EBITDA margin FY26",
+    "v": "30.3%",
+    "term": "EBITDA margin",
+    "s": [
+     "fy",
+     "fyb"
+    ]
+   }
+  ]
+ },
+ "industry": {
+  "regulator": "CDSCO (drug approvals and quality), NPPA (medicine prices), and the USFDA for US sales",
+  "points": [
+   "The US is a big market, but prices of old generics fall every year and factories face USFDA inspections.",
+   "India growth comes from long-term illness medicines and more doctor coverage.",
+   "Sun's US sales fell in Q2 FY27, while India sales grew strongly."
+  ],
+  "s": [
+   "q2",
+   "q2b"
+  ]
+ },
+ "people": [
+  {
+   "ini": "KG",
+   "name": "Kirti Ganorkar",
+   "role": "Managing Director",
+   "since": "",
+   "note": "Long-time Sun leader who earlier ran the India business.",
+   "s": [
+    "fyb"
+   ]
+  },
+  {
+   "ini": "DS",
+   "name": "Dilip Shanghvi",
+   "role": "Founder & Executive Chairman",
+   "since": "",
+   "note": "Started the company in 1983.",
+   "s": [
+    "hr"
+   ]
+  }
+ ],
+ "people_changes": [],
+ "numbers": {
+  "fy": "FY 2025-26 (year to 31 Mar 2026, consolidated)",
+  "rows": [
+   {
+    "k": "Revenue FY26",
+    "v": "₹58,220 cr (+11.9%)",
+    "term": "Revenue",
+    "s": [
+     "fyb",
+     "fyc"
+    ]
+   },
+   {
+    "k": "Net profit FY26",
+    "v": "₹11,479 cr (+5%)",
+    "term": "Net profit",
+    "s": [
+     "fy",
+     "fyb"
+    ]
+   },
+   {
+    "k": "Dividend FY26",
+    "v": "₹16 per share",
+    "term": "Dividend",
+    "s": [
+     "fy"
+    ]
+   },
+   {
+    "k": "Revenue Q2 FY27",
+    "v": "₹16,199 cr (+12%)",
+    "term": "Revenue",
+    "s": [
+     "q2"
+    ]
+   },
+   {
+    "k": "Net profit Q2 FY27 (reported)",
+    "v": "₹1,989 cr (−36%)",
+    "term": "Net profit",
+    "s": [
+     "q2",
+     "q2b"
+    ]
+   }
+  ],
+  "latest": {
+   "label": "Latest quarter: Q2 FY27 (Jul–Sep 2026, consolidated)",
+   "points": [
+    {
+     "t": "Reported profit fell 36% to ₹1,989 crore because of one-time costs.",
+     "s": [
+      "q2",
+      "q2b"
+     ],
+     "term": "Exceptional items"
+    },
+    {
+     "t": "Adjusted profit was ₹3,162 crore.",
+     "s": [
+      "q2b"
+     ],
+     "term": "Adjusted profit"
+    },
+    {
+     "t": "Revenue rose 12% to ₹16,199 crore.",
+     "s": [
+      "q2"
+     ],
+     "term": "Revenue"
+    }
+   ]
+  },
+  "say": "Sun Pharma has just completed the $11.75 billion purchase of Organon, which makes it one of the top 25 drug companies in the world."
+ },
+ "rivals": {
+  "metric": "Main competitors",
+  "names": [
+   "Cipla",
+   "Dr. Reddy's",
+   "Zydus Lifesciences",
+   "Lupin",
+   "Mankind Pharma"
+  ],
+  "note": "Torrent and Mankind are strong in India; Dr. Reddy's, Lupin and Zydus in the US."
+ },
+ "network": {
+  "rows": [
+   {
+    "k": "Employees (2026)",
+    "v": "47,000+"
+   },
+   {
+    "k": "Countries after Organon",
+    "v": "150"
+   },
+   {
+    "k": "Head office",
+    "v": "Mumbai"
+   }
+  ],
+  "local": "Sun has large field teams in Punjab and North India. Medical representative and area manager roles are common starting points.",
+  "s": [
+   "hr",
+   "org"
+  ]
+ },
+ "employer": {
+  "rows": [
+   {
+    "k": "Employees (2026)",
+    "v": "47,000+"
+   }
+  ],
+  "note": "From Wikipedia, which cites company data; before the Organon purchase."
+ },
+ "csr": {
+  "t": "We have not yet confirmed this company's CSR projects with two trusted sources, so we have left them out. Read the CSR section of its latest annual report before your interview.",
+  "s": []
+ },
+ "swot": {
+  "s": [
+   {
+    "t": "India's largest drug maker with patented medicines",
+    "s": [
+     "q2b",
+     "fyc"
+    ]
+   },
+   {
+    "t": "Healthy 30.3% EBITDA margin in FY26",
+    "s": [
+     "fyb"
+    ]
+   }
+  ],
+  "w": [
+   {
+    "t": "US sales fell in Q2 FY27",
+    "s": [
+     "q2"
+    ]
+   },
+   {
+    "t": "One-time costs cut reported profit",
+    "s": [
+     "q2",
+     "q2b"
+    ]
+   }
+  ],
+  "o": [
+   {
+    "t": "Women's health and biosimilars from Organon",
+    "s": [
+     "org",
+     "fyc"
+    ]
+   },
+   {
+    "t": "Strong growth in India",
+    "s": [
+     "q2b"
+    ]
+   }
+  ],
+  "t": [
+   {
+    "t": "Joining two large companies is difficult",
+    "s": [
+     "org2"
+    ]
+   },
+   {
+    "t": "US price and factory rules",
+    "s": [
+     "q2"
+    ]
+   }
+  ]
+ },
+ "bcg": null,
+ "bcg_note": "A BCG matrix needs share and growth for each therapy from one official source, so we don't plot one. In interviews, compare India, the US and speciality medicines.",
+ "frameworks": {
+  "porter": [
+   {
+    "k": "Rivalry",
+    "v": "High. Many companies sell the same molecule."
+   },
+   {
+    "k": "New entrants",
+    "v": "Medium. Approvals and trust with doctors take years."
+   },
+   {
+    "k": "Substitutes",
+    "v": "Medium. Other brands, generics and AYUSH products."
+   },
+   {
+    "k": "Buyer power",
+    "v": "Medium. US buyers are large; in India the doctor decides."
+   },
+   {
+    "k": "Supplier power",
+    "v": "Medium. Some raw materials come mainly from China."
+   }
+  ],
+  "pestle": [
+   {
+    "k": "Political",
+    "v": "Price control, Jan Aushadhi and US trade policy."
+   },
+   {
+    "k": "Economic",
+    "v": "Exchange rates and US price falls affect profit."
+   },
+   {
+    "k": "Social",
+    "v": "More lifestyle illness means more long-term medicine."
+   },
+   {
+    "k": "Technological",
+    "v": "Biosimilars, new drugs and AI in research."
+   },
+   {
+    "k": "Legal",
+    "v": "Patents, clinical trials and marketing rules."
+   },
+   {
+    "k": "Environmental",
+    "v": "Waste water and chemical safety at plants."
+   }
+  ],
+  "fourp": [
+   {
+    "k": "Product",
+    "v": "Prescription brands, generics, speciality and consumer health products."
+   },
+   {
+    "k": "Price",
+    "v": "Controlled for essential medicines; market-based for others."
+   },
+   {
+    "k": "Place",
+    "v": "Stockists, chemists, hospitals, tenders and exports."
+   },
+   {
+    "k": "Promotion",
+    "v": "Medical representatives, scientific meetings and samples within rules."
+   }
+  ],
+  "ansoff": [
+   {
+    "k": "Market penetration",
+    "v": "Reach more doctors with current brands."
+   },
+   {
+    "k": "Market development",
+    "v": "New countries and small towns."
+   },
+   {
+    "k": "Product development",
+    "v": "Speciality medicines and new forms."
+   },
+   {
+    "k": "Diversification",
+    "v": "Consumer health and devices."
+   }
+  ],
+  "note": "Framework views are analysis built from the verified facts on this page, not company statements."
+ },
+ "glossary": {
+  "Revenue": "Total money earned from the business in a period, before costs.",
+  "Net profit": "What is left after all costs and taxes. The company's final earnings.",
+  "Consolidated": "Figures for the company together with its subsidiaries. 'Standalone' means the parent company alone.",
+  "EBITDA margin": "Operating profit before interest, tax and depreciation, as a % of sales. Shows how efficiently the core business runs.",
+  "Market share": "A company's sales as a % of the total sales of its industry.",
+  "Dividend": "Part of the profit paid to shareholders, per share.",
+  "Exceptional items": "One-time gains or costs, like selling a business. Remove them to see how the normal business is doing.",
+  "Attrition": "The % of employees who leave in a year. Also called employee turnover.",
+  "Volume growth": "Growth in the number of units sold, not just higher prices. The best sign of real demand.",
+  "Input costs": "What the company pays for raw materials, packing and fuel. When these rise faster than prices, margins fall.",
+  "Demerger": "Separating one business into a new, independent company.",
+  "BRSR": "Business Responsibility and Sustainability Report: an official yearly report on people, environment and governance that big listed companies must publish.",
+  "Generic medicine": "A medicine with the same active ingredient as a branded one, sold after the patent ends at a lower price.",
+  "USFDA": "US Food and Drug Administration. It inspects factories that sell medicines in the US.",
+  "API": "Active Pharmaceutical Ingredient: the chemical in a medicine that does the work.",
+  "R&D": "Research and Development: finding and testing new or better medicines.",
+  "Biosimilar": "A close copy of a complex biological medicine, made after its patent ends.",
+  "Chronic therapy": "Medicines for long-term illness like diabetes or blood pressure. Patients buy them every month.",
+  "Prescription business": "Medicines sold when a doctor writes a prescription.",
+  "CDSCO": "Central Drugs Standard Control Organisation: India's national drug regulator.",
+  "Trade generics": "Low-cost medicines sold through chemists without promotion to doctors.",
+  "Adjusted profit": "Profit after leaving out one-time items, to show the normal business."
+ },
+ "roles": {
+  "Finance": {
+   "measured": [
+    "Product profitability",
+    "Budget control",
+    "Working capital"
+   ],
+   "skills": [
+    "Excel",
+    "Costing",
+    "Foreign-exchange basics"
+   ],
+   "tip": "Know the share of India and the US in sales, and why one-time items change profit.",
+   "kv": [
+    {
+     "k": "Revenue Q2 FY27",
+     "v": "₹16,199 cr",
+     "term": "Revenue"
+    },
+    {
+     "k": "Net profit Q2 FY27",
+     "v": "₹1,989 cr",
+     "term": "Net profit"
+    },
+    {
+     "k": "Adjusted profit Q2 FY27",
+     "v": "₹3,162 cr",
+     "term": "Adjusted profit"
+    },
+    {
+     "k": "Organon deal value",
+     "v": "$11.75 bn"
+    }
+   ]
+  },
+  "Marketing": {
+   "measured": [
+    "Prescription share",
+    "Brand growth",
+    "Launch success"
+   ],
+   "skills": [
+    "Brand planning",
+    "Medical basics",
+    "Data analysis"
+   ],
+   "tip": "Learn how a brand manager supports medical representatives within ethical rules.",
+   "kv": [
+    {
+     "k": "Revenue Q2 FY27",
+     "v": "₹16,199 cr",
+     "term": "Revenue"
+    },
+    {
+     "k": "Net profit Q2 FY27",
+     "v": "₹1,989 cr",
+     "term": "Net profit"
+    },
+    {
+     "k": "Adjusted profit Q2 FY27",
+     "v": "₹3,162 cr",
+     "term": "Adjusted profit"
+    },
+    {
+     "k": "Organon deal value",
+     "v": "$11.75 bn"
+    }
+   ]
+  },
+  "HR": {
+   "measured": [
+    "Field-force attrition",
+    "Training",
+    "Compliance"
+   ],
+   "skills": [
+    "Bulk hiring",
+    "Learning design",
+    "HR analytics"
+   ],
+   "tip": "Talk about training and keeping medical representatives.",
+   "kv": [
+    {
+     "k": "Revenue Q2 FY27",
+     "v": "₹16,199 cr",
+     "term": "Revenue"
+    },
+    {
+     "k": "Leader",
+     "v": "Kirti Ganorkar"
+    },
+    {
+     "k": "HQ",
+     "v": "Mumbai"
+    },
+    {
+     "k": "Sector",
+     "v": "Pharma"
+    }
+   ]
+  },
+  "Sales": {
+   "measured": [
+    "Doctor calls",
+    "Prescription growth",
+    "Chemist stock"
+   ],
+   "skills": [
+    "Communication",
+    "Product knowledge",
+    "Territory planning"
+   ],
+   "tip": "Practise a two-minute product talk to a busy doctor.",
+   "kv": [
+    {
+     "k": "Revenue Q2 FY27",
+     "v": "₹16,199 cr",
+     "term": "Revenue"
+    },
+    {
+     "k": "Leader",
+     "v": "Kirti Ganorkar"
+    },
+    {
+     "k": "HQ",
+     "v": "Mumbai"
+    },
+    {
+     "k": "Sector",
+     "v": "Pharma"
+    }
+   ]
+  },
+  "Operations": {
+   "measured": [
+    "Batch quality",
+    "On-time supply",
+    "Audit results"
+   ],
+   "skills": [
+    "GMP basics",
+    "Supply chain",
+    "Documentation"
+   ],
+   "tip": "Say why documents matter in pharma: if it is not written, it did not happen.",
+   "kv": [
+    {
+     "k": "Revenue Q2 FY27",
+     "v": "₹16,199 cr",
+     "term": "Revenue"
+    },
+    {
+     "k": "Leader",
+     "v": "Kirti Ganorkar"
+    },
+    {
+     "k": "HQ",
+     "v": "Mumbai"
+    },
+    {
+     "k": "Sector",
+     "v": "Pharma"
+    }
+   ]
+  },
+  "Other": {
+   "measured": [
+    "Depends on the role"
+   ],
+   "skills": [
+    "Business basics",
+    "Communication",
+    "Excel"
+   ],
+   "tip": "Pick a role above to see role-specific preparation.",
+   "kv": [
+    {
+     "k": "Revenue Q2 FY27",
+     "v": "₹16,199 cr",
+     "term": "Revenue"
+    },
+    {
+     "k": "Leader",
+     "v": "Kirti Ganorkar"
+    },
+    {
+     "k": "HQ",
+     "v": "Mumbai"
+    },
+    {
+     "k": "Sector",
+     "v": "Pharma"
+    }
+   ]
+  }
+ },
+ "interview": {
+  "steps_label": "Commonly reported by students for campus hiring. Not published officially, so confirm with your placement cell.",
+  "steps": [
+   {
+    "t": "Online test",
+    "d": "Aptitude, reasoning and English"
+   },
+   {
+    "t": "Group discussion",
+    "d": "For some roles, such as management trainee"
+   },
+   {
+    "t": "Personal interview",
+    "d": "Role knowledge, the company and HR questions"
+   }
+  ],
+  "questions": {
+   "Finance": [
+    {
+     "q": "Reported profit fell 36% but adjusted profit was ₹3,162 crore. Which one will you use?",
+     "a": "Both. Reported profit shows the real result for the quarter; adjusted profit shows how the regular business is doing without one-time costs."
+    },
+    {
+     "q": "Why did Sun buy Organon?",
+     "a": "To get women's health brands, biosimilars and a stronger presence in many countries at once."
+    }
+   ],
+   "Marketing": [
+    {
+     "q": "How do you market a prescription medicine ethically?",
+     "a": "Share correct medical information with doctors, follow the marketing code and never promise what the label does not say."
+    },
+    {
+     "q": "How would you introduce women's health brands in India?",
+     "a": "Work with gynaecologists, run awareness in local languages and keep privacy and respect at the centre."
+    }
+   ],
+   "HR": [
+    {
+     "q": "How would you reduce attrition of medical representatives?",
+     "a": "Realistic targets, good managers, quick expense payments, product training and a clear path to area manager."
+    }
+   ],
+   "Sales": [
+    {
+     "q": "How would you introduce a brand to a busy doctor in one minute?",
+     "a": "One patient type, one clear benefit, the proof, the dose and a polite request to try it in suitable patients."
+    }
+   ],
+   "Operations": [
+    {
+     "q": "Why is quality so important in pharma operations?",
+     "a": "A mistake can harm patients and stop exports. Follow GMP, check every batch and keep honest records."
+    }
+   ],
+   "Other": [
+    {
+     "q": "What is a generic medicine?",
+     "a": "It has the same active ingredient as the original brand and is sold after the patent ends, usually at a much lower price."
+    }
+   ],
+   "common": [
+    {
+     "q": "Who leads Sun Pharma?",
+     "a": "Kirti Ganorkar is Managing Director; Dilip Shanghvi is Founder & Executive Chairman."
+    },
+    {
+     "q": "What recent news caught your attention?",
+     "a": "For example: Reported profit fell 36% to ₹1,989 crore because of one-time costs."
+    },
+    {
+     "q": "Why Sun Pharma?",
+     "a": "Use the 'Why us?' draft and add your own reason."
+    }
+   ]
+  },
+  "why_us": "Sun Pharma grew from a small start in 1983 to India's largest drug maker, and has now bought a global company. It shows Indian ambition backed by science. I want to learn how healthcare is built responsibly and contribute to [your role].",
+  "ask": [
+   "How will the Organon purchase create new roles for young people in India?",
+   "Which therapy area is the company most excited about now?",
+   "What does success look like for a new joiner in the first six months?"
+  ],
+  "gd": [
+   {
+    "t": "Should doctors prescribe only generic names?",
+    "for": "Patients can choose cheaper medicine.",
+    "against": "Quality can differ between makers and patients may get confused at the shop."
+   },
+   {
+    "t": "Should medicine prices be controlled?",
+    "for": "It keeps essential medicines affordable.",
+    "against": "Very low prices can reduce research and supply."
+   }
+  ],
+  "avoid": [
+   "Don't say the Organon deal is pending; it closed on 11 December 2026.",
+   "Don't say business collapsed because profit fell 36%; one-time costs caused much of it.",
+   "Don't name Dilip Shanghvi as Managing Director; Kirti Ganorkar holds that role."
+  ],
+  "night": [
+   "Managing Director: Kirti Ganorkar",
+   "HQ: Mumbai · NSE: SUNPHARMA",
+   "Revenue Q2 FY27: ₹16,199 cr (+12%)",
+   "Net profit Q2 FY27: ₹1,989 cr (−36%, after one-time costs)",
+   "Adjusted profit Q2 FY27: ₹3,162 cr (before one-time costs)",
+   "Rivals: Cipla, Dr. Reddy's, Zydus Lifesciences, Lupin",
+   "Read 2 headlines from the live news",
+   "Practise 'Why us?' in under 60 seconds",
+   "Keep 2 questions ready to ask them",
+   "Know your role's 3 key terms"
+  ]
+ },
+ "quiz": [
+  {
+   "q": "Which company did Sun buy in December 2026?",
+   "o": [
+    "Ranbaxy",
+    "Organon",
+    "Cipla"
+   ],
+   "a": 1
+  },
+  {
+   "q": "Who founded Sun Pharma?",
+   "o": [
+    "Yusuf Hamied",
+    "Kirti Ganorkar",
+    "Dilip Shanghvi"
+   ],
+   "a": 2
+  },
+  {
+   "q": "Who is Managing Director?",
+   "o": [
+    "Kirti Ganorkar",
+    "Dilip Shanghvi",
+    "Umang Vohra"
+   ],
+   "a": 0
+  },
+  {
+   "q": "FY26 revenue was about:",
+   "o": [
+    "₹5,822 crore",
+    "₹58,220 crore",
+    "₹1,58,000 crore"
+   ],
+   "a": 1
+  },
+  {
+   "q": "Organon is known for:",
+   "o": [
+    "Tractors",
+    "Eye glasses",
+    "Women's health"
+   ],
+   "a": 2
+  }
+ ],
+ "checked": "25 Dec 2026"
+}

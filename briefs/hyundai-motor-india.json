@@ -1,0 +1,867 @@
+{
+ "id": "hyundai-motor-india",
+ "name": "Hyundai Motor India",
+ "short": "HY",
+ "color": "#002C5F",
+ "line": "Indian arm of South Korea's Hyundai, maker of Creta, Venue, i20 and Verna",
+ "sector": "Automobiles",
+ "hq": "Gurugram, Haryana (corporate office)",
+ "listed": "NSE: HYUNDAI · BSE: 544274",
+ "website": "https://www.hyundai.com/in/en",
+ "news_query": "Hyundai Motor India",
+ "src": {
+  "q2": {
+   "label": "Q2 FY27 results (Autocar Professional)",
+   "url": "https://www.autocarpro.in/news/hyundai-motor-india-q2-net-profit-drops-24-percent-as-material-costs-surge-135532"
+  },
+  "q2b": {
+   "label": "Q2 FY27 numbers (EconoTimes)",
+   "url": "https://econotimes.com/NDTV-Profit-Reports-Six-Indian-Stock-Calls-as-Hyundai-Profit-Falls-1766284"
+  },
+  "dec": {
+   "label": "Fifth price rise of 2026 from 1 January (Business Today)",
+   "url": "https://www.businesstoday.in/auto/story/hyundai-motor-india-announces-5th-hike-in-a-year-cars-to-get-costlier-by-up-to-rs30000-on-january-1-573085-2026-12-14"
+  },
+  "fy": {
+   "label": "FY26 results (Hyundai, official)",
+   "url": "https://www.hyundai.com/in/en/hyundai-story/media-center/press-release/hmil-limited-Q4-and-FY26-financial-results"
+  },
+  "fyb": {
+   "label": "FY26: SUV and EV push (Indian Television)",
+   "url": "https://indiantelevision.com/mam/hyundai-bets-big-on-india-after-profits-slip-as-suv-and-ev-push-gathers-pace/"
+  },
+  "rank": {
+   "label": "M&M passes Hyundai to become no. 2 in FY26 (Business Today)",
+   "url": "https://www.businesstoday.in/latest/corporate/story/car-sales-jump-8-to-hit-record-47-lakh-vehicles-in-fy26-523608-2026-04-01"
+  },
+  "csr": {
+   "label": "Top companies for CSR 2024 (The CSR Journal)",
+   "url": "https://thecsrjournal.in/top-companies-corporate-social-responsibility-csr-sustainability-2024"
+  },
+  "wiki": {
+   "label": "Wikipedia (with citations)",
+   "url": "https://en.wikipedia.org/wiki/Hyundai_Motor_India"
+  }
+ },
+ "tiles": [
+  {
+   "v": 70763,
+   "fmt": "cr",
+   "label": "Revenue FY26",
+   "sub": "Year to Mar 2026 · +2.3%",
+   "term": "Revenue"
+  },
+  {
+   "v": 5432,
+   "fmt": "cr",
+   "label": "Net profit FY26",
+   "sub": "Year to Mar 2026 · −3.7%",
+   "term": "Net profit"
+  },
+  {
+   "v": 219072,
+   "fmt": "num",
+   "label": "Vehicles sold Q2 FY27",
+   "sub": "+15% · quarterly record",
+   "term": "Wholesale"
+  }
+ ],
+ "kpis": [
+  {
+   "v": "₹20,696 cr",
+   "k": "Revenue Q2 FY27",
+   "s": "+18.5% · record"
+  },
+  {
+   "v": "₹1,196 cr",
+   "k": "Net profit Q2 FY27",
+   "s": "−23.9%"
+  },
+  {
+   "v": "9.5%",
+   "k": "EBITDA margin",
+   "s": "Q2 FY27 (13.9% a year ago)"
+  },
+  {
+   "v": "1.90 lakh",
+   "k": "Exports FY26",
+   "s": "+16.4%"
+  }
+ ],
+ "brief": [
+  {
+   "t": "Hyundai set up its Indian company in 1996. It is known for the Creta SUV and is listed on NSE and BSE.",
+   "s": [
+    "wiki"
+   ]
+  },
+  {
+   "t": "Tarun Garg is the MD & CEO.",
+   "s": [
+    "wiki",
+    "fyb"
+   ]
+  },
+  {
+   "t": "Q2 FY27 revenue was a record ₹20,696 crore on 2.19 lakh vehicles, but profit fell 24% to ₹1,196 crore.",
+   "s": [
+    "q2",
+    "q2b"
+   ]
+  },
+  {
+   "t": "Raw materials cut the EBITDA margin to 9.5% from 13.9%. It has announced its fifth price rise of 2026, from 1 January 2027.",
+   "s": [
+    "q2b",
+    "dec"
+   ]
+  },
+  {
+   "t": "It is adding capacity in Pune to reach over 11 lakh vehicles a year by 2030.",
+   "s": [
+    "fy",
+    "fyb"
+   ]
+  }
+ ],
+ "timeline": [
+  {
+   "y": "1996",
+   "t": "Hyundai Motor India is set up.",
+   "s": [
+    "wiki"
+   ]
+  },
+  {
+   "y": "Mar 2026",
+   "t": "FY26 exports grow 16.4% to 1.90 lakh vehicles.",
+   "s": [
+    "fy"
+   ]
+  },
+  {
+   "y": "Oct 2026",
+   "t": "Record quarterly revenue, but lower profit.",
+   "s": [
+    "q2",
+    "q2b"
+   ]
+  },
+  {
+   "y": "Dec 2026",
+   "t": "Announces its fifth price rise in a year.",
+   "s": [
+    "dec"
+   ]
+  },
+  {
+   "y": "2030",
+   "t": "Targets capacity of about 11.4 lakh vehicles a year.",
+   "s": [
+    "fy",
+    "fyb"
+   ]
+  }
+ ],
+ "model": {
+  "how": "Hyundai builds cars in Tamil Nadu and Maharashtra, sells them through dealers in India and exports them to many countries. It earns more on SUVs such as the Creta, and also from parts and service.",
+  "flow": [
+   "Buys steel, parts and batteries",
+   "Builds cars near Chennai and Pune",
+   "Sells in India and exports",
+   "Profit from cars, parts and service"
+  ],
+  "facts": [
+   {
+    "k": "EBITDA margin FY26",
+    "v": "12.2%",
+    "term": "EBITDA margin",
+    "s": [
+     "fy",
+     "fyb"
+    ]
+   },
+   {
+    "k": "Dividend FY26",
+    "v": "₹21 per share",
+    "term": "Dividend",
+    "s": [
+     "fy"
+    ]
+   }
+  ]
+ },
+ "industry": {
+  "regulator": "Ministry of Road Transport & Highways (safety and emission rules); SEBI for the listed company",
+  "points": [
+   "Lower GST from September 2025 made many vehicles cheaper and lifted demand.",
+   "Raw material costs rose in 2026, so many makers raised prices while margins came under pressure.",
+   "Mahindra passed Hyundai in India sales in FY26, so winning back share is a big topic."
+  ],
+  "s": [
+   "rank",
+   "fyb"
+  ]
+ },
+ "people": [
+  {
+   "ini": "TG",
+   "name": "Tarun Garg",
+   "role": "MD & CEO",
+   "since": "",
+   "note": "Earlier led sales and operations at Hyundai India.",
+   "s": [
+    "wiki",
+    "fyb"
+   ]
+  }
+ ],
+ "people_changes": [],
+ "numbers": {
+  "fy": "FY 2025-26 (year to 31 Mar 2026, consolidated)",
+  "rows": [
+   {
+    "k": "Revenue FY26",
+    "v": "₹70,763 cr (+2.3%)",
+    "term": "Revenue",
+    "s": [
+     "fy",
+     "fyb"
+    ]
+   },
+   {
+    "k": "Net profit FY26",
+    "v": "₹5,432 cr (−3.7%)",
+    "term": "Net profit",
+    "s": [
+     "fy",
+     "fyb"
+    ]
+   },
+   {
+    "k": "Revenue Q2 FY27",
+    "v": "₹20,696 cr (+18.5%)",
+    "term": "Revenue",
+    "s": [
+     "q2",
+     "dec"
+    ]
+   },
+   {
+    "k": "Net profit Q2 FY27",
+    "v": "₹1,196 cr (−23.9%)",
+    "term": "Net profit",
+    "s": [
+     "q2",
+     "dec"
+    ]
+   },
+   {
+    "k": "Vehicles sold Q2 FY27",
+    "v": "2,19,072 (+15%)",
+    "term": "Wholesale",
+    "s": [
+     "q2b"
+    ]
+   }
+  ],
+  "latest": {
+   "label": "Latest quarter: Q2 FY27 (Jul–Sep 2026, consolidated)",
+   "points": [
+    {
+     "t": "Revenue rose 18.5% to a record ₹20,696 crore.",
+     "s": [
+      "q2",
+      "dec"
+     ],
+     "term": "Revenue"
+    },
+    {
+     "t": "Profit fell 23.9% to ₹1,196 crore as steel, aluminium and other inputs became costlier.",
+     "s": [
+      "q2",
+      "dec"
+     ],
+     "term": "Net profit"
+    },
+    {
+     "t": "EBITDA margin fell to 9.5% from 13.9%.",
+     "s": [
+      "q2b"
+     ],
+     "term": "EBITDA margin"
+    }
+   ]
+  },
+  "say": "Hyundai India had record sales last quarter, but costlier raw materials cut profit by about 24%, so it is raising prices again."
+ },
+ "rivals": {
+  "metric": "Main competitors",
+  "names": [
+   "Maruti Suzuki",
+   "Mahindra & Mahindra",
+   "Tata Motors",
+   "Kia India",
+   "Toyota Kirloskar"
+  ],
+  "note": "Kia is a sister brand from the same Korean group but competes for the same buyers."
+ },
+ "network": {
+  "rows": [
+   {
+    "k": "Plants",
+    "v": "Chennai and Pune"
+   },
+   {
+    "k": "Best-known model",
+    "v": "Creta"
+   },
+   {
+    "k": "Head office",
+    "v": "Gurugram"
+   }
+  ],
+  "local": "The corporate office is in Gurugram, and dealers across Punjab hire for sales, finance and customer care.",
+  "s": [
+   "wiki",
+   "fy"
+  ]
+ },
+ "employer": null,
+ "csr": {
+  "t": "Hyundai Motor India spent ₹54.17 crore on CSR in FY24, working partly through Hyundai Motor India Foundation.",
+  "s": [
+   "csr"
+  ]
+ },
+ "swot": {
+  "s": [
+   {
+    "t": "Strong SUV brand led by Creta",
+    "s": [
+     "wiki",
+     "fyb"
+    ]
+   },
+   {
+    "t": "Exports up 16.4% in FY26",
+    "s": [
+     "fy"
+    ]
+   }
+  ],
+  "w": [
+   {
+    "t": "Profit fell 24% in Q2 FY27",
+    "s": [
+     "q2"
+    ]
+   },
+   {
+    "t": "Lost its no. 2 place in India",
+    "s": [
+     "rank"
+    ]
+   }
+  ],
+  "o": [
+   {
+    "t": "New Pune plant",
+    "s": [
+     "fy",
+     "fyb"
+    ]
+   },
+   {
+    "t": "More SUVs and EVs",
+    "s": [
+     "fyb"
+    ]
+   }
+  ],
+  "t": [
+   {
+    "t": "Raw material costs",
+    "s": [
+     "q2",
+     "dec"
+    ]
+   },
+   {
+    "t": "Repeated price rises may push buyers away",
+    "s": [
+     "dec"
+    ]
+   }
+  ]
+ },
+ "bcg": null,
+ "bcg_note": "A BCG matrix needs growth and relative share for each vehicle segment from one official source, so we don't plot one. In interviews, compare which segment is growing fastest.",
+ "frameworks": {
+  "porter": [
+   {
+    "k": "Rivalry",
+    "v": "Very high. Many brands launch new models every year."
+   },
+   {
+    "k": "New entrants",
+    "v": "Medium. Factories and dealer networks cost a lot, but EV makers are entering."
+   },
+   {
+    "k": "Substitutes",
+    "v": "Medium. Used vehicles, public transport and cabs."
+   },
+   {
+    "k": "Buyer power",
+    "v": "High. Buyers compare price, mileage and offers online."
+   },
+   {
+    "k": "Supplier power",
+    "v": "Medium. Steel, batteries and chips can become costly or scarce."
+   }
+  ],
+  "pestle": [
+   {
+    "k": "Political",
+    "v": "GST rates, EV incentives and trade deals."
+   },
+   {
+    "k": "Economic",
+    "v": "Loan rates, fuel prices and incomes drive demand."
+   },
+   {
+    "k": "Social",
+    "v": "People prefer SUVs, premium bikes and connected features."
+   },
+   {
+    "k": "Technological",
+    "v": "EVs, hybrids, software and driver-assistance features."
+   },
+   {
+    "k": "Legal",
+    "v": "Emission, safety and recycling rules."
+   },
+   {
+    "k": "Environmental",
+    "v": "Pressure to cut pollution and use cleaner fuel."
+   }
+  ],
+  "fourp": [
+   {
+    "k": "Product",
+    "v": "Models for different budgets, with petrol, CNG, hybrid or electric options."
+   },
+   {
+    "k": "Price",
+    "v": "Entry to premium price points, plus finance and exchange offers."
+   },
+   {
+    "k": "Place",
+    "v": "Dealers, service centres and online booking."
+   },
+   {
+    "k": "Promotion",
+    "v": "Launch events, cricket, test drives and festive offers."
+   }
+  ],
+  "ansoff": [
+   {
+    "k": "Market penetration",
+    "v": "More dealers and better finance offers."
+   },
+   {
+    "k": "Market development",
+    "v": "Exports and small towns."
+   },
+   {
+    "k": "Product development",
+    "v": "New EVs, SUVs or premium models."
+   },
+   {
+    "k": "Diversification",
+    "v": "Finance, charging and used vehicles."
+   }
+  ],
+  "note": "Framework views are analysis built from the verified facts on this page, not company statements."
+ },
+ "glossary": {
+  "Revenue": "Total money earned from the business in a period, before costs.",
+  "Net profit": "What is left after all costs and taxes. The company's final earnings.",
+  "Consolidated": "Figures for the company together with its subsidiaries. 'Standalone' means the parent company alone.",
+  "EBITDA margin": "Operating profit before interest, tax and depreciation, as a % of sales. Shows how efficiently the core business runs.",
+  "Market share": "A company's sales as a % of the total sales of its industry.",
+  "Dividend": "Part of the profit paid to shareholders, per share.",
+  "Exceptional items": "One-time gains or costs, like selling a business. Remove them to see how the normal business is doing.",
+  "Attrition": "The % of employees who leave in a year. Also called employee turnover.",
+  "Volume growth": "Growth in the number of units sold, not just higher prices. The best sign of real demand.",
+  "Input costs": "What the company pays for raw materials, packing and fuel. When these rise faster than prices, margins fall.",
+  "Demerger": "Separating one business into a new, independent company.",
+  "BRSR": "Business Responsibility and Sustainability Report: an official yearly report on people, environment and governance that big listed companies must publish.",
+  "EV": "Electric vehicle: runs on a battery and motor instead of petrol or diesel.",
+  "SUV": "Sport Utility Vehicle: a taller car with higher ground clearance, now the most popular car type in India.",
+  "Wholesale": "Vehicles sent from the company to dealers. 'Retail' means vehicles sold to final customers.",
+  "PLI": "Production Linked Incentive: a government scheme that pays companies for making advanced products, such as EVs, in India.",
+  "Localisation": "Buying or making parts in India instead of importing them. It cuts cost and risk.",
+  "Capex": "Capital expenditure: money spent on factories, machines and new models.",
+  "Exports": "Vehicles or goods made in India and sold in other countries.",
+  "Operating margin": "Operating profit as a % of revenue."
+ },
+ "roles": {
+  "Finance": {
+   "measured": [
+    "Cost per vehicle",
+    "Budget accuracy",
+    "Working capital"
+   ],
+   "skills": [
+    "Costing",
+    "Excel",
+    "Reading a P&L"
+   ],
+   "tip": "Know revenue, profit and margin, and explain how steel and battery prices affect them.",
+   "kv": [
+    {
+     "k": "Revenue Q2 FY27",
+     "v": "₹20,696 cr",
+     "term": "Revenue"
+    },
+    {
+     "k": "Net profit Q2 FY27",
+     "v": "₹1,196 cr",
+     "term": "Net profit"
+    },
+    {
+     "k": "EBITDA margin",
+     "v": "9.5%",
+     "term": "EBITDA margin"
+    },
+    {
+     "k": "Exports FY26",
+     "v": "1.90 lakh",
+     "term": "Exports"
+    }
+   ]
+  },
+  "Marketing": {
+   "measured": [
+    "Enquiries and test drives",
+    "Market share",
+    "Launch success"
+   ],
+   "skills": [
+    "Customer segmentation",
+    "Digital campaigns",
+    "Product comparison"
+   ],
+   "tip": "Compare one model with its closest rival on three points.",
+   "kv": [
+    {
+     "k": "Revenue Q2 FY27",
+     "v": "₹20,696 cr",
+     "term": "Revenue"
+    },
+    {
+     "k": "Net profit Q2 FY27",
+     "v": "₹1,196 cr",
+     "term": "Net profit"
+    },
+    {
+     "k": "EBITDA margin",
+     "v": "9.5%",
+     "term": "EBITDA margin"
+    },
+    {
+     "k": "Exports FY26",
+     "v": "1.90 lakh",
+     "term": "Exports"
+    }
+   ]
+  },
+  "HR": {
+   "measured": [
+    "Hiring speed",
+    "Shop-floor safety and training",
+    "Attrition"
+   ],
+   "skills": [
+    "Labour laws basics",
+    "Talent acquisition",
+    "HR analytics"
+   ],
+   "tip": "Talk about re-skilling workers for EVs and about factory safety.",
+   "kv": [
+    {
+     "k": "Revenue Q2 FY27",
+     "v": "₹20,696 cr",
+     "term": "Revenue"
+    },
+    {
+     "k": "Leader",
+     "v": "Tarun Garg"
+    },
+    {
+     "k": "HQ",
+     "v": "Gurugram"
+    },
+    {
+     "k": "Sector",
+     "v": "Automobiles"
+    }
+   ]
+  },
+  "Sales": {
+   "measured": [
+    "Dealer sales targets",
+    "Dealer stock days",
+    "Customer satisfaction"
+   ],
+   "skills": [
+    "Dealer management",
+    "Negotiation",
+    "Basic vehicle finance"
+   ],
+   "tip": "Learn how a dealer earns: vehicle margin, finance, insurance, service and spares.",
+   "kv": [
+    {
+     "k": "Revenue Q2 FY27",
+     "v": "₹20,696 cr",
+     "term": "Revenue"
+    },
+    {
+     "k": "Leader",
+     "v": "Tarun Garg"
+    },
+    {
+     "k": "HQ",
+     "v": "Gurugram"
+    },
+    {
+     "k": "Sector",
+     "v": "Automobiles"
+    }
+   ]
+  },
+  "Operations": {
+   "measured": [
+    "Cost per unit",
+    "Defects",
+    "On-time production"
+   ],
+   "skills": [
+    "Lean and Kaizen basics",
+    "Supply chain",
+    "Excel"
+   ],
+   "tip": "Learn 5S, Kaizen and just-in-time in simple words.",
+   "kv": [
+    {
+     "k": "Revenue Q2 FY27",
+     "v": "₹20,696 cr",
+     "term": "Revenue"
+    },
+    {
+     "k": "Leader",
+     "v": "Tarun Garg"
+    },
+    {
+     "k": "HQ",
+     "v": "Gurugram"
+    },
+    {
+     "k": "Sector",
+     "v": "Automobiles"
+    }
+   ]
+  },
+  "Other": {
+   "measured": [
+    "Depends on the role"
+   ],
+   "skills": [
+    "Business basics",
+    "Communication",
+    "Excel"
+   ],
+   "tip": "Pick a role above to see role-specific preparation.",
+   "kv": [
+    {
+     "k": "Revenue Q2 FY27",
+     "v": "₹20,696 cr",
+     "term": "Revenue"
+    },
+    {
+     "k": "Leader",
+     "v": "Tarun Garg"
+    },
+    {
+     "k": "HQ",
+     "v": "Gurugram"
+    },
+    {
+     "k": "Sector",
+     "v": "Automobiles"
+    }
+   ]
+  }
+ },
+ "interview": {
+  "steps_label": "Commonly reported by students for campus hiring. Not published officially, so confirm with your placement cell.",
+  "steps": [
+   {
+    "t": "Online test",
+    "d": "Aptitude, reasoning and English"
+   },
+   {
+    "t": "Group discussion",
+    "d": "For some roles, such as management trainee"
+   },
+   {
+    "t": "Personal interview",
+    "d": "Role knowledge, the company and HR questions"
+   }
+  ],
+  "questions": {
+   "Finance": [
+    {
+     "q": "What does a fall in EBITDA margin from 13.9% to 9.5% mean?",
+     "a": "From every ₹100 of sales, operating profit fell from about ₹14 to ₹9.50. Costs rose faster than prices."
+    },
+    {
+     "q": "Why not raise prices enough to cover all costs at once?",
+     "a": "Buyers may go to rivals. Small, regular price rises are easier to accept."
+    }
+   ],
+   "Marketing": [
+    {
+     "q": "How would you explain a price rise to a customer?",
+     "a": "Be honest about costs, tell them the date in advance, show the car's value and offer exchange or finance help."
+    },
+    {
+     "q": "How can Hyundai win back the second place?",
+     "a": "Refresh the Creta family, add affordable EVs and hybrids, and improve small-town reach."
+    }
+   ],
+   "HR": [
+    {
+     "q": "How would you prepare factory workers for the move to EVs?",
+     "a": "Map the new skills, train in small batches with ITIs, certify people and give trained workers better roles."
+    }
+   ],
+   "Sales": [
+    {
+     "q": "A customer likes our vehicle but says the rival is cheaper. What do you say?",
+     "a": "Ask what matters most, compare total cost including fuel, service and resale, offer a test drive and explain finance options."
+    }
+   ],
+   "Operations": [
+    {
+     "q": "What does just-in-time mean and what is its risk?",
+     "a": "Parts arrive only when needed, so stock cost is low. The risk is that one delayed supplier can stop the line, so key parts need backup."
+    }
+   ],
+   "Other": [
+    {
+     "q": "What is the difference between wholesale and retail sales?",
+     "a": "Wholesale is vehicles sent to dealers; retail is vehicles sold to customers. A big gap means dealers are holding stock."
+    }
+   ],
+   "common": [
+    {
+     "q": "Who leads Hyundai India?",
+     "a": "Tarun Garg is MD & CEO."
+    },
+    {
+     "q": "What recent news caught your attention?",
+     "a": "For example: Revenue rose 18.5% to a record ₹20,696 crore."
+    },
+    {
+     "q": "Why Hyundai India?",
+     "a": "Use the 'Why us?' draft and add your own reason."
+    }
+   ]
+  },
+  "why_us": "Hyundai has built strong trust in India in 30 years, with the Creta as a favourite family SUV. It is now expanding in Pune and exporting more from India. I want to learn global standards while working in the Indian market, and contribute to [your role].",
+  "ask": [
+   "How will the Pune plant change the company's plans for India?",
+   "How is the company balancing petrol, CNG, hybrid and electric models?",
+   "What does success look like for a new joiner in the first six months?"
+  ],
+  "gd": [
+   {
+    "t": "Is India ready for electric vehicles?",
+    "for": "Running cost is low, choices are growing and city charging is improving.",
+    "against": "Price, charging outside cities and battery worries still slow buyers."
+   },
+   {
+    "t": "Should old vehicles be banned after a fixed age?",
+    "for": "It cuts pollution and improves road safety.",
+    "against": "A fitness test is fairer than age, and many families cannot afford a new vehicle."
+   }
+  ],
+  "avoid": [
+   "Don't say Hyundai is still India's second-largest carmaker; Mahindra passed it in FY26.",
+   "Don't mix up Hyundai and Kia; they are sister brands but separate companies in India.",
+   "Don't say profits grew in Q2 FY27."
+  ],
+  "night": [
+   "MD & CEO: Tarun Garg",
+   "HQ: Gurugram · NSE: HYUNDAI",
+   "Revenue Q2 FY27: ₹20,696 cr (+18.5% · record)",
+   "Net profit Q2 FY27: ₹1,196 cr (−23.9%)",
+   "EBITDA margin: 9.5% (Q2 FY27 (13.9% a year ago))",
+   "Rivals: Maruti Suzuki, Mahindra & Mahindra, Tata Motors, Kia India",
+   "Read 2 headlines from the live news",
+   "Practise 'Why us?' in under 60 seconds",
+   "Keep 2 questions ready to ask them",
+   "Know your role's 3 key terms"
+  ]
+ },
+ "quiz": [
+  {
+   "q": "Who is MD & CEO?",
+   "o": [
+    "Unsoo Kim",
+    "Tarun Garg",
+    "Hisashi Takeuchi"
+   ],
+   "a": 1
+  },
+  {
+   "q": "Hyundai's parent is from:",
+   "o": [
+    "Japan",
+    "Germany",
+    "South Korea"
+   ],
+   "a": 2
+  },
+  {
+   "q": "EBITDA margin in Q2 FY27 was:",
+   "o": [
+    "9.5%",
+    "19.5%",
+    "13.9%"
+   ],
+   "a": 0
+  },
+  {
+   "q": "Its best-known SUV in India is:",
+   "o": [
+    "Brezza",
+    "Creta",
+    "Harrier"
+   ],
+   "a": 1
+  },
+  {
+   "q": "Where is it adding new capacity?",
+   "o": [
+    "Ludhiana",
+    "Kochi",
+    "Pune"
+   ],
+   "a": 2
+  }
+ ],
+ "checked": "25 Dec 2026"
+}

@@ -1,0 +1,872 @@
+{
+ "id": "pidilite",
+ "name": "Pidilite Industries",
+ "short": "PD",
+ "color": "#003DA5",
+ "line": "Adhesives and construction-chemicals company behind Fevicol, Fevikwik, Dr. Fixit and M-Seal",
+ "sector": "Adhesives",
+ "hq": "Mumbai, Maharashtra",
+ "listed": "NSE: PIDILITIND · BSE: 500331",
+ "website": "https://www.pidilite.com",
+ "news_query": "Pidilite Industries",
+ "src": {
+  "q2": {
+   "label": "Q2 FY27 results (exchange4media)",
+   "url": "https://www.exchange4media.com/marketing-news/pidilite-trims-ad-spends-as-input-costs-squeeze-q2-margins-159642.html"
+  },
+  "q2b": {
+   "label": "Q2 FY27 results (HDFC Sky)",
+   "url": "https://hdfcsky.com/news/pidilite-industries-q2-up-7-16-pc-to-rs-626-46cr-revenue-up-20-9-pc-to-rs-4297-6-cr"
+  },
+  "q2c": {
+   "label": "Q2 FY27 results (JM Financial)",
+   "url": "https://www.jmfinancialservices.in/market-news-and-insights/1741106"
+  },
+  "fy": {
+   "label": "FY26 results (Indian Television)",
+   "url": "https://indiantelevision.com/mam/pidilite-posts-15-3-per-cent-volume-led-q4-growth-margins-expand-sharply-in-fy26/"
+  },
+  "fyb": {
+   "label": "FY26 results (Kotak Neo)",
+   "url": "https://www.kotakneo.com/news/market-news/pidilite-shares-rise-q4-results-profit-jumps-fy26/"
+  },
+  "md": {
+   "label": "Sudhanshu Vats MD, Kavinder Singh Joint MD (exchange4media)",
+   "url": "https://www.exchange4media.com/people-movement-news/pidilite-board-appoints-sudhanshu-vats-as-md-and-kavinder-singh-as-joint-md-142380.html"
+  },
+  "hr": {
+   "label": "Wikipedia (with citations)",
+   "url": "https://en.wikipedia.org/wiki/Pidilite_Industries"
+  }
+ },
+ "tiles": [
+  {
+   "v": 14553,
+   "fmt": "cr",
+   "label": "Net sales FY26",
+   "sub": "Year to Mar 2026 · +11.1%",
+   "term": "Revenue"
+  },
+  {
+   "v": 2471,
+   "fmt": "cr",
+   "label": "Net profit FY26",
+   "sub": "Year to Mar 2026 · +17.9%",
+   "term": "Net profit"
+  },
+  {
+   "v": 626,
+   "fmt": "cr",
+   "label": "Net profit Q2 FY27",
+   "sub": "Jul–Sep 2026 · +7.2%",
+   "term": "Net profit"
+  }
+ ],
+ "kpis": [
+  {
+   "v": "₹4,298 cr",
+   "k": "Revenue Q2 FY27",
+   "s": "+20.9%"
+  },
+  {
+   "v": "₹626 cr",
+   "k": "Net profit Q2 FY27",
+   "s": "+7.2%"
+  },
+  {
+   "v": "10.7%",
+   "k": "Volume growth",
+   "s": "standalone, Q2 FY27"
+  },
+  {
+   "v": "20.5%",
+   "k": "EBITDA margin",
+   "s": "Q2 FY27"
+  }
+ ],
+ "brief": [
+  {
+   "t": "Pidilite, founded by Balvantray Parekh, is India's leading adhesives maker. Fevicol is so famous that people use its name for any glue.",
+   "s": [
+    "hr"
+   ]
+  },
+  {
+   "t": "Sudhanshu Vats has been Managing Director since 10 April 2025; Madhukar Parekh is Chairman.",
+   "s": [
+    "md",
+    "hr"
+   ]
+  },
+  {
+   "t": "Q2 FY27 revenue rose 20.9% to ₹4,298 crore, but profit only 7.2% to ₹626 crore.",
+   "s": [
+    "q2",
+    "q2b"
+   ]
+  },
+  {
+   "t": "Material cost jumped 38% in the quarter, and the company trimmed ad spending to protect margins.",
+   "s": [
+    "q2"
+   ]
+  },
+  {
+   "t": "FY26 was strong: net sales ₹14,553 crore and profit ₹2,471 crore, up about 18%.",
+   "s": [
+    "fy"
+   ]
+  }
+ ],
+ "timeline": [
+  {
+   "y": "1969",
+   "t": "The company is set up in Mumbai.",
+   "s": [
+    "hr"
+   ]
+  },
+  {
+   "y": "Apr 2025",
+   "t": "Sudhanshu Vats becomes Managing Director.",
+   "s": [
+    "md"
+   ]
+  },
+  {
+   "y": "Mar 2026",
+   "t": "FY26 profit rises about 18%.",
+   "s": [
+    "fy"
+   ]
+  },
+  {
+   "y": "Oct 2026",
+   "t": "Q2 FY27 volumes grow 10.7%.",
+   "s": [
+    "q2"
+   ]
+  }
+ ],
+ "model": {
+  "how": "Pidilite makes adhesives, sealants, waterproofing products and art materials. Carpenters, masons and plumbers choose these products again and again, so training and trust bring repeat sales. A small product solves a big problem, which gives good margins.",
+  "flow": [
+   "Buys chemicals such as vinyl acetate",
+   "Makes adhesives and waterproofing products",
+   "Sells through hardware, paint and stationery shops",
+   "Profit after costs, ads and tax"
+  ],
+  "facts": [
+   {
+    "k": "Material cost rise Q2 FY27",
+    "v": "+38.3%",
+    "term": "Input costs",
+    "s": [
+     "q2"
+    ]
+   },
+   {
+    "k": "Consumer & Bazaar growth",
+    "v": "+20.7%",
+    "s": [
+     "q2b"
+    ]
+   }
+  ]
+ },
+ "industry": {
+  "regulator": "BIS standards for products; SEBI for the listed company",
+  "points": [
+   "Costs depend on crude oil: when it rises, margins get squeezed and prices go up.",
+   "Contractors, painters and carpenters strongly influence which brand is bought.",
+   "Pidilite's material cost rose to 51.4% of revenue in Q2 FY27."
+  ],
+  "s": [
+   "q2"
+  ]
+ },
+ "people": [
+  {
+   "ini": "SV",
+   "name": "Sudhanshu Vats",
+   "role": "Managing Director",
+   "since": "since 10 Apr 2025",
+   "note": "Three decades in consumer goods, media and packaging.",
+   "s": [
+    "md"
+   ]
+  },
+  {
+   "ini": "KS",
+   "name": "Kavinder Singh",
+   "role": "Joint Managing Director",
+   "since": "since 10 Apr 2025",
+   "note": "Shares leadership with the MD.",
+   "s": [
+    "md"
+   ]
+  },
+  {
+   "ini": "MP",
+   "name": "Madhukar Parekh",
+   "role": "Chairman",
+   "since": "",
+   "note": "From the founding family.",
+   "s": [
+    "hr"
+   ]
+  }
+ ],
+ "people_changes": [],
+ "numbers": {
+  "fy": "FY 2025-26 (year to 31 Mar 2026, consolidated)",
+  "rows": [
+   {
+    "k": "Net sales FY26",
+    "v": "₹14,553 cr (+11.1%)",
+    "term": "Revenue",
+    "s": [
+     "fy",
+     "fyb"
+    ]
+   },
+   {
+    "k": "Net profit FY26",
+    "v": "₹2,471 cr (+17.9%)",
+    "term": "Net profit",
+    "s": [
+     "fy",
+     "fyb"
+    ]
+   },
+   {
+    "k": "Final dividend FY26",
+    "v": "₹11.50 per share",
+    "term": "Dividend",
+    "s": [
+     "fy"
+    ]
+   },
+   {
+    "k": "Revenue Q2 FY27",
+    "v": "₹4,298 cr (+20.9%)",
+    "term": "Revenue",
+    "s": [
+     "q2",
+     "q2b"
+    ]
+   },
+   {
+    "k": "Net profit Q2 FY27",
+    "v": "₹626 cr (+7.2%)",
+    "term": "Net profit",
+    "s": [
+     "q2",
+     "q2b"
+    ]
+   }
+  ],
+  "latest": {
+   "label": "Latest quarter: Q2 FY27 (Jul–Sep 2026, consolidated)",
+   "points": [
+    {
+     "t": "Revenue rose 20.9% to ₹4,298 crore; profit rose 7.2% to ₹626 crore.",
+     "s": [
+      "q2",
+      "q2b"
+     ],
+     "term": "Net profit"
+    },
+    {
+     "t": "Volumes grew 10.7% (standalone).",
+     "s": [
+      "q2",
+      "q2c"
+     ],
+     "term": "Volume growth"
+    },
+    {
+     "t": "Material cost rose 38%, so EBITDA grew only about 3%.",
+     "s": [
+      "q2"
+     ],
+     "term": "Input costs"
+    }
+   ]
+  },
+  "say": "Pidilite's volumes grew 10.7% last quarter, but a 38% jump in material cost kept profit growth to about 7%."
+ },
+ "rivals": {
+  "metric": "Main competitors",
+  "names": [
+   "Asian Paints",
+   "Astral (adhesives)",
+   "3M India",
+   "Sika India",
+   "Jubilant Agri"
+  ],
+  "note": "Paint makers compete in waterproofing; Astral and local brands in adhesives."
+ },
+ "network": {
+  "rows": [
+   {
+    "k": "Employees (2026)",
+    "v": "8,835"
+   },
+   {
+    "k": "Main brands",
+    "v": "Fevicol, Dr. Fixit"
+   },
+   {
+    "k": "Head office",
+    "v": "Mumbai"
+   }
+  ],
+  "local": "Punjab's furniture and home-building work creates steady demand. Field roles meet carpenters, contractors and hardware dealers.",
+  "s": [
+   "hr"
+  ]
+ },
+ "employer": {
+  "rows": [
+   {
+    "k": "Employees (2026)",
+    "v": "8,835"
+   }
+  ],
+  "note": "From Wikipedia, which cites the company's report."
+ },
+ "csr": {
+  "t": "We have not yet confirmed this company's CSR projects with two trusted sources, so we have left them out. Read the CSR section of its latest annual report before your interview.",
+  "s": []
+ },
+ "swot": {
+  "s": [
+   {
+    "t": "Fevicol is almost a common word for glue",
+    "s": [
+     "hr"
+    ]
+   },
+   {
+    "t": "10.7% volume growth in Q2 FY27",
+    "s": [
+     "q2"
+    ]
+   }
+  ],
+  "w": [
+   {
+    "t": "Margins depend on imported chemicals",
+    "s": [
+     "q2"
+    ]
+   },
+   {
+    "t": "Profit grew much slower than sales",
+    "s": [
+     "q2"
+    ]
+   }
+  ],
+  "o": [
+   {
+    "t": "Waterproofing and new home building",
+    "s": [
+     "hr"
+    ]
+   },
+   {
+    "t": "Smaller towns and exports",
+    "s": [
+     "hr"
+    ]
+   }
+  ],
+  "t": [
+   {
+    "t": "Costly crude-linked chemicals",
+    "s": [
+     "q2"
+    ]
+   },
+   {
+    "t": "Paint companies entering waterproofing",
+    "s": [
+     "hr"
+    ]
+   }
+  ]
+ },
+ "bcg": null,
+ "bcg_note": "A BCG matrix needs market-share data for each category, which is not published in one official place, so we don't plot one. In interviews, discuss which category is growing fastest and why.",
+ "frameworks": {
+  "porter": [
+   {
+    "k": "Rivalry",
+    "v": "High. Old leaders and well-funded new players fight for dealers."
+   },
+   {
+    "k": "New entrants",
+    "v": "Medium-high. Big groups have entered paints in recent years."
+   },
+   {
+    "k": "Substitutes",
+    "v": "Medium. Wallpapers, tiles and unbranded products."
+   },
+   {
+    "k": "Buyer power",
+    "v": "Medium. Dealers, painters and carpenters influence the choice."
+   },
+   {
+    "k": "Supplier power",
+    "v": "Medium. Many raw materials are linked to crude oil."
+   }
+  ],
+  "pestle": [
+   {
+    "k": "Political",
+    "v": "Housing schemes and import duties affect demand and cost."
+   },
+   {
+    "k": "Economic",
+    "v": "Home building, repainting and crude oil prices drive results."
+   },
+   {
+    "k": "Social",
+    "v": "People spend more on home décor, especially before festivals and weddings."
+   },
+   {
+    "k": "Technological",
+    "v": "Tinting machines, colour apps and waterproofing products."
+   },
+   {
+    "k": "Legal",
+    "v": "Product safety and competition rules."
+   },
+   {
+    "k": "Environmental",
+    "v": "Low-VOC, water-based and safer products are growing."
+   }
+  ],
+  "fourp": [
+   {
+    "k": "Product",
+    "v": "Ranges from economy to luxury, plus waterproofing and services."
+   },
+   {
+    "k": "Price",
+    "v": "Different price points; prices change when raw materials move."
+   },
+   {
+    "k": "Place",
+    "v": "Dealers, hardware shops, projects and online."
+   },
+   {
+    "k": "Promotion",
+    "v": "TV, festivals, painter and carpenter loyalty programmes."
+   }
+  ],
+  "ansoff": [
+   {
+    "k": "Market penetration",
+    "v": "More dealers and more repainting."
+   },
+   {
+    "k": "Market development",
+    "v": "Small towns and exports."
+   },
+   {
+    "k": "Product development",
+    "v": "Waterproofing, premium and quick-dry products."
+   },
+   {
+    "k": "Diversification",
+    "v": "Home décor and related services."
+   }
+  ],
+  "note": "Framework views are analysis built from the verified facts on this page, not company statements."
+ },
+ "glossary": {
+  "FMCG": "Fast-Moving Consumer Goods: everyday products like soap, tea, biscuits, sold quickly at low prices.",
+  "Net profit": "What is left after all costs and taxes. The company's final earnings.",
+  "EBITDA margin": "Operating profit before interest, tax and depreciation, as a % of sales. Shows how efficiently the core business runs.",
+  "Underlying sales growth": "Sales growth after removing one-off effects (like acquisitions or tax changes). Shows real demand.",
+  "Underlying volume growth": "Growth in the number of units sold, not just higher prices. The best sign of real consumer demand.",
+  "Distribution reach": "How many shops and outlets stock the company's products.",
+  "General trade": "Small neighbourhood kirana shops, the backbone of FMCG sales in India.",
+  "Modern trade": "Supermarkets and organised retail chains like DMart or Reliance Smart.",
+  "Quick commerce": "10–30 minute delivery apps like Blinkit, Zepto and Swiggy Instamart.",
+  "Premiumisation": "Consumers moving to higher-priced, better products, which raises profit per unit.",
+  "Brand equity": "The value a brand adds because people know, trust and prefer it.",
+  "Demerger": "Separating one business into a new, independent company.",
+  "Segment": "A separate business line reported on its own in the company's results.",
+  "Attrition": "The % of employees who leave in a year. Also called employee turnover.",
+  "Dividend": "Part of the profit paid to shareholders, per share.",
+  "BRSR": "Business Responsibility and Sustainability Report: an official yearly report on people, environment and governance that big listed companies must publish.",
+  "Revenue": "Total money earned from the business in a period, before costs.",
+  "Consolidated": "Figures for the company together with its subsidiaries. 'Standalone' means the parent company alone.",
+  "Market share": "A company's sales as a % of the total sales of its industry.",
+  "Exceptional items": "One-time gains or costs, like selling a business. Remove them to see how the normal business is doing.",
+  "Volume growth": "Growth in the number of units sold, not just higher prices. The best sign of real demand.",
+  "Input costs": "What the company pays for raw materials, packing and fuel. When these rise faster than prices, margins fall."
+ },
+ "roles": {
+  "Finance": {
+   "measured": [
+    "Accuracy of monthly closing",
+    "Cost savings found",
+    "Quality of business analysis"
+   ],
+   "skills": [
+    "Excel and financial modelling",
+    "Reading a P&L",
+    "Costing and margin analysis"
+   ],
+   "tip": "Know revenue, profit and margin, and why volume growth matters more than price growth.",
+   "kv": [
+    {
+     "k": "Revenue Q2 FY27",
+     "v": "₹4,298 cr",
+     "term": "Revenue"
+    },
+    {
+     "k": "Net profit Q2 FY27",
+     "v": "₹626 cr",
+     "term": "Net profit"
+    },
+    {
+     "k": "Volume growth",
+     "v": "10.7%",
+     "term": "Volume growth"
+    },
+    {
+     "k": "EBITDA margin",
+     "v": "20.5%",
+     "term": "EBITDA margin"
+    }
+   ]
+  },
+  "Marketing": {
+   "measured": [
+    "Market share and brand growth",
+    "Campaign results",
+    "New product success"
+   ],
+   "skills": [
+    "Consumer insight",
+    "Brand positioning",
+    "Digital and quick-commerce marketing"
+   ],
+   "tip": "Pick one brand you use, know its target customer, and suggest one idea to grow it.",
+   "kv": [
+    {
+     "k": "Revenue Q2 FY27",
+     "v": "₹4,298 cr",
+     "term": "Revenue"
+    },
+    {
+     "k": "Net profit Q2 FY27",
+     "v": "₹626 cr",
+     "term": "Net profit"
+    },
+    {
+     "k": "Volume growth",
+     "v": "10.7%",
+     "term": "Volume growth"
+    },
+    {
+     "k": "EBITDA margin",
+     "v": "20.5%",
+     "term": "EBITDA margin"
+    }
+   ]
+  },
+  "HR": {
+   "measured": [
+    "Hiring quality and speed",
+    "Retention of key talent",
+    "Engagement scores"
+   ],
+   "skills": [
+    "Talent acquisition",
+    "Performance management",
+    "HR analytics"
+   ],
+   "tip": "FMCG companies value leadership and frontline sales talent. Talk about building capability in sales teams.",
+   "kv": [
+    {
+     "k": "Revenue Q2 FY27",
+     "v": "₹4,298 cr",
+     "term": "Revenue"
+    },
+    {
+     "k": "Leader",
+     "v": "Sudhanshu Vats"
+    },
+    {
+     "k": "HQ",
+     "v": "Mumbai"
+    },
+    {
+     "k": "Sector",
+     "v": "Adhesives"
+    }
+   ]
+  },
+  "Sales": {
+   "measured": [
+    "Secondary sales and distribution reach",
+    "New outlets added",
+    "Collections and stock levels"
+   ],
+   "skills": [
+    "Distributor management",
+    "Retail negotiation",
+    "Data-based beat planning"
+   ],
+   "tip": "Expect 'How will you increase sales in a town where our brand is weak?' Talk about outlets, displays and schemes.",
+   "kv": [
+    {
+     "k": "Revenue Q2 FY27",
+     "v": "₹4,298 cr",
+     "term": "Revenue"
+    },
+    {
+     "k": "Leader",
+     "v": "Sudhanshu Vats"
+    },
+    {
+     "k": "HQ",
+     "v": "Mumbai"
+    },
+    {
+     "k": "Sector",
+     "v": "Adhesives"
+    }
+   ]
+  },
+  "Operations": {
+   "measured": [
+    "On-time, in-full delivery",
+    "Inventory days",
+    "Cost per unit"
+   ],
+   "skills": [
+    "Supply chain basics",
+    "Excel",
+    "Process improvement"
+   ],
+   "tip": "Talk about reducing stock-outs and wastage across many small shops.",
+   "kv": [
+    {
+     "k": "Revenue Q2 FY27",
+     "v": "₹4,298 cr",
+     "term": "Revenue"
+    },
+    {
+     "k": "Leader",
+     "v": "Sudhanshu Vats"
+    },
+    {
+     "k": "HQ",
+     "v": "Mumbai"
+    },
+    {
+     "k": "Sector",
+     "v": "Adhesives"
+    }
+   ]
+  },
+  "Other": {
+   "measured": [
+    "Depends on the role"
+   ],
+   "skills": [
+    "Business basics",
+    "Communication",
+    "Excel"
+   ],
+   "tip": "Pick a role above to see role-specific preparation.",
+   "kv": [
+    {
+     "k": "Revenue Q2 FY27",
+     "v": "₹4,298 cr",
+     "term": "Revenue"
+    },
+    {
+     "k": "Leader",
+     "v": "Sudhanshu Vats"
+    },
+    {
+     "k": "HQ",
+     "v": "Mumbai"
+    },
+    {
+     "k": "Sector",
+     "v": "Adhesives"
+    }
+   ]
+  }
+ },
+ "interview": {
+  "steps_label": "Commonly reported by students for campus hiring. Not published officially, so confirm with your placement cell.",
+  "steps": [
+   {
+    "t": "Online test",
+    "d": "Aptitude, reasoning and English"
+   },
+   {
+    "t": "Group discussion",
+    "d": "For some roles, such as management trainee"
+   },
+   {
+    "t": "Personal interview",
+    "d": "Role knowledge, the company and HR questions"
+   }
+  ],
+  "questions": {
+   "Finance": [
+    {
+     "q": "Revenue rose 21% but EBITDA only 3%. Why?",
+     "a": "Material cost rose 38% and became 51.4% of revenue. Prices were raised, but not enough to cover it."
+    },
+    {
+     "q": "Is cutting ad spending a good way to protect profit?",
+     "a": "It helps for a short time. If it goes on too long, the brand weakens, so it should be temporary."
+    }
+   ],
+   "Marketing": [
+    {
+     "q": "Why are Fevicol ads remembered for years?",
+     "a": "One simple idea, a strong bond, shown with humour and Indian life. Consistency built the memory."
+    },
+    {
+     "q": "How would you grow Dr. Fixit before the monsoon?",
+     "a": "Early reminders from May, free leak checks through contractors, short how-to videos and dealer stock ready on time."
+    }
+   ],
+   "HR": [
+    {
+     "q": "How would you train thousands of painters or carpenters who are not employees?",
+     "a": "Short local-language workshops, video demos, certificates and loyalty points they can earn for using the product well."
+    }
+   ],
+   "Sales": [
+    {
+     "q": "How would you win a dealer who stocks only a rival brand?",
+     "a": "Learn what he sells, offer a small first order, quick delivery, a display and contractor meets to bring customers to him."
+    }
+   ],
+   "Operations": [
+    {
+     "q": "Why is stock planning hard in this business?",
+     "a": "Many shades, packs and seasons. Use past sales by dealer, tinting at the shop and depots close to demand."
+    }
+   ],
+   "Other": [
+    {
+     "q": "Who really chooses the brand: the home owner or the contractor?",
+     "a": "Often the contractor for technical products and the owner for colour and finish, so the company must market to both."
+    }
+   ],
+   "common": [
+    {
+     "q": "Who leads Pidilite?",
+     "a": "Sudhanshu Vats is Managing Director; Kavinder Singh is Joint Managing Director; Madhukar Parekh is Chairman."
+    },
+    {
+     "q": "What recent news caught your attention?",
+     "a": "For example: Revenue rose 20.9% to ₹4,298 crore; profit rose 7.2% to ₹626 crore."
+    },
+    {
+     "q": "Why Pidilite?",
+     "a": "Use the 'Why us?' draft and add your own reason."
+    }
+   ]
+  },
+  "why_us": "Fevicol is a classic example of turning a simple product into a loved brand. Pidilite still grew volumes 10.7% last quarter and stays close to carpenters and contractors. I want to learn how real field relationships build a brand, and contribute to [your role].",
+  "ask": [
+   "How does the company train and stay in touch with carpenters and contractors?",
+   "How is quick commerce changing the way your sales teams work?",
+   "What does success look like for a new joiner in the first six months?"
+  ],
+  "gd": [
+   {
+    "t": "Will quick commerce kill the kirana store?",
+    "for": "City shoppers like 10-minute delivery and app offers.",
+    "against": "Kiranas know their customers, give credit and still serve most of small-town India."
+   },
+   {
+    "t": "Should food brands print bigger health warnings on packs?",
+    "for": "Clear labels help people make healthy choices.",
+    "against": "One label can mislead; portion size and habits matter more."
+   }
+  ],
+  "avoid": [
+   "Don't call the company Fevicol; Fevicol is a brand of Pidilite.",
+   "Don't name Bharat Puri as MD; Sudhanshu Vats took over in April 2025.",
+   "Don't say profit rose 21%; that was revenue."
+  ],
+  "night": [
+   "Managing Director: Sudhanshu Vats",
+   "HQ: Mumbai · NSE: PIDILITIND",
+   "Revenue Q2 FY27: ₹4,298 cr (+20.9%)",
+   "Net profit Q2 FY27: ₹626 cr (+7.2%)",
+   "Volume growth: 10.7% (standalone, Q2 FY27)",
+   "Rivals: Asian Paints, Astral (adhesives), 3M India, Sika India",
+   "Read 2 headlines from the live news",
+   "Practise 'Why us?' in under 60 seconds",
+   "Keep 2 questions ready to ask them",
+   "Know your role's 3 key terms"
+  ]
+ },
+ "quiz": [
+  {
+   "q": "Who is Managing Director?",
+   "o": [
+    "Bharat Puri",
+    "Sudhanshu Vats",
+    "Madhukar Parekh"
+   ],
+   "a": 1
+  },
+  {
+   "q": "Which is a Pidilite brand?",
+   "o": [
+    "Araldite",
+    "Berger",
+    "Dr. Fixit"
+   ],
+   "a": 2
+  },
+  {
+   "q": "Volume growth in Q2 FY27 was:",
+   "o": [
+    "10.7%",
+    "1.7%",
+    "38%"
+   ],
+   "a": 0
+  },
+  {
+   "q": "Which cost jumped 38% in Q2 FY27?",
+   "o": [
+    "Rent",
+    "Material cost",
+    "Salaries"
+   ],
+   "a": 1
+  },
+  {
+   "q": "Pidilite is best known for:",
+   "o": [
+    "Tyres",
+    "Cement",
+    "Adhesives"
+   ],
+   "a": 2
+  }
+ ],
+ "checked": "25 Dec 2026"
+}

@@ -1,0 +1,924 @@
+{
+ "id": "infosys",
+ "name": "Infosys",
+ "short": "IF",
+ "color": "#007CC3",
+ "line": "Bengaluru IT services company known for strong governance, training and its Mysuru campus",
+ "sector": "IT services",
+ "hq": "Bengaluru, Karnataka",
+ "listed": "NSE: INFY · BSE: 500209 · NYSE: INFY",
+ "website": "https://www.infosys.com",
+ "news_query": "Infosys",
+ "src": {
+  "q2": {
+   "label": "Q2 FY27 results (Business Today)",
+   "url": "https://www.businesstoday.in/markets/stocks/story/infosys-q2-profit-rises-6-yoy-to-rs-7823-crore-announces-rs-26-dividend-per-share-563330-2026-10-23"
+  },
+  "q2b": {
+   "label": "Q2 FY27 results; guidance lowered (YourStory)",
+   "url": "https://yourstory.com/enterprise-story/2026/10/infosys-q2-net-profit-rises-ai-revenue-jumps-qoq"
+  },
+  "q2c": {
+   "label": "Shares fall as guidance is cut (Free Press Journal)",
+   "url": "https://www.freepressjournal.in/business/infosys-shares-fall-4-after-q2-results-revenue-growth-guidance-cut-to-1-2"
+  },
+  "fy": {
+   "label": "FY26 results (ThePrint / PTI)",
+   "url": "https://theprint.in/economy/infosys-q4-net-profit-rises-21-pc-to-rs-8501-crore-guides-1-5-3-5-pc-growth-for-fy27/2912624/"
+  },
+  "fyb": {
+   "label": "FY26 results (Yahoo Finance)",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/infosys-ltd-infy-q4-2026-070516803.html"
+  },
+  "ceo": {
+   "label": "Salil Parekh to step down in March 2027 (People Matters)",
+   "url": "https://www.peoplematters.in/news/leadership/salil-parekh-to-step-down-as-infosys-ceo-in-march-2027-after-nine-year-tenure-51169"
+  },
+  "ceo2": {
+   "label": "Ashiss Kumar Dash named CEO designate (Upstox)",
+   "url": "https://upstox.com/news/market-news/stocks/infosys-appoints-ashiss-kumar-dash-as-ceo-designate-all-you-need-to-know/article-197462/"
+  },
+  "csr": {
+   "label": "Top 10 companies for CSR 2025 (The CSR Journal)",
+   "url": "https://thecsrjournal.in/top-10-companies-corporate-social-responsibility-csr-sustainability-2025-ranking-india"
+  },
+  "hr": {
+   "label": "IT hiring compared, Q2 FY27 (People Matters)",
+   "url": "https://www.peoplematters.in/news/business/indian-it-hiring-in-q2-hcltech-adds-6450-employees-as-wipro-loses-6716-52954"
+  },
+  "wiki": {
+   "label": "Wikipedia (with citations)",
+   "url": "https://en.wikipedia.org/wiki/Infosys"
+  }
+ },
+ "tiles": [
+  {
+   "v": 178650,
+   "fmt": "cr",
+   "label": "Revenue FY26",
+   "sub": "Year to Mar 2026 · +9.6%",
+   "term": "Revenue"
+  },
+  {
+   "v": 29440,
+   "fmt": "cr",
+   "label": "Net profit FY26",
+   "sub": "Year to Mar 2026 · +10.2%",
+   "term": "Net profit"
+  },
+  {
+   "v": 332542,
+   "fmt": "num",
+   "label": "Employees",
+   "sub": "30 September 2026",
+   "term": "Headcount"
+  }
+ ],
+ "kpis": [
+  {
+   "v": "₹49,244 cr",
+   "k": "Revenue Q2 FY27",
+   "s": "+10.7%"
+  },
+  {
+   "v": "₹7,823 cr",
+   "k": "Net profit Q2 FY27",
+   "s": "+6.2%"
+  },
+  {
+   "v": "1–2%",
+   "k": "FY27 growth guidance",
+   "s": "cut from 1.5–3%"
+  },
+  {
+   "v": "$5.2 bn",
+   "k": "Large deals",
+   "s": "Q2 FY27"
+  }
+ ],
+ "brief": [
+  {
+   "t": "Seven engineers, including N. R. Narayana Murthy and Nandan Nilekani, started Infosys in 1981. Nilekani is Chairman.",
+   "s": [
+    "wiki"
+   ]
+  },
+  {
+   "t": "Leadership is changing: Salil Parekh is CEO & MD until 31 March 2027. Ashiss Kumar Dash is CEO designate and takes over on 1 April 2027.",
+   "s": [
+    "ceo",
+    "ceo2"
+   ]
+  },
+  {
+   "t": "Q2 FY27 revenue rose 10.7% in rupees to ₹49,244 crore and profit 6.2% to ₹7,823 crore.",
+   "s": [
+    "q2",
+    "q2b"
+   ]
+  },
+  {
+   "t": "It cut its FY27 growth guidance to 1–2% in constant currency, and the share fell.",
+   "s": [
+    "q2b",
+    "q2c"
+   ]
+  },
+  {
+   "t": "FY26 profit rose about 10% to ₹29,440 crore.",
+   "s": [
+    "fy",
+    "fyb"
+   ]
+  }
+ ],
+ "timeline": [
+  {
+   "y": "1981",
+   "t": "Seven engineers start Infosys.",
+   "s": [
+    "wiki"
+   ]
+  },
+  {
+   "y": "Feb 1993",
+   "t": "Sells shares to the public.",
+   "s": [
+    "wiki"
+   ]
+  },
+  {
+   "y": "Mar 1999",
+   "t": "First Indian company to list on Nasdaq.",
+   "s": [
+    "wiki"
+   ]
+  },
+  {
+   "y": "Jan 2018",
+   "t": "Salil Parekh becomes CEO & MD.",
+   "s": [
+    "wiki"
+   ]
+  },
+  {
+   "y": "Jul 2026",
+   "t": "Ashiss Kumar Dash is named CEO designate.",
+   "s": [
+    "ceo",
+    "ceo2"
+   ]
+  },
+  {
+   "y": "Oct 2026",
+   "t": "Cuts its growth guidance for FY27.",
+   "s": [
+    "q2b",
+    "q2c"
+   ]
+  }
+ ],
+ "model": {
+  "how": "Infosys helps global companies with software, cloud, AI and business processes. Teams in India and abroad do the work, and clients pay by project, team or result. Its product Finacle is used by banks.",
+  "flow": [
+   "Wins projects from global clients",
+   "Teams in India and abroad deliver",
+   "Earns fees, mostly in dollars and euros",
+   "Profit after salaries, training and technology"
+  ],
+  "facts": [
+   {
+    "k": "Operating margin Q2 FY27",
+    "v": "21.0%",
+    "term": "Operating margin",
+    "s": [
+     "q2",
+     "q2c"
+    ]
+   },
+   {
+    "k": "Growth in constant currency Q2",
+    "v": "+1.5%",
+    "term": "Constant currency",
+    "s": [
+     "q2"
+    ]
+   }
+  ]
+ },
+ "industry": {
+  "regulator": "No single regulator; MeitY (IT and data rules), data-protection law, and SEBI for the listed company",
+  "points": [
+   "Generative AI is the big change: clients want faster work at a lower price, but also new AI projects.",
+   "Growth in constant currency has been slow, so rupee growth can look better than the real picture.",
+   "Infosys said weak conditions in North America and some sectors led it to lower guidance."
+  ],
+  "s": [
+   "q2b"
+  ]
+ },
+ "people": [
+  {
+   "ini": "SP",
+   "name": "Salil Parekh",
+   "role": "CEO & MD",
+   "since": "since Jan 2018, until 31 Mar 2027",
+   "note": "Longest-serving non-founder CEO of Infosys.",
+   "s": [
+    "ceo",
+    "wiki"
+   ]
+  },
+  {
+   "ini": "AD",
+   "name": "Ashiss Kumar Dash",
+   "role": "CEO Designate",
+   "since": "takes over 1 Apr 2027",
+   "note": "With Infosys for about 31 years.",
+   "s": [
+    "ceo",
+    "ceo2"
+   ]
+  },
+  {
+   "ini": "NN",
+   "name": "Nandan Nilekani",
+   "role": "Chairman",
+   "since": "",
+   "note": "Co-founder; also known for Aadhaar.",
+   "s": [
+    "wiki"
+   ]
+  }
+ ],
+ "people_changes": [
+  {
+   "t": "The company announced on 23 July 2026 that Ashiss Kumar Dash will succeed Salil Parekh.",
+   "s": [
+    "ceo",
+    "ceo2"
+   ]
+  }
+ ],
+ "numbers": {
+  "fy": "FY 2025-26 (year to 31 Mar 2026, consolidated)",
+  "rows": [
+   {
+    "k": "Revenue FY26",
+    "v": "₹1,78,650 cr (+9.6%)",
+    "term": "Revenue",
+    "s": [
+     "fy",
+     "fyb"
+    ]
+   },
+   {
+    "k": "Net profit FY26",
+    "v": "₹29,440 cr (+10.2%)",
+    "term": "Net profit",
+    "s": [
+     "fy",
+     "fyb"
+    ]
+   },
+   {
+    "k": "Large deals FY26",
+    "v": "$14.9 bn",
+    "term": "TCV",
+    "s": [
+     "fy",
+     "fyb"
+    ]
+   },
+   {
+    "k": "Attrition FY26",
+    "v": "12.6%",
+    "term": "Attrition",
+    "s": [
+     "fyb"
+    ]
+   },
+   {
+    "k": "Net profit Q2 FY27",
+    "v": "₹7,823 cr (+6.2%)",
+    "term": "Net profit",
+    "s": [
+     "q2",
+     "q2b"
+    ]
+   }
+  ],
+  "latest": {
+   "label": "Latest quarter: Q2 FY27 (Jul–Sep 2026, consolidated)",
+   "points": [
+    {
+     "t": "Profit rose 6.2% to ₹7,823 crore; revenue rose 10.7% to ₹49,244 crore.",
+     "s": [
+      "q2",
+      "q2b"
+     ],
+     "term": "Net profit"
+    },
+    {
+     "t": "Growth guidance for FY27 was cut to 1–2%.",
+     "s": [
+      "q2b",
+      "q2c"
+     ],
+     "term": "Guidance"
+    },
+    {
+     "t": "AI revenue rose 29% over the previous quarter.",
+     "s": [
+      "q2b"
+     ],
+     "term": "Generative AI"
+    }
+   ]
+  },
+  "say": "Infosys profit grew 6% last quarter, but it cut its growth guidance to 1–2%, and a new CEO takes over in April 2027."
+ },
+ "rivals": {
+  "metric": "Main competitors",
+  "names": [
+   "TCS",
+   "Accenture",
+   "Cognizant",
+   "HCLTech",
+   "Wipro"
+  ],
+  "note": "TCS is larger in India; Accenture and Cognizant compete for the same global clients."
+ },
+ "network": {
+  "rows": [
+   {
+    "k": "Employees (Sep 2026)",
+    "v": "3,32,542"
+   },
+   {
+    "k": "Founded",
+    "v": "1981"
+   },
+   {
+    "k": "Head office",
+    "v": "Bengaluru"
+   }
+  ],
+  "local": "Infosys has a centre in Mohali, close to Chandigarh. Business-process, HR and finance roles suit Management Students.",
+  "s": [
+   "hr",
+   "wiki"
+  ]
+ },
+ "employer": {
+  "rows": [
+   {
+    "k": "Employees (Sep 2026)",
+    "v": "3,32,542"
+   },
+   {
+    "k": "Voluntary attrition",
+    "v": "12.7%"
+   }
+  ],
+  "note": "From Q2 FY27 results, as compared by People Matters."
+ },
+ "csr": {
+  "t": "Infosys Foundation and the company support education, health care and the environment. Infosys is among India's top CSR spenders.",
+  "s": [
+   "csr"
+  ]
+ },
+ "swot": {
+  "s": [
+   {
+    "t": "Trusted brand with strong training",
+    "s": [
+     "wiki"
+    ]
+   },
+   {
+    "t": "Large deals of $5.2 billion in Q2 FY27",
+    "s": [
+     "q2c"
+    ]
+   }
+  ],
+  "w": [
+   {
+    "t": "Low growth guidance of 1–2%",
+    "s": [
+     "q2b",
+     "q2c"
+    ]
+   },
+   {
+    "t": "High dependence on North America",
+    "s": [
+     "q2b"
+    ]
+   }
+  ],
+  "o": [
+   {
+    "t": "AI revenue growing fast",
+    "s": [
+     "q2b"
+    ]
+   },
+   {
+    "t": "New CEO with a fresh plan",
+    "s": [
+     "ceo2"
+    ]
+   }
+  ],
+  "t": [
+   {
+    "t": "Clients cutting budgets",
+    "s": [
+     "q2b"
+    ]
+   },
+   {
+    "t": "AI reducing routine work",
+    "s": [
+     "ceo"
+    ]
+   }
+  ]
+ },
+ "bcg": null,
+ "bcg_note": "A BCG matrix needs share and growth for each service line from one official source, so we don't plot one. In interviews, compare AI work, cloud, consulting and older maintenance work.",
+ "frameworks": {
+  "porter": [
+   {
+    "k": "Rivalry",
+    "v": "Very high. Indian and global IT firms bid for the same contracts."
+   },
+   {
+    "k": "New entrants",
+    "v": "Medium. Starting is easy, but winning large global clients is hard."
+   },
+   {
+    "k": "Substitutes",
+    "v": "Rising. Clients' own centres in India and AI tools."
+   },
+   {
+    "k": "Buyer power",
+    "v": "High. Big clients negotiate hard on price."
+   },
+   {
+    "k": "Supplier power",
+    "v": "Medium. Skilled people and cloud partners matter most."
+   }
+  ],
+  "pestle": [
+   {
+    "k": "Political",
+    "v": "US visa and trade rules."
+   },
+   {
+    "k": "Economic",
+    "v": "Client budgets fall when the US or Europe slows."
+   },
+   {
+    "k": "Social",
+    "v": "Demand for new skills and flexible work."
+   },
+   {
+    "k": "Technological",
+    "v": "Generative AI, cloud and cyber security."
+   },
+   {
+    "k": "Legal",
+    "v": "Data privacy, contracts and AI rules."
+   },
+   {
+    "k": "Environmental",
+    "v": "Green data centres and net-zero targets."
+   }
+  ],
+  "fourp": [
+   {
+    "k": "Product",
+    "v": "Software services, cloud, AI, consulting, engineering and platforms."
+   },
+   {
+    "k": "Price",
+    "v": "Per person, fixed price or outcome-based."
+   },
+   {
+    "k": "Place",
+    "v": "Delivery centres in India and offices near clients."
+   },
+   {
+    "k": "Promotion",
+    "v": "Client events, analyst ratings and case studies."
+   }
+  ],
+  "ansoff": [
+   {
+    "k": "Market penetration",
+    "v": "More work from current clients."
+   },
+   {
+    "k": "Market development",
+    "v": "New countries and mid-size clients."
+   },
+   {
+    "k": "Product development",
+    "v": "AI services and platforms."
+   },
+   {
+    "k": "Diversification",
+    "v": "Data centres, chips or software products."
+   }
+  ],
+  "note": "Framework views are analysis built from the verified facts on this page, not company statements."
+ },
+ "glossary": {
+  "Revenue": "Total money earned from the business in a period, before costs.",
+  "Net profit": "What is left after all costs and taxes. The company's final earnings.",
+  "Consolidated": "Figures for the company together with its subsidiaries. 'Standalone' means the parent company alone.",
+  "EBITDA margin": "Operating profit before interest, tax and depreciation, as a % of sales. Shows how efficiently the core business runs.",
+  "Market share": "A company's sales as a % of the total sales of its industry.",
+  "Dividend": "Part of the profit paid to shareholders, per share.",
+  "Exceptional items": "One-time gains or costs, like selling a business. Remove them to see how the normal business is doing.",
+  "Attrition": "The % of employees who leave in a year. Also called employee turnover.",
+  "Volume growth": "Growth in the number of units sold, not just higher prices. The best sign of real demand.",
+  "Input costs": "What the company pays for raw materials, packing and fuel. When these rise faster than prices, margins fall.",
+  "Demerger": "Separating one business into a new, independent company.",
+  "BRSR": "Business Responsibility and Sustainability Report: an official yearly report on people, environment and governance that big listed companies must publish.",
+  "TCV": "Total Contract Value: the full value of deals signed in a period. It shows future work.",
+  "Constant currency": "Growth after removing the effect of exchange rates. It shows the real growth.",
+  "Operating margin": "Operating profit as a % of revenue. In IT, mainly decided by salaries, utilisation and pricing.",
+  "Utilisation": "The % of employees working on client projects at a time.",
+  "Bench": "Employees who are waiting for a project.",
+  "Guidance": "The company's own estimate of its growth for the coming quarter or year.",
+  "Headcount": "The total number of employees.",
+  "BFSI": "Banking, Financial Services and Insurance, the biggest client group for Indian IT.",
+  "GCC": "Global Capability Centre: an office a foreign company opens in India to do its own technology and business work.",
+  "Offshoring": "Doing a client's work from another country, such as India, at a lower cost.",
+  "Generative AI": "AI that creates text, code or images. It speeds up work and changes how IT projects are priced.",
+  "Buyback": "When a company buys its own shares from shareholders, returning cash to them."
+ },
+ "roles": {
+  "Finance": {
+   "measured": [
+    "Project margin",
+    "Billing on time",
+    "Forecast accuracy"
+   ],
+   "skills": [
+    "Excel",
+    "Revenue and margin analysis",
+    "Foreign-exchange basics"
+   ],
+   "tip": "Know revenue, margin and why constant-currency growth matters.",
+   "kv": [
+    {
+     "k": "Revenue Q2 FY27",
+     "v": "₹49,244 cr",
+     "term": "Revenue"
+    },
+    {
+     "k": "Net profit Q2 FY27",
+     "v": "₹7,823 cr",
+     "term": "Net profit"
+    },
+    {
+     "k": "FY27 growth guidance",
+     "v": "1–2%",
+     "term": "Guidance"
+    },
+    {
+     "k": "Large deals",
+     "v": "$5.2 bn",
+     "term": "TCV"
+    }
+   ]
+  },
+  "Marketing": {
+   "measured": [
+    "Qualified leads",
+    "Win support",
+    "Brand visibility"
+   ],
+   "skills": [
+    "B2B marketing",
+    "Content writing",
+    "Research"
+   ],
+   "tip": "Learn how business-to-business marketing differs from selling to consumers.",
+   "kv": [
+    {
+     "k": "Revenue Q2 FY27",
+     "v": "₹49,244 cr",
+     "term": "Revenue"
+    },
+    {
+     "k": "Net profit Q2 FY27",
+     "v": "₹7,823 cr",
+     "term": "Net profit"
+    },
+    {
+     "k": "FY27 growth guidance",
+     "v": "1–2%",
+     "term": "Guidance"
+    },
+    {
+     "k": "Large deals",
+     "v": "$5.2 bn",
+     "term": "TCV"
+    }
+   ]
+  },
+  "HR": {
+   "measured": [
+    "Time to hire",
+    "Attrition",
+    "Training completion"
+   ],
+   "skills": [
+    "Talent acquisition",
+    "HR analytics",
+    "Learning platforms"
+   ],
+   "tip": "Know headcount and attrition, and talk about re-skilling people for AI.",
+   "kv": [
+    {
+     "k": "Revenue Q2 FY27",
+     "v": "₹49,244 cr",
+     "term": "Revenue"
+    },
+    {
+     "k": "Leader",
+     "v": "Salil Parekh"
+    },
+    {
+     "k": "HQ",
+     "v": "Bengaluru"
+    },
+    {
+     "k": "Sector",
+     "v": "IT services"
+    }
+   ]
+  },
+  "Sales": {
+   "measured": [
+    "Deals won",
+    "Revenue per account",
+    "Pipeline"
+   ],
+   "skills": [
+    "Proposal writing",
+    "Presentation",
+    "Negotiation"
+   ],
+   "tip": "Non-tech graduates often start in pre-sales, inside sales or bid support. Know what an RFP is.",
+   "kv": [
+    {
+     "k": "Revenue Q2 FY27",
+     "v": "₹49,244 cr",
+     "term": "Revenue"
+    },
+    {
+     "k": "Leader",
+     "v": "Salil Parekh"
+    },
+    {
+     "k": "HQ",
+     "v": "Bengaluru"
+    },
+    {
+     "k": "Sector",
+     "v": "IT services"
+    }
+   ]
+  },
+  "Operations": {
+   "measured": [
+    "Service-level targets",
+    "Process accuracy",
+    "Automation savings"
+   ],
+   "skills": [
+    "Process mapping",
+    "Excel or Power BI",
+    "Project coordination"
+   ],
+   "tip": "Business-process, PMO and analyst roles suit Management Students. Give one process you improved.",
+   "kv": [
+    {
+     "k": "Revenue Q2 FY27",
+     "v": "₹49,244 cr",
+     "term": "Revenue"
+    },
+    {
+     "k": "Leader",
+     "v": "Salil Parekh"
+    },
+    {
+     "k": "HQ",
+     "v": "Bengaluru"
+    },
+    {
+     "k": "Sector",
+     "v": "IT services"
+    }
+   ]
+  },
+  "Other": {
+   "measured": [
+    "Depends on the role"
+   ],
+   "skills": [
+    "Business basics",
+    "Communication",
+    "Excel"
+   ],
+   "tip": "Pick a role above to see role-specific preparation.",
+   "kv": [
+    {
+     "k": "Revenue Q2 FY27",
+     "v": "₹49,244 cr",
+     "term": "Revenue"
+    },
+    {
+     "k": "Leader",
+     "v": "Salil Parekh"
+    },
+    {
+     "k": "HQ",
+     "v": "Bengaluru"
+    },
+    {
+     "k": "Sector",
+     "v": "IT services"
+    }
+   ]
+  }
+ },
+ "interview": {
+  "steps_label": "Commonly reported by students for campus hiring. Not published officially, so confirm with your placement cell.",
+  "steps": [
+   {
+    "t": "Online test",
+    "d": "Aptitude, reasoning and English"
+   },
+   {
+    "t": "Group discussion",
+    "d": "For some roles, such as management trainee"
+   },
+   {
+    "t": "Personal interview",
+    "d": "Role knowledge, the company and HR questions"
+   }
+  ],
+  "questions": {
+   "Finance": [
+    {
+     "q": "Why did the share fall when profit rose 6%?",
+     "a": "The company cut its growth guidance to 1–2%. Investors care more about future growth than past profit."
+    },
+    {
+     "q": "Why is constant-currency growth of 1.5% different from 10.7% in rupees?",
+     "a": "The rupee became weaker, so dollar income looks bigger in rupees. Constant currency removes this effect."
+    }
+   ],
+   "Marketing": [
+    {
+     "q": "How would you present Infosys AI services to a retail client?",
+     "a": "Start with one problem, such as stock-outs, show a small pilot, measure savings and then scale."
+    },
+    {
+     "q": "What is employer branding, and how does Infosys use it?",
+     "a": "It is the company's image as a workplace. The Mysuru training campus and stable culture attract freshers."
+    }
+   ],
+   "HR": [
+    {
+     "q": "How would you re-skill employees for AI at Infosys?",
+     "a": "Map current skills, set short learning paths, give real project practice and link certificates to better roles."
+    }
+   ],
+   "Sales": [
+    {
+     "q": "What is an RFP and what would you do when you receive one?",
+     "a": "A Request for Proposal is a client's written need. Read it, list questions, build a team, prepare solution and price, and submit before the deadline."
+    }
+   ],
+   "Operations": [
+    {
+     "q": "How would you improve a slow business process for a client?",
+     "a": "Map each step, find delays and rework, remove or automate steps, test with a small team and measure the time saved."
+    }
+   ],
+   "Other": [
+    {
+     "q": "What can Management Students do in an IT company?",
+     "a": "Business analyst, pre-sales, project support, HR, finance, marketing and process operations roles, all working with technical teams."
+    }
+   ],
+   "common": [
+    {
+     "q": "Who leads Infosys?",
+     "a": "Salil Parekh is CEO & MD; Ashiss Kumar Dash is CEO Designate; Nandan Nilekani is Chairman."
+    },
+    {
+     "q": "What recent news caught your attention?",
+     "a": "For example: Profit rose 6.2% to ₹7,823 crore; revenue rose 10.7% to ₹49,244 crore."
+    },
+    {
+     "q": "Why Infosys?",
+     "a": "Use the 'Why us?' draft and add your own reason."
+    }
+   ]
+  },
+  "why_us": "Infosys showed that an Indian company can be global and still be known for clean governance and learning. With AI work growing quickly and a new CEO coming, it is a good time to join. I want to learn, stay curious and contribute to [your role].",
+  "ask": [
+   "How is the company preparing teams for the CEO change in April 2027?",
+   "How is AI changing entry-level roles in your teams?",
+   "What does success look like for a new joiner in the first six months?"
+  ],
+  "gd": [
+   {
+    "t": "Will AI reduce IT jobs in India?",
+    "for": "Routine coding, testing and support can be automated.",
+    "against": "New work in AI, data, security and consulting will need trained people."
+   },
+   {
+    "t": "Work from office or hybrid work?",
+    "for": "Office helps freshers learn faster and build teams.",
+    "against": "Hybrid saves travel time and widens hiring to small towns."
+   }
+  ],
+  "avoid": [
+   "Don't say Ashiss Kumar Dash is already CEO; he takes over on 1 April 2027.",
+   "Don't quote old guidance of 1.5–3%; it is now 1–2%.",
+   "Don't say Narayana Murthy is Chairman; Nandan Nilekani is."
+  ],
+  "night": [
+   "CEO & MD: Salil Parekh",
+   "HQ: Bengaluru · NSE: INFY",
+   "Revenue Q2 FY27: ₹49,244 cr (+10.7%)",
+   "Net profit Q2 FY27: ₹7,823 cr (+6.2%)",
+   "FY27 growth guidance: 1–2% (cut from 1.5–3%)",
+   "Rivals: TCS, Accenture, Cognizant, HCLTech",
+   "Read 2 headlines from the live news",
+   "Practise 'Why us?' in under 60 seconds",
+   "Keep 2 questions ready to ask them",
+   "Know your role's 3 key terms"
+  ]
+ },
+ "quiz": [
+  {
+   "q": "Who will be CEO from April 2027?",
+   "o": [
+    "Salil Parekh",
+    "Ashiss Kumar Dash",
+    "Nandan Nilekani"
+   ],
+   "a": 1
+  },
+  {
+   "q": "Infosys was started in:",
+   "o": [
+    "1968",
+    "1991",
+    "1981"
+   ],
+   "a": 2
+  },
+  {
+   "q": "FY27 growth guidance is now:",
+   "o": [
+    "1–2%",
+    "5–7%",
+    "10–12%"
+   ],
+   "a": 0
+  },
+  {
+   "q": "Who is Chairman?",
+   "o": [
+    "Narayana Murthy",
+    "Nandan Nilekani",
+    "Rishad Premji"
+   ],
+   "a": 1
+  },
+  {
+   "q": "Its head office is in:",
+   "o": [
+    "Hyderabad",
+    "Pune",
+    "Bengaluru"
+   ],
+   "a": 2
+  }
+ ],
+ "checked": "25 Dec 2026"
+}

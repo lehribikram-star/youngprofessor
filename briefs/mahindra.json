@@ -1,0 +1,885 @@
+{
+ "id": "mahindra",
+ "name": "Mahindra & Mahindra",
+ "short": "MM",
+ "color": "#E31837",
+ "line": "Maker of SUVs like Scorpio, XUV700 and Thar, and one of the world's largest tractor makers",
+ "sector": "Automobiles",
+ "hq": "Mumbai, Maharashtra",
+ "listed": "NSE: M&M · BSE: 500520",
+ "website": "https://www.mahindra.com",
+ "news_query": "Mahindra & Mahindra",
+ "src": {
+  "q2": {
+   "label": "Q2 FY27 profit up 25% (NewsBytes)",
+   "url": "https://www.newsbytesapp.com/news/business/m-m-q2-profit-jumps-25-to-4-588-crore/story"
+  },
+  "q2b": {
+   "label": "Five launches planned by June 2027; Q2 numbers (Autocar Professional)",
+   "url": "https://www.autocarpro.in/news/mahindra-plans-five-new-vehicle-launches-including-suvs-and-lcvs-by-june-2027-135758"
+  },
+  "q2c": {
+   "label": "Tractor outlook cut after weak monsoon (Autocar Professional)",
+   "url": "https://www.autocarpro.in/news/mahindra-cuts-fy27-tractor-industry-growth-outlook-to-flat-amid-weak-monsoon-rising-costs-135755"
+  },
+  "q2d": {
+   "label": "Weekly wrap: capacity and tractor volumes (Autocar Professional)",
+   "url": "https://www.autocarpro.in/news/weekly-news-wrap-tata-raises-iveco-stake-mahindra-accelerates-expansion-bosch-eyes-chip-growth-135825"
+  },
+  "fy": {
+   "label": "Q4 and FY26 results (Mahindra, official)",
+   "url": "https://www.mahindra.com/news-room/press-release/en/m-and-m-results-q4-f26-and-fy26"
+  },
+  "fyb": {
+   "label": "FY26 results (Groww)",
+   "url": "https://groww.in/blog/mahindra-and-mahindra-q4-results"
+  },
+  "ceo": {
+   "label": "Five years of Anish Shah (Business Today)",
+   "url": "https://www.businesstoday.in/latest/corporate/story/from-capital-allocation-discipline-to-bold-bets-how-anish-shah-steered-mahindra-group-over-last-5-years-523945-2026-04-03"
+  },
+  "rank": {
+   "label": "M&M passes Hyundai to become no. 2 in FY26 (Business Today)",
+   "url": "https://www.businesstoday.in/latest/corporate/story/car-sales-jump-8-to-hit-record-47-lakh-vehicles-in-fy26-523608-2026-04-01"
+  },
+  "csr": {
+   "label": "CSR report: Nanhi Kali (The CSR Journal)",
+   "url": "https://thecsrjournal.in/mahindra-csr-corporate-social-responsibility-activities-report"
+  },
+  "wiki": {
+   "label": "Wikipedia (with citations)",
+   "url": "https://en.wikipedia.org/wiki/Mahindra_%26_Mahindra"
+  }
+ },
+ "tiles": [
+  {
+   "v": 198639,
+   "fmt": "cr",
+   "label": "Revenue FY26",
+   "sub": "Year to Mar 2026 · +25%",
+   "term": "Revenue"
+  },
+  {
+   "v": 17099,
+   "fmt": "cr",
+   "label": "Net profit FY26",
+   "sub": "Year to Mar 2026 · +32%",
+   "term": "Net profit"
+  },
+  {
+   "v": 4588,
+   "fmt": "cr",
+   "label": "Net profit Q2 FY27",
+   "sub": "Jul–Sep 2026 · +25%",
+   "term": "Net profit"
+  }
+ ],
+ "kpis": [
+  {
+   "v": "₹57,553 cr",
+   "k": "Revenue Q2 FY27",
+   "s": "+25%"
+  },
+  {
+   "v": "₹4,588 cr",
+   "k": "Net profit Q2 FY27",
+   "s": "+25%"
+  },
+  {
+   "v": "23,345",
+   "k": "Electric SUVs sold",
+   "s": "India, Q2 FY27"
+  },
+  {
+   "v": "43.6%",
+   "k": "Tractor market share",
+   "s": "FY26"
+  }
+ ],
+ "brief": [
+  {
+   "t": "Started in 1945, M&M makes SUVs, tractors, small trucks and electric three-wheelers. The group also has finance, IT and holiday businesses.",
+   "s": [
+    "wiki",
+    "fy"
+   ]
+  },
+  {
+   "t": "Anish Shah is Group CEO & MD, the first from outside the family; Rajesh Jejurikar heads auto and farm.",
+   "s": [
+    "ceo",
+    "q2b"
+   ]
+  },
+  {
+   "t": "In FY26 it passed Hyundai to become India's second-largest carmaker, selling 6.6 lakh SUVs.",
+   "s": [
+    "rank"
+   ]
+  },
+  {
+   "t": "Q2 FY27 profit rose 25% to ₹4,588 crore on revenue of ₹57,553 crore, led by SUVs.",
+   "s": [
+    "q2",
+    "q2b"
+   ]
+  },
+  {
+   "t": "Tractors slowed: a weak monsoon and costly farm inputs hurt demand and margins.",
+   "s": [
+    "q2c",
+    "q2d"
+   ]
+  }
+ ],
+ "timeline": [
+  {
+   "y": "1945",
+   "t": "Starts as Mahindra & Mohammed.",
+   "s": [
+    "wiki"
+   ]
+  },
+  {
+   "y": "Apr 2021",
+   "t": "Anish Shah becomes Group CEO & MD.",
+   "s": [
+    "ceo"
+   ]
+  },
+  {
+   "y": "FY26",
+   "t": "Becomes India's second-largest carmaker.",
+   "s": [
+    "rank"
+   ]
+  },
+  {
+   "y": "Nov 2026",
+   "t": "Q2 FY27 profit rises 25%.",
+   "s": [
+    "q2"
+   ]
+  },
+  {
+   "y": "By Jun 2027",
+   "t": "Plans five new launches, including SUVs.",
+   "s": [
+    "q2b"
+   ]
+  }
+ ],
+ "model": {
+  "how": "Mahindra sells SUVs and small trucks to families and businesses, and tractors to farmers, through dealers. It also earns from finance, IT (Tech Mahindra), holidays and logistics. SUVs now bring the fastest growth.",
+  "flow": [
+   "Designs SUVs, trucks and tractors",
+   "Builds them in Indian plants",
+   "Sells through dealers, with finance support",
+   "Adds income from finance and IT companies"
+  ],
+  "facts": [
+   {
+    "k": "Auto revenue FY26",
+    "v": "₹1,17,834 cr (+30%)",
+    "term": "Revenue",
+    "s": [
+     "fy"
+    ]
+   },
+   {
+    "k": "Farm revenue FY26",
+    "v": "₹42,568 cr",
+    "term": "Revenue",
+    "s": [
+     "fy"
+    ]
+   }
+  ]
+ },
+ "industry": {
+  "regulator": "Ministry of Road Transport & Highways (safety and emission rules); SEBI for the listed company",
+  "points": [
+   "Lower GST from September 2025 made many vehicles cheaper and lifted demand.",
+   "Raw material costs rose in 2026, so many makers raised prices while margins came under pressure.",
+   "Tractor sales follow the monsoon and farm incomes; the company now expects a flat tractor market in FY27."
+  ],
+  "s": [
+   "q2c"
+  ]
+ },
+ "people": [
+  {
+   "ini": "AS",
+   "name": "Anish Shah",
+   "role": "Group CEO & Managing Director",
+   "since": "since Apr 2021",
+   "note": "Closed or sold 15 weak businesses and focused on returns.",
+   "s": [
+    "ceo"
+   ]
+  },
+  {
+   "ini": "RJ",
+   "name": "Rajesh Jejurikar",
+   "role": "Executive Director & CEO, Auto and Farm",
+   "since": "",
+   "note": "Leads SUVs, tractors and EVs.",
+   "s": [
+    "q2b"
+   ]
+  },
+  {
+   "ini": "AM",
+   "name": "Anand Mahindra",
+   "role": "Chairman, Mahindra Group",
+   "since": "",
+   "note": "The public face of the group.",
+   "s": [
+    "wiki"
+   ]
+  }
+ ],
+ "people_changes": [],
+ "numbers": {
+  "fy": "FY 2025-26 (year to 31 Mar 2026, consolidated)",
+  "rows": [
+   {
+    "k": "Revenue FY26",
+    "v": "₹1,98,639 cr (+25%)",
+    "term": "Revenue",
+    "s": [
+     "fy",
+     "fyb"
+    ]
+   },
+   {
+    "k": "Net profit FY26",
+    "v": "₹17,099 cr (+32%)",
+    "term": "Net profit",
+    "s": [
+     "fy",
+     "fyb"
+    ]
+   },
+   {
+    "k": "Dividend FY26",
+    "v": "₹33 per share",
+    "term": "Dividend",
+    "s": [
+     "fy"
+    ]
+   },
+   {
+    "k": "Revenue Q2 FY27",
+    "v": "₹57,553 cr (+25%)",
+    "term": "Revenue",
+    "s": [
+     "q2"
+    ]
+   },
+   {
+    "k": "Net profit Q2 FY27",
+    "v": "₹4,588 cr (+25%)",
+    "term": "Net profit",
+    "s": [
+     "q2",
+     "q2b"
+    ]
+   }
+  ],
+  "latest": {
+   "label": "Latest quarter: Q2 FY27 (Jul–Sep 2026, consolidated)",
+   "points": [
+    {
+     "t": "Profit rose 25% to ₹4,588 crore on revenue of ₹57,553 crore.",
+     "s": [
+      "q2",
+      "q2b"
+     ],
+     "term": "Net profit"
+    },
+    {
+     "t": "23,345 electric SUVs were billed, 12.7% of its SUV volumes.",
+     "s": [
+      "q2b"
+     ],
+     "term": "EV"
+    },
+    {
+     "t": "Tractor volumes fell 6% to about 1.16 lakh.",
+     "s": [
+      "q2d"
+     ],
+     "term": "Wholesale"
+    }
+   ]
+  },
+  "say": "Mahindra's profit grew 25% last quarter on strong SUV sales, even though a weak monsoon slowed its tractor business."
+ },
+ "rivals": {
+  "metric": "Main competitors",
+  "names": [
+   "Tata Motors",
+   "Maruti Suzuki",
+   "Hyundai Motor India",
+   "TAFE",
+   "Escorts Kubota"
+  ],
+  "note": "Carmakers compete in SUVs; TAFE, Escorts Kubota and John Deere compete in tractors."
+ },
+ "network": {
+  "rows": [
+   {
+    "k": "SUV capacity (Sep 2026)",
+    "v": "68,000 a month"
+   },
+   {
+    "k": "Tractor share FY26",
+    "v": "43.6%"
+   },
+   {
+    "k": "Head office",
+    "v": "Mumbai"
+   }
+  ],
+  "local": "Punjab and Haryana are key tractor markets, and Mahindra's Swaraj tractor business is based in Mohali. Good place to look for sales and operations roles.",
+  "s": [
+   "q2d",
+   "fy"
+  ]
+ },
+ "employer": null,
+ "csr": {
+  "t": "Project Nanhi Kali supports the education of underprivileged girls through after-school learning. Mahindra Pride Schools train young people for jobs.",
+  "s": [
+   "csr"
+  ]
+ },
+ "swot": {
+  "s": [
+   {
+    "t": "Leader in tractors with 43.6% share in FY26",
+    "s": [
+     "fy"
+    ]
+   },
+   {
+    "t": "Fast-growing SUVs; now no. 2 carmaker",
+    "s": [
+     "rank"
+    ]
+   }
+  ],
+  "w": [
+   {
+    "t": "Farm profit fell in Q2 FY27",
+    "s": [
+     "q2c"
+    ]
+   },
+   {
+    "t": "Depends on SUVs for growth",
+    "s": [
+     "q2b"
+    ]
+   }
+  ],
+  "o": [
+   {
+    "t": "Electric SUVs already 12.7% of SUV volume",
+    "s": [
+     "q2b"
+    ]
+   },
+   {
+    "t": "Five launches by June 2027",
+    "s": [
+     "q2b"
+    ]
+   }
+  ],
+  "t": [
+   {
+    "t": "Weak monsoon and farm incomes",
+    "s": [
+     "q2c"
+    ]
+   },
+   {
+    "t": "Many new SUV and EV rivals",
+    "s": [
+     "q2b"
+    ]
+   }
+  ]
+ },
+ "bcg": null,
+ "bcg_note": "A BCG matrix needs growth and relative share for each vehicle segment from one official source, so we don't plot one. In interviews, compare which segment is growing fastest.",
+ "frameworks": {
+  "porter": [
+   {
+    "k": "Rivalry",
+    "v": "Very high. Many brands launch new models every year."
+   },
+   {
+    "k": "New entrants",
+    "v": "Medium. Factories and dealer networks cost a lot, but EV makers are entering."
+   },
+   {
+    "k": "Substitutes",
+    "v": "Medium. Used vehicles, public transport and cabs."
+   },
+   {
+    "k": "Buyer power",
+    "v": "High. Buyers compare price, mileage and offers online."
+   },
+   {
+    "k": "Supplier power",
+    "v": "Medium. Steel, batteries and chips can become costly or scarce."
+   }
+  ],
+  "pestle": [
+   {
+    "k": "Political",
+    "v": "GST rates, EV incentives and trade deals."
+   },
+   {
+    "k": "Economic",
+    "v": "Loan rates, fuel prices and incomes drive demand."
+   },
+   {
+    "k": "Social",
+    "v": "People prefer SUVs, premium bikes and connected features."
+   },
+   {
+    "k": "Technological",
+    "v": "EVs, hybrids, software and driver-assistance features."
+   },
+   {
+    "k": "Legal",
+    "v": "Emission, safety and recycling rules."
+   },
+   {
+    "k": "Environmental",
+    "v": "Pressure to cut pollution and use cleaner fuel."
+   }
+  ],
+  "fourp": [
+   {
+    "k": "Product",
+    "v": "Models for different budgets, with petrol, CNG, hybrid or electric options."
+   },
+   {
+    "k": "Price",
+    "v": "Entry to premium price points, plus finance and exchange offers."
+   },
+   {
+    "k": "Place",
+    "v": "Dealers, service centres and online booking."
+   },
+   {
+    "k": "Promotion",
+    "v": "Launch events, cricket, test drives and festive offers."
+   }
+  ],
+  "ansoff": [
+   {
+    "k": "Market penetration",
+    "v": "More dealers and better finance offers."
+   },
+   {
+    "k": "Market development",
+    "v": "Exports and small towns."
+   },
+   {
+    "k": "Product development",
+    "v": "New EVs, SUVs or premium models."
+   },
+   {
+    "k": "Diversification",
+    "v": "Finance, charging and used vehicles."
+   }
+  ],
+  "note": "Framework views are analysis built from the verified facts on this page, not company statements."
+ },
+ "glossary": {
+  "Revenue": "Total money earned from the business in a period, before costs.",
+  "Net profit": "What is left after all costs and taxes. The company's final earnings.",
+  "Consolidated": "Figures for the company together with its subsidiaries. 'Standalone' means the parent company alone.",
+  "EBITDA margin": "Operating profit before interest, tax and depreciation, as a % of sales. Shows how efficiently the core business runs.",
+  "Market share": "A company's sales as a % of the total sales of its industry.",
+  "Dividend": "Part of the profit paid to shareholders, per share.",
+  "Exceptional items": "One-time gains or costs, like selling a business. Remove them to see how the normal business is doing.",
+  "Attrition": "The % of employees who leave in a year. Also called employee turnover.",
+  "Volume growth": "Growth in the number of units sold, not just higher prices. The best sign of real demand.",
+  "Input costs": "What the company pays for raw materials, packing and fuel. When these rise faster than prices, margins fall.",
+  "Demerger": "Separating one business into a new, independent company.",
+  "BRSR": "Business Responsibility and Sustainability Report: an official yearly report on people, environment and governance that big listed companies must publish.",
+  "EV": "Electric vehicle: runs on a battery and motor instead of petrol or diesel.",
+  "SUV": "Sport Utility Vehicle: a taller car with higher ground clearance, now the most popular car type in India.",
+  "Wholesale": "Vehicles sent from the company to dealers. 'Retail' means vehicles sold to final customers.",
+  "PLI": "Production Linked Incentive: a government scheme that pays companies for making advanced products, such as EVs, in India.",
+  "Localisation": "Buying or making parts in India instead of importing them. It cuts cost and risk.",
+  "Capex": "Capital expenditure: money spent on factories, machines and new models.",
+  "Exports": "Vehicles or goods made in India and sold in other countries.",
+  "Operating margin": "Operating profit as a % of revenue."
+ },
+ "roles": {
+  "Finance": {
+   "measured": [
+    "Cost per vehicle",
+    "Budget accuracy",
+    "Working capital"
+   ],
+   "skills": [
+    "Costing",
+    "Excel",
+    "Reading a P&L"
+   ],
+   "tip": "Know revenue, profit and margin, and explain how steel and battery prices affect them.",
+   "kv": [
+    {
+     "k": "Revenue Q2 FY27",
+     "v": "₹57,553 cr",
+     "term": "Revenue"
+    },
+    {
+     "k": "Net profit Q2 FY27",
+     "v": "₹4,588 cr",
+     "term": "Net profit"
+    },
+    {
+     "k": "Electric SUVs sold",
+     "v": "23,345",
+     "term": "EV"
+    },
+    {
+     "k": "Tractor market share",
+     "v": "43.6%",
+     "term": "Market share"
+    }
+   ]
+  },
+  "Marketing": {
+   "measured": [
+    "Enquiries and test drives",
+    "Market share",
+    "Launch success"
+   ],
+   "skills": [
+    "Customer segmentation",
+    "Digital campaigns",
+    "Product comparison"
+   ],
+   "tip": "Compare one model with its closest rival on three points.",
+   "kv": [
+    {
+     "k": "Revenue Q2 FY27",
+     "v": "₹57,553 cr",
+     "term": "Revenue"
+    },
+    {
+     "k": "Net profit Q2 FY27",
+     "v": "₹4,588 cr",
+     "term": "Net profit"
+    },
+    {
+     "k": "Electric SUVs sold",
+     "v": "23,345",
+     "term": "EV"
+    },
+    {
+     "k": "Tractor market share",
+     "v": "43.6%",
+     "term": "Market share"
+    }
+   ]
+  },
+  "HR": {
+   "measured": [
+    "Hiring speed",
+    "Shop-floor safety and training",
+    "Attrition"
+   ],
+   "skills": [
+    "Labour laws basics",
+    "Talent acquisition",
+    "HR analytics"
+   ],
+   "tip": "Talk about re-skilling workers for EVs and about factory safety.",
+   "kv": [
+    {
+     "k": "Revenue Q2 FY27",
+     "v": "₹57,553 cr",
+     "term": "Revenue"
+    },
+    {
+     "k": "Leader",
+     "v": "Anish Shah"
+    },
+    {
+     "k": "HQ",
+     "v": "Mumbai"
+    },
+    {
+     "k": "Sector",
+     "v": "Automobiles"
+    }
+   ]
+  },
+  "Sales": {
+   "measured": [
+    "Dealer sales targets",
+    "Dealer stock days",
+    "Customer satisfaction"
+   ],
+   "skills": [
+    "Dealer management",
+    "Negotiation",
+    "Basic vehicle finance"
+   ],
+   "tip": "Learn how a dealer earns: vehicle margin, finance, insurance, service and spares.",
+   "kv": [
+    {
+     "k": "Revenue Q2 FY27",
+     "v": "₹57,553 cr",
+     "term": "Revenue"
+    },
+    {
+     "k": "Leader",
+     "v": "Anish Shah"
+    },
+    {
+     "k": "HQ",
+     "v": "Mumbai"
+    },
+    {
+     "k": "Sector",
+     "v": "Automobiles"
+    }
+   ]
+  },
+  "Operations": {
+   "measured": [
+    "Cost per unit",
+    "Defects",
+    "On-time production"
+   ],
+   "skills": [
+    "Lean and Kaizen basics",
+    "Supply chain",
+    "Excel"
+   ],
+   "tip": "Learn 5S, Kaizen and just-in-time in simple words.",
+   "kv": [
+    {
+     "k": "Revenue Q2 FY27",
+     "v": "₹57,553 cr",
+     "term": "Revenue"
+    },
+    {
+     "k": "Leader",
+     "v": "Anish Shah"
+    },
+    {
+     "k": "HQ",
+     "v": "Mumbai"
+    },
+    {
+     "k": "Sector",
+     "v": "Automobiles"
+    }
+   ]
+  },
+  "Other": {
+   "measured": [
+    "Depends on the role"
+   ],
+   "skills": [
+    "Business basics",
+    "Communication",
+    "Excel"
+   ],
+   "tip": "Pick a role above to see role-specific preparation.",
+   "kv": [
+    {
+     "k": "Revenue Q2 FY27",
+     "v": "₹57,553 cr",
+     "term": "Revenue"
+    },
+    {
+     "k": "Leader",
+     "v": "Anish Shah"
+    },
+    {
+     "k": "HQ",
+     "v": "Mumbai"
+    },
+    {
+     "k": "Sector",
+     "v": "Automobiles"
+    }
+   ]
+  }
+ },
+ "interview": {
+  "steps_label": "Commonly reported by students for campus hiring. Not published officially, so confirm with your placement cell.",
+  "steps": [
+   {
+    "t": "Online test",
+    "d": "Aptitude, reasoning and English"
+   },
+   {
+    "t": "Group discussion",
+    "d": "For some roles, such as management trainee"
+   },
+   {
+    "t": "Personal interview",
+    "d": "Role knowledge, the company and HR questions"
+   }
+  ],
+  "questions": {
+   "Finance": [
+    {
+     "q": "How can one company grow profit 25% while its tractor business slows?",
+     "a": "It has several businesses. SUVs grew fast enough to cover weaker tractors. This is the benefit of diversification."
+    },
+    {
+     "q": "How does the monsoon affect Mahindra's accounts?",
+     "a": "A weak monsoon cuts farm income, so fewer tractors are sold and margins fall. The core tractor margin fell to 17.6% in Q2 FY27."
+    }
+   ],
+   "Marketing": [
+    {
+     "q": "Why do people wait months for some Mahindra SUVs?",
+     "a": "Clear design, strong road image and good value create a desire that is bigger than supply."
+    },
+    {
+     "q": "How would you sell a tractor in Punjab when farm income is weak?",
+     "a": "Offer flexible finance after harvest, exchange of old tractors, fuel-saving demos and implements on rent."
+    }
+   ],
+   "HR": [
+    {
+     "q": "How would you prepare factory workers for the move to EVs?",
+     "a": "Map the new skills, train in small batches with ITIs, certify people and give trained workers better roles."
+    }
+   ],
+   "Sales": [
+    {
+     "q": "A customer likes our vehicle but says the rival is cheaper. What do you say?",
+     "a": "Ask what matters most, compare total cost including fuel, service and resale, offer a test drive and explain finance options."
+    }
+   ],
+   "Operations": [
+    {
+     "q": "What does just-in-time mean and what is its risk?",
+     "a": "Parts arrive only when needed, so stock cost is low. The risk is that one delayed supplier can stop the line, so key parts need backup."
+    }
+   ],
+   "Other": [
+    {
+     "q": "What is the difference between wholesale and retail sales?",
+     "a": "Wholesale is vehicles sent to dealers; retail is vehicles sold to customers. A big gap means dealers are holding stock."
+    }
+   ],
+   "common": [
+    {
+     "q": "Who leads Mahindra?",
+     "a": "Anish Shah is Group CEO & Managing Director; Rajesh Jejurikar is Executive Director & CEO, Auto and Farm; Anand Mahindra is Chairman, Mahindra Group."
+    },
+    {
+     "q": "What recent news caught your attention?",
+     "a": "For example: Profit rose 25% to ₹4,588 crore on revenue of ₹57,553 crore."
+    },
+    {
+     "q": "Why Mahindra?",
+     "a": "Use the 'Why us?' draft and add your own reason."
+    }
+   ]
+  },
+  "why_us": "Mahindra serves both the farmer in Punjab and the young SUV buyer in the city. It has become India's second-largest carmaker and is growing electric SUVs quickly. I like its focus and discipline, and I want to contribute to [your role].",
+  "ask": [
+   "How do you plan for the tractor business when the monsoon is weak?",
+   "How is the company balancing petrol, CNG, hybrid and electric models?",
+   "What does success look like for a new joiner in the first six months?"
+  ],
+  "gd": [
+   {
+    "t": "Is India ready for electric vehicles?",
+    "for": "Running cost is low, choices are growing and city charging is improving.",
+    "against": "Price, charging outside cities and battery worries still slow buyers."
+   },
+   {
+    "t": "Should old vehicles be banned after a fixed age?",
+    "for": "It cuts pollution and improves road safety.",
+    "against": "A fitness test is fairer than age, and many families cannot afford a new vehicle."
+   }
+  ],
+  "avoid": [
+   "Don't say Mahindra is only a tractor company; SUVs are now the bigger business.",
+   "Don't mix M&M with Mahindra Finance or Tech Mahindra; they are separate listed companies.",
+   "Don't call Anand Mahindra the CEO; he is Chairman. Anish Shah runs the group."
+  ],
+  "night": [
+   "Group CEO & Managing Director: Anish Shah",
+   "HQ: Mumbai · NSE: M&M",
+   "Revenue Q2 FY27: ₹57,553 cr (+25%)",
+   "Net profit Q2 FY27: ₹4,588 cr (+25%)",
+   "Electric SUVs sold: 23,345 (India, Q2 FY27)",
+   "Rivals: Tata Motors, Maruti Suzuki, Hyundai Motor India, TAFE",
+   "Read 2 headlines from the live news",
+   "Practise 'Why us?' in under 60 seconds",
+   "Keep 2 questions ready to ask them",
+   "Know your role's 3 key terms"
+  ]
+ },
+ "quiz": [
+  {
+   "q": "Who is Group CEO & MD?",
+   "o": [
+    "Anand Mahindra",
+    "Anish Shah",
+    "Rajesh Jejurikar"
+   ],
+   "a": 1
+  },
+  {
+   "q": "Mahindra's tractor share in FY26 was about:",
+   "o": [
+    "13%",
+    "80%",
+    "43.6%"
+   ],
+   "a": 2
+  },
+  {
+   "q": "In FY26 it became India's:",
+   "o": [
+    "Second-largest carmaker",
+    "Largest carmaker",
+    "Fifth-largest carmaker"
+   ],
+   "a": 0
+  },
+  {
+   "q": "What slowed tractor sales in 2026?",
+   "o": [
+    "A factory strike",
+    "A weak monsoon",
+    "A tractor ban"
+   ],
+   "a": 1
+  },
+  {
+   "q": "Which is a Mahindra SUV?",
+   "o": [
+    "Creta",
+    "Brezza",
+    "Scorpio"
+   ],
+   "a": 2
+  }
+ ],
+ "checked": "25 Dec 2026"
+}

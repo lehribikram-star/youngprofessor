@@ -1,0 +1,905 @@
+{
+ "id": "bajaj-auto",
+ "name": "Bajaj Auto",
+ "short": "BA",
+ "color": "#00529B",
+ "line": "Pune maker of Pulsar motorcycles, Chetak electric scooters and three-wheelers; also controls KTM",
+ "sector": "Automobiles",
+ "hq": "Pune, Maharashtra",
+ "listed": "NSE: BAJAJ-AUTO · BSE: 532977",
+ "website": "https://www.bajajauto.com",
+ "news_query": "Bajaj Auto",
+ "src": {
+  "q2": {
+   "label": "Q2 FY27 results (Free Press Journal)",
+   "url": "https://www.freepressjournal.in/business/bajaj-auto-q2-results-net-profit-jumps-35-to-3354-crore-as-revenue-beats-street-estimates"
+  },
+  "q2b": {
+   "label": "Q2 FY27: revenue crosses ₹20,000 cr (Autocar Professional)",
+   "url": "https://www.autocarpro.in/news/bajaj-auto-q2-net-profit-rises-35-percent-to-rs-3354-crore-as-revenue-crosses-rs-20000-crore-135494"
+  },
+  "q2c": {
+   "label": "EV makers step up capacity; Chetak target (Autocar Professional)",
+   "url": "https://www.autocarpro.in/news/weekly-news-wrap-tata-takes-control-of-iveco-ev-makers-step-up-capacity-oct-sales-highlights-135633"
+  },
+  "fy": {
+   "label": "Q4 and FY26 results (Autocar Professional)",
+   "url": "https://www.autocarpro.in/news/bajaj-auto-q4-profit-nearly-doubles-revenue-up-41-132459"
+  },
+  "fyb": {
+   "label": "FY26 results (Groww)",
+   "url": "https://groww.in/blog/bajaj-auto-q4-fy26-results"
+  },
+  "gov": {
+   "label": "Corporate governance report 2026 (Bajaj Auto, official)",
+   "url": "https://investors.bajajauto.com/ar26/?p=38"
+  },
+  "jmd": {
+   "label": "Rakesh Sharma made Joint MD (Autocar Professional)",
+   "url": "https://www.autocarpro.in/news/bajaj-auto-elevates-rakesh-sharma-to-joint-managing-director-132467"
+  },
+  "csr": {
+   "label": "Top companies for CSR 2024: Bajaj Beyond (The CSR Journal)",
+   "url": "https://thecsrjournal.in/top-companies-corporate-social-responsibility-csr-sustainability-2024"
+  },
+  "hr": {
+   "label": "Wikipedia (with citations)",
+   "url": "https://en.wikipedia.org/wiki/Bajaj_Auto"
+  }
+ },
+ "tiles": [
+  {
+   "v": 62905,
+   "fmt": "cr",
+   "label": "Revenue FY26",
+   "sub": "Year to Mar 2026 · +23%",
+   "term": "Revenue"
+  },
+  {
+   "v": 10744,
+   "fmt": "cr",
+   "label": "Net profit FY26",
+   "sub": "Year to Mar 2026 · +47%",
+   "term": "Net profit"
+  },
+  {
+   "v": 3354,
+   "fmt": "cr",
+   "label": "Net profit Q2 FY27",
+   "sub": "Standalone · +35%",
+   "term": "Net profit"
+  }
+ ],
+ "kpis": [
+  {
+   "v": "₹20,003 cr",
+   "k": "Revenue Q2 FY27",
+   "s": "standalone · +34%"
+  },
+  {
+   "v": "₹3,354 cr",
+   "k": "Net profit Q2 FY27",
+   "s": "standalone · +35%"
+  },
+  {
+   "v": "+41%",
+   "k": "Export volume growth",
+   "s": "Q2 FY27"
+  },
+  {
+   "v": "₹2,000 cr",
+   "k": "Chetak revenue",
+   "s": "Q2 FY27"
+  }
+ ],
+ "brief": [
+  {
+   "t": "Bajaj Auto, founded by Jamnalal Bajaj's group in 1945, makes Pulsar, Platina and Dominar bikes, Chetak electric scooters and three-wheelers.",
+   "s": [
+    "hr"
+   ]
+  },
+  {
+   "t": "Rajiv Bajaj is MD & CEO, Niraj Bajaj is Chairman, and Rakesh Sharma is Joint Managing Director.",
+   "s": [
+    "gov",
+    "jmd"
+   ]
+  },
+  {
+   "t": "Q2 FY27 was a record: standalone revenue crossed ₹20,000 crore and profit rose 35% to ₹3,354 crore.",
+   "s": [
+    "q2",
+    "q2b"
+   ]
+  },
+  {
+   "t": "Exports jumped about 41% and Chetak brought about ₹2,000 crore in the quarter.",
+   "s": [
+    "q2b"
+   ]
+  },
+  {
+   "t": "It took control of Austrian bike maker KTM in November 2025, so its total results now include KTM.",
+   "s": [
+    "fy"
+   ]
+  }
+ ],
+ "timeline": [
+  {
+   "y": "1945",
+   "t": "The company is founded on 29 November.",
+   "s": [
+    "hr"
+   ]
+  },
+  {
+   "y": "1959",
+   "t": "Gets a licence to make two- and three-wheelers.",
+   "s": [
+    "hr"
+   ]
+  },
+  {
+   "y": "2007",
+   "t": "Buys its first stake in KTM.",
+   "s": [
+    "hr"
+   ]
+  },
+  {
+   "y": "Jan 2020",
+   "t": "Brings back Chetak as an electric scooter.",
+   "s": [
+    "hr"
+   ]
+  },
+  {
+   "y": "Nov 2025",
+   "t": "Takes control of KTM.",
+   "s": [
+    "fy"
+   ]
+  },
+  {
+   "y": "Oct 2026",
+   "t": "Quarterly revenue crosses ₹20,000 crore.",
+   "s": [
+    "q2",
+    "q2b"
+   ]
+  }
+ ],
+ "model": {
+  "how": "Bajaj Auto makes motorcycles, three-wheelers and electric scooters and sells them in India and in many countries in Africa, Latin America and Asia. Exports and three-wheelers give it good margins, and KTM adds premium bikes.",
+  "flow": [
+   "Buys steel, aluminium, cells and parts",
+   "Builds in Chakan, Waluj and Pantnagar",
+   "Sells in India and exports widely",
+   "Profit from bikes, three-wheelers, EVs and KTM"
+  ],
+  "facts": [
+   {
+    "k": "Vehicles sold FY26",
+    "v": "50 lakh+",
+    "term": "Wholesale",
+    "s": [
+     "fy"
+    ]
+   },
+   {
+    "k": "Half-year profit H1 FY27",
+    "v": "₹6,337 cr (+38%)",
+    "term": "Net profit",
+    "s": [
+     "q2"
+    ]
+   }
+  ]
+ },
+ "industry": {
+  "regulator": "Ministry of Road Transport & Highways (safety and emission rules); SEBI for the listed company",
+  "points": [
+   "Lower GST from September 2025 made many vehicles cheaper and lifted demand.",
+   "Raw material costs rose in 2026, so many makers raised prices while margins came under pressure.",
+   "Bajaj plans to raise Chetak output to 80,000 a month as electric scooter demand stays ahead of supply."
+  ],
+  "s": [
+   "q2c"
+  ]
+ },
+ "people": [
+  {
+   "ini": "RB",
+   "name": "Rajiv Bajaj",
+   "role": "MD & CEO",
+   "since": "term from Apr 2025 for five years",
+   "note": "Known for focus on motorcycles and exports.",
+   "s": [
+    "gov"
+   ]
+  },
+  {
+   "ini": "NB",
+   "name": "Niraj Bajaj",
+   "role": "Chairman",
+   "since": "since May 2021",
+   "note": "Non-executive Chairman.",
+   "s": [
+    "gov"
+   ]
+  },
+  {
+   "ini": "RS",
+   "name": "Rakesh Sharma",
+   "role": "Joint Managing Director",
+   "since": "since Jun 2026",
+   "note": "Built the export business.",
+   "s": [
+    "jmd"
+   ]
+  }
+ ],
+ "people_changes": [
+  {
+   "t": "Rakesh Sharma was raised from Executive Director to Joint Managing Director in 2026.",
+   "s": [
+    "jmd"
+   ]
+  }
+ ],
+ "numbers": {
+  "fy": "FY 2025-26 (year to 31 Mar 2026, consolidated)",
+  "rows": [
+   {
+    "k": "Revenue FY26",
+    "v": "₹62,905 cr (+23%)",
+    "term": "Revenue",
+    "s": [
+     "fyb",
+     "fy"
+    ]
+   },
+   {
+    "k": "Net profit FY26",
+    "v": "₹10,744 cr (+47%)",
+    "term": "Net profit",
+    "s": [
+     "fyb",
+     "fy"
+    ]
+   },
+   {
+    "k": "Dividend FY26",
+    "v": "₹150 per share",
+    "term": "Dividend",
+    "s": [
+     "fy",
+     "fyb"
+    ]
+   },
+   {
+    "k": "Revenue Q2 FY27 (standalone)",
+    "v": "₹20,003 cr (+34%)",
+    "term": "Revenue",
+    "s": [
+     "q2",
+     "q2b"
+    ]
+   },
+   {
+    "k": "Net profit Q2 FY27 (standalone)",
+    "v": "₹3,354 cr (+35%)",
+    "term": "Net profit",
+    "s": [
+     "q2",
+     "q2b"
+    ]
+   }
+  ],
+  "latest": {
+   "label": "Latest quarter: Q2 FY27 (Jul–Sep 2026, standalone)",
+   "points": [
+    {
+     "t": "Profit rose 35% to ₹3,354 crore, better than analysts expected.",
+     "s": [
+      "q2",
+      "q2b"
+     ],
+     "term": "Net profit"
+    },
+    {
+     "t": "Export volumes grew about 41%.",
+     "s": [
+      "q2b"
+     ],
+     "term": "Exports"
+    },
+    {
+     "t": "Chetak revenue reached about ₹2,000 crore.",
+     "s": [
+      "q2b"
+     ],
+     "term": "EV"
+    }
+   ]
+  },
+  "say": "Bajaj Auto crossed ₹20,000 crore in quarterly revenue for the first time, helped by 41% export growth and strong Chetak sales."
+ },
+ "rivals": {
+  "metric": "Main competitors",
+  "names": [
+   "Hero MotoCorp",
+   "TVS Motor",
+   "Honda Motorcycle & Scooter",
+   "Royal Enfield",
+   "Ather Energy"
+  ],
+  "note": "TVS iQube and Ather compete with Chetak; Hero and Honda in motorcycles."
+ },
+ "network": {
+  "rows": [
+   {
+    "k": "Employees (Mar 2025)",
+    "v": "5,598"
+   },
+   {
+    "k": "Plants",
+    "v": "Chakan, Waluj, Pantnagar"
+   },
+   {
+    "k": "Head office",
+    "v": "Pune"
+   }
+  ],
+  "local": "Bajaj dealers across Punjab sell bikes, Chetak and three-wheelers. Many entry roles are in dealer management and vehicle finance.",
+  "s": [
+   "hr"
+  ]
+ },
+ "employer": {
+  "rows": [
+   {
+    "k": "Employees (Mar 2025)",
+    "v": "5,598"
+   }
+  ],
+  "note": "From Wikipedia, which cites the annual report."
+ },
+ "csr": {
+  "t": "Under Bajaj Beyond, the Bajaj Group has promised ₹5,000 crore for social work, with a focus on skill training for young people.",
+  "s": [
+   "csr"
+  ]
+ },
+ "swot": {
+  "s": [
+   {
+    "t": "Strong exports and three-wheeler position",
+    "s": [
+     "q2b",
+     "hr"
+    ]
+   },
+   {
+    "t": "Record profit in FY26 and Q2 FY27",
+    "s": [
+     "fy",
+     "q2"
+    ]
+   }
+  ],
+  "w": [
+   {
+    "t": "KTM needs to be turned around",
+    "s": [
+     "fy"
+    ]
+   },
+   {
+    "t": "Weaker in entry scooters with petrol engines",
+    "s": [
+     "hr"
+    ]
+   }
+  ],
+  "o": [
+   {
+    "t": "Chetak expansion to 80,000 a month",
+    "s": [
+     "q2c"
+    ]
+   },
+   {
+    "t": "Premium bikes with KTM",
+    "s": [
+     "fy"
+    ]
+   }
+  ],
+  "t": [
+   {
+    "t": "Export markets can face currency trouble",
+    "s": [
+     "q2b"
+    ]
+   },
+   {
+    "t": "Many electric scooter rivals",
+    "s": [
+     "q2c"
+    ]
+   }
+  ]
+ },
+ "bcg": null,
+ "bcg_note": "A BCG matrix needs growth and relative share for each vehicle segment from one official source, so we don't plot one. In interviews, compare which segment is growing fastest.",
+ "frameworks": {
+  "porter": [
+   {
+    "k": "Rivalry",
+    "v": "Very high. Many brands launch new models every year."
+   },
+   {
+    "k": "New entrants",
+    "v": "Medium. Factories and dealer networks cost a lot, but EV makers are entering."
+   },
+   {
+    "k": "Substitutes",
+    "v": "Medium. Used vehicles, public transport and cabs."
+   },
+   {
+    "k": "Buyer power",
+    "v": "High. Buyers compare price, mileage and offers online."
+   },
+   {
+    "k": "Supplier power",
+    "v": "Medium. Steel, batteries and chips can become costly or scarce."
+   }
+  ],
+  "pestle": [
+   {
+    "k": "Political",
+    "v": "GST rates, EV incentives and trade deals."
+   },
+   {
+    "k": "Economic",
+    "v": "Loan rates, fuel prices and incomes drive demand."
+   },
+   {
+    "k": "Social",
+    "v": "People prefer SUVs, premium bikes and connected features."
+   },
+   {
+    "k": "Technological",
+    "v": "EVs, hybrids, software and driver-assistance features."
+   },
+   {
+    "k": "Legal",
+    "v": "Emission, safety and recycling rules."
+   },
+   {
+    "k": "Environmental",
+    "v": "Pressure to cut pollution and use cleaner fuel."
+   }
+  ],
+  "fourp": [
+   {
+    "k": "Product",
+    "v": "Models for different budgets, with petrol, CNG, hybrid or electric options."
+   },
+   {
+    "k": "Price",
+    "v": "Entry to premium price points, plus finance and exchange offers."
+   },
+   {
+    "k": "Place",
+    "v": "Dealers, service centres and online booking."
+   },
+   {
+    "k": "Promotion",
+    "v": "Launch events, cricket, test drives and festive offers."
+   }
+  ],
+  "ansoff": [
+   {
+    "k": "Market penetration",
+    "v": "More dealers and better finance offers."
+   },
+   {
+    "k": "Market development",
+    "v": "Exports and small towns."
+   },
+   {
+    "k": "Product development",
+    "v": "New EVs, SUVs or premium models."
+   },
+   {
+    "k": "Diversification",
+    "v": "Finance, charging and used vehicles."
+   }
+  ],
+  "note": "Framework views are analysis built from the verified facts on this page, not company statements."
+ },
+ "glossary": {
+  "Revenue": "Total money earned from the business in a period, before costs.",
+  "Net profit": "What is left after all costs and taxes. The company's final earnings.",
+  "Consolidated": "Figures for the company together with its subsidiaries. 'Standalone' means the parent company alone.",
+  "EBITDA margin": "Operating profit before interest, tax and depreciation, as a % of sales. Shows how efficiently the core business runs.",
+  "Market share": "A company's sales as a % of the total sales of its industry.",
+  "Dividend": "Part of the profit paid to shareholders, per share.",
+  "Exceptional items": "One-time gains or costs, like selling a business. Remove them to see how the normal business is doing.",
+  "Attrition": "The % of employees who leave in a year. Also called employee turnover.",
+  "Volume growth": "Growth in the number of units sold, not just higher prices. The best sign of real demand.",
+  "Input costs": "What the company pays for raw materials, packing and fuel. When these rise faster than prices, margins fall.",
+  "Demerger": "Separating one business into a new, independent company.",
+  "BRSR": "Business Responsibility and Sustainability Report: an official yearly report on people, environment and governance that big listed companies must publish.",
+  "EV": "Electric vehicle: runs on a battery and motor instead of petrol or diesel.",
+  "SUV": "Sport Utility Vehicle: a taller car with higher ground clearance, now the most popular car type in India.",
+  "Wholesale": "Vehicles sent from the company to dealers. 'Retail' means vehicles sold to final customers.",
+  "PLI": "Production Linked Incentive: a government scheme that pays companies for making advanced products, such as EVs, in India.",
+  "Localisation": "Buying or making parts in India instead of importing them. It cuts cost and risk.",
+  "Capex": "Capital expenditure: money spent on factories, machines and new models.",
+  "Exports": "Vehicles or goods made in India and sold in other countries.",
+  "Operating margin": "Operating profit as a % of revenue."
+ },
+ "roles": {
+  "Finance": {
+   "measured": [
+    "Cost per vehicle",
+    "Budget accuracy",
+    "Working capital"
+   ],
+   "skills": [
+    "Costing",
+    "Excel",
+    "Reading a P&L"
+   ],
+   "tip": "Know revenue, profit and margin, and explain how steel and battery prices affect them.",
+   "kv": [
+    {
+     "k": "Revenue Q2 FY27",
+     "v": "₹20,003 cr",
+     "term": "Revenue"
+    },
+    {
+     "k": "Net profit Q2 FY27",
+     "v": "₹3,354 cr",
+     "term": "Net profit"
+    },
+    {
+     "k": "Export volume growth",
+     "v": "+41%",
+     "term": "Exports"
+    },
+    {
+     "k": "Chetak revenue",
+     "v": "₹2,000 cr",
+     "term": "EV"
+    }
+   ]
+  },
+  "Marketing": {
+   "measured": [
+    "Enquiries and test drives",
+    "Market share",
+    "Launch success"
+   ],
+   "skills": [
+    "Customer segmentation",
+    "Digital campaigns",
+    "Product comparison"
+   ],
+   "tip": "Compare one model with its closest rival on three points.",
+   "kv": [
+    {
+     "k": "Revenue Q2 FY27",
+     "v": "₹20,003 cr",
+     "term": "Revenue"
+    },
+    {
+     "k": "Net profit Q2 FY27",
+     "v": "₹3,354 cr",
+     "term": "Net profit"
+    },
+    {
+     "k": "Export volume growth",
+     "v": "+41%",
+     "term": "Exports"
+    },
+    {
+     "k": "Chetak revenue",
+     "v": "₹2,000 cr",
+     "term": "EV"
+    }
+   ]
+  },
+  "HR": {
+   "measured": [
+    "Hiring speed",
+    "Shop-floor safety and training",
+    "Attrition"
+   ],
+   "skills": [
+    "Labour laws basics",
+    "Talent acquisition",
+    "HR analytics"
+   ],
+   "tip": "Talk about re-skilling workers for EVs and about factory safety.",
+   "kv": [
+    {
+     "k": "Revenue Q2 FY27",
+     "v": "₹20,003 cr",
+     "term": "Revenue"
+    },
+    {
+     "k": "Leader",
+     "v": "Rajiv Bajaj"
+    },
+    {
+     "k": "HQ",
+     "v": "Pune"
+    },
+    {
+     "k": "Sector",
+     "v": "Automobiles"
+    }
+   ]
+  },
+  "Sales": {
+   "measured": [
+    "Dealer sales targets",
+    "Dealer stock days",
+    "Customer satisfaction"
+   ],
+   "skills": [
+    "Dealer management",
+    "Negotiation",
+    "Basic vehicle finance"
+   ],
+   "tip": "Learn how a dealer earns: vehicle margin, finance, insurance, service and spares.",
+   "kv": [
+    {
+     "k": "Revenue Q2 FY27",
+     "v": "₹20,003 cr",
+     "term": "Revenue"
+    },
+    {
+     "k": "Leader",
+     "v": "Rajiv Bajaj"
+    },
+    {
+     "k": "HQ",
+     "v": "Pune"
+    },
+    {
+     "k": "Sector",
+     "v": "Automobiles"
+    }
+   ]
+  },
+  "Operations": {
+   "measured": [
+    "Cost per unit",
+    "Defects",
+    "On-time production"
+   ],
+   "skills": [
+    "Lean and Kaizen basics",
+    "Supply chain",
+    "Excel"
+   ],
+   "tip": "Learn 5S, Kaizen and just-in-time in simple words.",
+   "kv": [
+    {
+     "k": "Revenue Q2 FY27",
+     "v": "₹20,003 cr",
+     "term": "Revenue"
+    },
+    {
+     "k": "Leader",
+     "v": "Rajiv Bajaj"
+    },
+    {
+     "k": "HQ",
+     "v": "Pune"
+    },
+    {
+     "k": "Sector",
+     "v": "Automobiles"
+    }
+   ]
+  },
+  "Other": {
+   "measured": [
+    "Depends on the role"
+   ],
+   "skills": [
+    "Business basics",
+    "Communication",
+    "Excel"
+   ],
+   "tip": "Pick a role above to see role-specific preparation.",
+   "kv": [
+    {
+     "k": "Revenue Q2 FY27",
+     "v": "₹20,003 cr",
+     "term": "Revenue"
+    },
+    {
+     "k": "Leader",
+     "v": "Rajiv Bajaj"
+    },
+    {
+     "k": "HQ",
+     "v": "Pune"
+    },
+    {
+     "k": "Sector",
+     "v": "Automobiles"
+    }
+   ]
+  }
+ },
+ "interview": {
+  "steps_label": "Commonly reported by students for campus hiring. Not published officially, so confirm with your placement cell.",
+  "steps": [
+   {
+    "t": "Online test",
+    "d": "Aptitude, reasoning and English"
+   },
+   {
+    "t": "Group discussion",
+    "d": "For some roles, such as management trainee"
+   },
+   {
+    "t": "Personal interview",
+    "d": "Role knowledge, the company and HR questions"
+   }
+  ],
+  "questions": {
+   "Finance": [
+    {
+     "q": "Why are Bajaj Auto's consolidated and standalone numbers so different now?",
+     "a": "Since it took control of KTM, consolidated results include KTM. Standalone shows only Bajaj's own business."
+    },
+    {
+     "q": "Why do exports help profit?",
+     "a": "They spread risk across countries and can earn better prices, but exchange rates and local demand must be watched."
+    }
+   ],
+   "Marketing": [
+    {
+     "q": "Why did Bajaj bring back the Chetak name?",
+     "a": "Families remember and trust it. The old name with an electric scooter gives both nostalgia and something new."
+    },
+    {
+     "q": "How would you position Pulsar for today's students?",
+     "a": "Performance at a fair price, with riding communities, strong design and easy finance."
+    }
+   ],
+   "HR": [
+    {
+     "q": "How would you prepare factory workers for the move to EVs?",
+     "a": "Map the new skills, train in small batches with ITIs, certify people and give trained workers better roles."
+    }
+   ],
+   "Sales": [
+    {
+     "q": "A customer likes our vehicle but says the rival is cheaper. What do you say?",
+     "a": "Ask what matters most, compare total cost including fuel, service and resale, offer a test drive and explain finance options."
+    }
+   ],
+   "Operations": [
+    {
+     "q": "What does just-in-time mean and what is its risk?",
+     "a": "Parts arrive only when needed, so stock cost is low. The risk is that one delayed supplier can stop the line, so key parts need backup."
+    }
+   ],
+   "Other": [
+    {
+     "q": "What is the difference between wholesale and retail sales?",
+     "a": "Wholesale is vehicles sent to dealers; retail is vehicles sold to customers. A big gap means dealers are holding stock."
+    }
+   ],
+   "common": [
+    {
+     "q": "Who leads Bajaj Auto?",
+     "a": "Rajiv Bajaj is MD & CEO; Niraj Bajaj is Chairman; Rakesh Sharma is Joint Managing Director."
+    },
+    {
+     "q": "What recent news caught your attention?",
+     "a": "For example: Profit rose 35% to ₹3,354 crore, better than analysts expected."
+    },
+    {
+     "q": "Why Bajaj Auto?",
+     "a": "Use the 'Why us?' draft and add your own reason."
+    }
+   ]
+  },
+  "why_us": "Bajaj Auto takes Indian engineering to the world, and its exports grew 41% last quarter. I admire its focus and the way it brought back Chetak as an electric scooter. I want to learn from a disciplined company and contribute to [your role].",
+  "ask": [
+   "How will the KTM business change opportunities for young managers here?",
+   "How is the company balancing petrol, CNG, hybrid and electric models?",
+   "What does success look like for a new joiner in the first six months?"
+  ],
+  "gd": [
+   {
+    "t": "Is India ready for electric vehicles?",
+    "for": "Running cost is low, choices are growing and city charging is improving.",
+    "against": "Price, charging outside cities and battery worries still slow buyers."
+   },
+   {
+    "t": "Should old vehicles be banned after a fixed age?",
+    "for": "It cuts pollution and improves road safety.",
+    "against": "A fitness test is fairer than age, and many families cannot afford a new vehicle."
+   }
+  ],
+  "avoid": [
+   "Don't confuse Bajaj Auto with Bajaj Finance or Bajaj Finserv.",
+   "Don't mix standalone and consolidated profit; say which one you mean.",
+   "Don't call Rajiv Bajaj the Chairman; Niraj Bajaj is Chairman."
+  ],
+  "night": [
+   "MD & CEO: Rajiv Bajaj",
+   "HQ: Pune · NSE: BAJAJ-AUTO",
+   "Revenue Q2 FY27: ₹20,003 cr (standalone · +34%)",
+   "Net profit Q2 FY27: ₹3,354 cr (standalone · +35%)",
+   "Export volume growth: +41% (Q2 FY27)",
+   "Rivals: Hero MotoCorp, TVS Motor, Honda Motorcycle & Scooter, Royal Enfield",
+   "Read 2 headlines from the live news",
+   "Practise 'Why us?' in under 60 seconds",
+   "Keep 2 questions ready to ask them",
+   "Know your role's 3 key terms"
+  ]
+ },
+ "quiz": [
+  {
+   "q": "Who is MD & CEO?",
+   "o": [
+    "Niraj Bajaj",
+    "Rajiv Bajaj",
+    "Sanjiv Bajaj"
+   ],
+   "a": 1
+  },
+  {
+   "q": "Bajaj's electric scooter is:",
+   "o": [
+    "VIDA",
+    "iQube",
+    "Chetak"
+   ],
+   "a": 2
+  },
+  {
+   "q": "Which foreign bike maker does it control?",
+   "o": [
+    "KTM",
+    "Ducati",
+    "Triumph"
+   ],
+   "a": 0
+  },
+  {
+   "q": "Export growth in Q2 FY27 was about:",
+   "o": [
+    "4%",
+    "41%",
+    "14%"
+   ],
+   "a": 1
+  },
+  {
+   "q": "Bajaj Auto is based in:",
+   "o": [
+    "Chennai",
+    "Hosur",
+    "Pune"
+   ],
+   "a": 2
+  }
+ ],
+ "checked": "25 Dec 2026"
+}

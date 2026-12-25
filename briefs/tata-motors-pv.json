@@ -1,0 +1,893 @@
+{
+ "id": "tata-motors-pv",
+ "name": "Tata Motors Passenger Vehicles",
+ "short": "TM",
+ "color": "#1F3C88",
+ "line": "Tata Group's car company: Nexon, Punch, Harrier and electric cars, plus Jaguar Land Rover",
+ "sector": "Automobiles",
+ "hq": "Mumbai, Maharashtra",
+ "listed": "NSE: TMPV · BSE: 500570",
+ "website": "https://cars.tatamotors.com",
+ "news_query": "Tata Motors Passenger Vehicles",
+ "src": {
+  "q2": {
+   "label": "Q2 FY27 loss and JLR restructuring (Free Press Journal)",
+   "url": "https://www.freepressjournal.in/business/tata-motors-pv-swings-to-5531-crore-q2-loss-jlr-restructuring-weighs"
+  },
+  "q2b": {
+   "label": "Q2 FY27 results explained (Finology)",
+   "url": "https://ticker.finology.in/discover/market-update/tata-motors-pv-q2-fy27-results"
+  },
+  "q2c": {
+   "label": "Q2 FY27 results (JM Financial)",
+   "url": "https://www.jmfinancialservices.in/market-news-and-insights/1749809"
+  },
+  "vol": {
+   "label": "Q2 FY27 sales up 40%, EVs nearly double (Free Press Journal)",
+   "url": "https://www.freepressjournal.in/business/tata-motors-pv-sales-jump-40-to-201-lakh-units-in-q2-fy27-ev-sales-nearly-double"
+  },
+  "fy": {
+   "label": "FY26 results (Tata Motors, official)",
+   "url": "https://cars.tatamotors.com/article/press-release/tmpv-consolidated-q4fy26-results.html"
+  },
+  "fyb": {
+   "label": "FY26 and Q4 results (Outlook Business)",
+   "url": "https://www.outlookbusiness.com/corporate/tata-motors-pv-q4fy26-profit-falls-32-yoy-on-jlr-headwinds"
+  },
+  "lead": {
+   "label": "Leadership team (Tata Motors, official)",
+   "url": "https://tata.cars/organisation/our-leadership.html"
+  },
+  "call": {
+   "label": "Q2 FY27 call: MD & CEO, JLR CEO, CFO (BSE filing)",
+   "url": "https://www.bseindia.com/xml-data/corpfiling/AttachLive/d9eddc22-bae3-4ccd-a007-9491ceb20ff0.pdf"
+  },
+  "hr": {
+   "label": "Wikipedia (with citations)",
+   "url": "https://en.wikipedia.org/wiki/Tata_Motors_Passenger_Vehicles"
+  }
+ },
+ "tiles": [
+  {
+   "v": 335582,
+   "fmt": "cr",
+   "label": "Revenue FY26",
+   "sub": "Year to Mar 2026 · −8.3%",
+   "term": "Revenue"
+  },
+  {
+   "v": 96920,
+   "fmt": "cr",
+   "label": "Revenue Q2 FY27",
+   "sub": "Jul–Sep 2026 · +34%",
+   "term": "Revenue"
+  },
+  {
+   "v": 201723,
+   "fmt": "num",
+   "label": "India sales Q2 FY27",
+   "sub": "+40% on last year",
+   "term": "Wholesale"
+  }
+ ],
+ "kpis": [
+  {
+   "v": "2.02 lakh",
+   "k": "India sales Q2 FY27",
+   "s": "+40%"
+  },
+  {
+   "v": "47,150",
+   "k": "EVs sold Q2 FY27",
+   "s": "+90%"
+  },
+  {
+   "v": "₹96,920 cr",
+   "k": "Revenue Q2 FY27",
+   "s": "+34%"
+  },
+  {
+   "v": "−₹5,531 cr",
+   "k": "Net loss Q2 FY27",
+   "s": "after a one-time charge"
+  }
+ ],
+ "brief": [
+  {
+   "t": "This is the old Tata Motors after the October 2025 split. It makes cars and owns Jaguar Land Rover (JLR). Trucks and buses are now in a separate company called Tata Motors Ltd.",
+   "s": [
+    "hr"
+   ]
+  },
+  {
+   "t": "Shailesh Chandra is MD & CEO; P. B. Balaji is CEO of JLR; N. Chandrasekaran is Chairman.",
+   "s": [
+    "lead",
+    "call",
+    "hr"
+   ]
+  },
+  {
+   "t": "In Q2 FY27, India car sales rose 40% to 2.02 lakh and EV sales rose about 90% to 47,150.",
+   "s": [
+    "vol"
+   ]
+  },
+  {
+   "t": "But it made a loss of ₹5,531 crore because of ₹6,738 crore of one-time charges, mainly job-exit costs and lower asset values at JLR.",
+   "s": [
+    "q2",
+    "q2b"
+   ]
+  },
+  {
+   "t": "FY26 was hard: a cyberattack stopped JLR production, and JLR's revenue fell 21% to £22.9 billion.",
+   "s": [
+    "fy",
+    "fyb"
+   ]
+  }
+ ],
+ "timeline": [
+  {
+   "y": "1945",
+   "t": "The original Tata Motors company is set up.",
+   "s": [
+    "hr"
+   ]
+  },
+  {
+   "y": "Oct 2025",
+   "t": "The company splits; the car business keeps JLR and gets its new name.",
+   "s": [
+    "hr",
+    "lead"
+   ]
+  },
+  {
+   "y": "FY26",
+   "t": "A cyberattack disrupts JLR production.",
+   "s": [
+    "q2",
+    "fyb"
+   ]
+  },
+  {
+   "y": "Oct 2026",
+   "t": "India car sales rise 40% in Q2 FY27.",
+   "s": [
+    "vol"
+   ]
+  },
+  {
+   "y": "Nov 2026",
+   "t": "Reports a ₹5,531 crore loss after JLR restructuring costs.",
+   "s": [
+    "q2",
+    "q2b"
+   ]
+  }
+ ],
+ "model": {
+  "how": "The company sells Tata cars in India and luxury Jaguar and Land Rover vehicles around the world. Most of its revenue comes from JLR, so its results depend on the UK, US, Europe and China as well as India.",
+  "flow": [
+   "Designs cars in India and the UK",
+   "Builds petrol, diesel, CNG and electric models",
+   "Sells Tata cars in India and JLR worldwide",
+   "Profit after materials, tariffs, R&D and interest"
+  ],
+  "facts": [
+   {
+    "k": "JLR revenue Q2 FY27",
+    "v": "£5.9 bn (+20.3%)",
+    "term": "Revenue",
+    "s": [
+     "q2c",
+     "q2b"
+    ]
+   },
+   {
+    "k": "India car revenue FY26",
+    "v": "₹58,465 cr (+20.7%)",
+    "term": "Revenue",
+    "s": [
+     "fy"
+    ]
+   }
+  ]
+ },
+ "industry": {
+  "regulator": "Ministry of Road Transport & Highways (safety and emission rules); SEBI for the listed company",
+  "points": [
+   "Lower GST from September 2025 made many vehicles cheaper and lifted demand.",
+   "Raw material costs rose in 2026, so many makers raised prices while margins came under pressure.",
+   "JLR also lowered its FY27 profit target, which worried investors."
+  ],
+  "s": [
+   "q2b"
+  ]
+ },
+ "people": [
+  {
+   "ini": "SC",
+   "name": "Shailesh Chandra",
+   "role": "MD & CEO",
+   "since": "MD & CEO since Oct 2025",
+   "note": "Built Tata's electric-car business.",
+   "s": [
+    "lead",
+    "call"
+   ]
+  },
+  {
+   "ini": "PB",
+   "name": "P. B. Balaji",
+   "role": "CEO, Jaguar Land Rover",
+   "since": "",
+   "note": "Earlier Group CFO of Tata Motors.",
+   "s": [
+    "call"
+   ]
+  },
+  {
+   "ini": "NC",
+   "name": "N. Chandrasekaran",
+   "role": "Chairman",
+   "since": "",
+   "note": "Chairman of Tata Sons; his term there runs to February 2027.",
+   "s": [
+    "hr"
+   ]
+  }
+ ],
+ "people_changes": [],
+ "numbers": {
+  "fy": "FY 2025-26 (year to 31 Mar 2026, consolidated)",
+  "rows": [
+   {
+    "k": "Revenue FY26",
+    "v": "₹3,35,582 cr (−8.3%)",
+    "term": "Revenue",
+    "s": [
+     "fy",
+     "fyb"
+    ]
+   },
+   {
+    "k": "JLR revenue FY26",
+    "v": "£22.9 bn (−21%)",
+    "term": "Revenue",
+    "s": [
+     "fy"
+    ]
+   },
+   {
+    "k": "India car revenue FY26",
+    "v": "₹58,465 cr (+20.7%)",
+    "term": "Revenue",
+    "s": [
+     "fy"
+    ]
+   },
+   {
+    "k": "Revenue Q2 FY27",
+    "v": "₹96,920 cr (+34%)",
+    "term": "Revenue",
+    "s": [
+     "q2",
+     "q2b"
+    ]
+   },
+   {
+    "k": "Net loss Q2 FY27",
+    "v": "₹5,531 cr",
+    "term": "Exceptional items",
+    "s": [
+     "q2",
+     "q2b"
+    ]
+   }
+  ],
+  "latest": {
+   "label": "Latest quarter: Q2 FY27 (Jul–Sep 2026, consolidated)",
+   "points": [
+    {
+     "t": "Loss of ₹5,531 crore after a ₹6,738 crore one-time charge.",
+     "s": [
+      "q2",
+      "q2b"
+     ],
+     "term": "Exceptional items"
+    },
+    {
+     "t": "Revenue rose 34% to ₹96,920 crore.",
+     "s": [
+      "q2",
+      "q2b"
+     ],
+     "term": "Revenue"
+    },
+    {
+     "t": "India sales rose 40% to 2,01,723 cars; EVs rose about 90%.",
+     "s": [
+      "vol"
+     ],
+     "term": "EV"
+    }
+   ]
+  },
+  "say": "Tata's India car sales grew 40% and EVs almost doubled last quarter, but a one-time JLR restructuring charge pushed the company into a loss."
+ },
+ "rivals": {
+  "metric": "Main competitors",
+  "names": [
+   "Maruti Suzuki",
+   "Mahindra & Mahindra",
+   "Hyundai Motor India",
+   "JSW MG Motor",
+   "BMW and Mercedes (for JLR)"
+  ],
+  "note": "Mahindra and MG are the main EV rivals in India; German brands compete with JLR."
+ },
+ "network": {
+  "rows": [
+   {
+    "k": "Employees (2026)",
+    "v": "52,480"
+   },
+   {
+    "k": "Main cars",
+    "v": "Nexon, Punch, Harrier"
+   },
+   {
+    "k": "Head office",
+    "v": "Mumbai"
+   }
+  ],
+  "local": "Tata's dealers and EV chargers are growing across Punjab. Entry roles are often in dealer sales, finance tie-ups and customer care.",
+  "s": [
+   "hr"
+  ]
+ },
+ "employer": {
+  "rows": [
+   {
+    "k": "Employees (2026)",
+    "v": "52,480"
+   }
+  ],
+  "note": "From Wikipedia, which cites company data; includes JLR."
+ },
+ "csr": {
+  "t": "We have not yet confirmed this company's CSR projects with two trusted sources, so we have left them out. Read the CSR section of its latest annual report before your interview.",
+  "s": []
+ },
+ "swot": {
+  "s": [
+   {
+    "t": "Strong growth in India: sales up 40%",
+    "s": [
+     "vol"
+    ]
+   },
+   {
+    "t": "Early leader in Indian electric cars",
+    "s": [
+     "vol",
+     "fy"
+    ]
+   }
+  ],
+  "w": [
+   {
+    "t": "Loss in Q2 FY27 due to JLR charges",
+    "s": [
+     "q2"
+    ]
+   },
+   {
+    "t": "Net debt rose to about ₹50,800 crore",
+    "s": [
+     "q2b"
+    ]
+   }
+  ],
+  "o": [
+   {
+    "t": "EV demand almost doubled",
+    "s": [
+     "vol"
+    ]
+   },
+   {
+    "t": "JLR recovery after the cyberattack",
+    "s": [
+     "q2"
+    ]
+   }
+  ],
+  "t": [
+   {
+    "t": "JLR lowered its FY27 profit target",
+    "s": [
+     "q2b"
+    ]
+   },
+   {
+    "t": "More EV rivals",
+    "s": [
+     "vol"
+    ]
+   }
+  ]
+ },
+ "bcg": null,
+ "bcg_note": "A BCG matrix needs growth and relative share for each vehicle segment from one official source, so we don't plot one. In interviews, compare which segment is growing fastest.",
+ "frameworks": {
+  "porter": [
+   {
+    "k": "Rivalry",
+    "v": "Very high. Many brands launch new models every year."
+   },
+   {
+    "k": "New entrants",
+    "v": "Medium. Factories and dealer networks cost a lot, but EV makers are entering."
+   },
+   {
+    "k": "Substitutes",
+    "v": "Medium. Used vehicles, public transport and cabs."
+   },
+   {
+    "k": "Buyer power",
+    "v": "High. Buyers compare price, mileage and offers online."
+   },
+   {
+    "k": "Supplier power",
+    "v": "Medium. Steel, batteries and chips can become costly or scarce."
+   }
+  ],
+  "pestle": [
+   {
+    "k": "Political",
+    "v": "GST rates, EV incentives and trade deals."
+   },
+   {
+    "k": "Economic",
+    "v": "Loan rates, fuel prices and incomes drive demand."
+   },
+   {
+    "k": "Social",
+    "v": "People prefer SUVs, premium bikes and connected features."
+   },
+   {
+    "k": "Technological",
+    "v": "EVs, hybrids, software and driver-assistance features."
+   },
+   {
+    "k": "Legal",
+    "v": "Emission, safety and recycling rules."
+   },
+   {
+    "k": "Environmental",
+    "v": "Pressure to cut pollution and use cleaner fuel."
+   }
+  ],
+  "fourp": [
+   {
+    "k": "Product",
+    "v": "Models for different budgets, with petrol, CNG, hybrid or electric options."
+   },
+   {
+    "k": "Price",
+    "v": "Entry to premium price points, plus finance and exchange offers."
+   },
+   {
+    "k": "Place",
+    "v": "Dealers, service centres and online booking."
+   },
+   {
+    "k": "Promotion",
+    "v": "Launch events, cricket, test drives and festive offers."
+   }
+  ],
+  "ansoff": [
+   {
+    "k": "Market penetration",
+    "v": "More dealers and better finance offers."
+   },
+   {
+    "k": "Market development",
+    "v": "Exports and small towns."
+   },
+   {
+    "k": "Product development",
+    "v": "New EVs, SUVs or premium models."
+   },
+   {
+    "k": "Diversification",
+    "v": "Finance, charging and used vehicles."
+   }
+  ],
+  "note": "Framework views are analysis built from the verified facts on this page, not company statements."
+ },
+ "glossary": {
+  "Revenue": "Total money earned from the business in a period, before costs.",
+  "Net profit": "What is left after all costs and taxes. The company's final earnings.",
+  "Consolidated": "Figures for the company together with its subsidiaries. 'Standalone' means the parent company alone.",
+  "EBITDA margin": "Operating profit before interest, tax and depreciation, as a % of sales. Shows how efficiently the core business runs.",
+  "Market share": "A company's sales as a % of the total sales of its industry.",
+  "Dividend": "Part of the profit paid to shareholders, per share.",
+  "Exceptional items": "One-time gains or costs, like selling a business. Remove them to see how the normal business is doing.",
+  "Attrition": "The % of employees who leave in a year. Also called employee turnover.",
+  "Volume growth": "Growth in the number of units sold, not just higher prices. The best sign of real demand.",
+  "Input costs": "What the company pays for raw materials, packing and fuel. When these rise faster than prices, margins fall.",
+  "Demerger": "Separating one business into a new, independent company.",
+  "BRSR": "Business Responsibility and Sustainability Report: an official yearly report on people, environment and governance that big listed companies must publish.",
+  "EV": "Electric vehicle: runs on a battery and motor instead of petrol or diesel.",
+  "SUV": "Sport Utility Vehicle: a taller car with higher ground clearance, now the most popular car type in India.",
+  "Wholesale": "Vehicles sent from the company to dealers. 'Retail' means vehicles sold to final customers.",
+  "PLI": "Production Linked Incentive: a government scheme that pays companies for making advanced products, such as EVs, in India.",
+  "Localisation": "Buying or making parts in India instead of importing them. It cuts cost and risk.",
+  "Capex": "Capital expenditure: money spent on factories, machines and new models.",
+  "Exports": "Vehicles or goods made in India and sold in other countries.",
+  "Operating margin": "Operating profit as a % of revenue."
+ },
+ "roles": {
+  "Finance": {
+   "measured": [
+    "Cost per vehicle",
+    "Budget accuracy",
+    "Working capital"
+   ],
+   "skills": [
+    "Costing",
+    "Excel",
+    "Reading a P&L"
+   ],
+   "tip": "Know revenue, profit and margin, and explain how steel and battery prices affect them.",
+   "kv": [
+    {
+     "k": "India sales Q2 FY27",
+     "v": "2.02 lakh",
+     "term": "Wholesale"
+    },
+    {
+     "k": "EVs sold Q2 FY27",
+     "v": "47,150",
+     "term": "EV"
+    },
+    {
+     "k": "Revenue Q2 FY27",
+     "v": "₹96,920 cr",
+     "term": "Revenue"
+    },
+    {
+     "k": "Net loss Q2 FY27",
+     "v": "−₹5,531 cr",
+     "term": "Exceptional items"
+    }
+   ]
+  },
+  "Marketing": {
+   "measured": [
+    "Enquiries and test drives",
+    "Market share",
+    "Launch success"
+   ],
+   "skills": [
+    "Customer segmentation",
+    "Digital campaigns",
+    "Product comparison"
+   ],
+   "tip": "Compare one model with its closest rival on three points.",
+   "kv": [
+    {
+     "k": "India sales Q2 FY27",
+     "v": "2.02 lakh",
+     "term": "Wholesale"
+    },
+    {
+     "k": "EVs sold Q2 FY27",
+     "v": "47,150",
+     "term": "EV"
+    },
+    {
+     "k": "Revenue Q2 FY27",
+     "v": "₹96,920 cr",
+     "term": "Revenue"
+    },
+    {
+     "k": "Net loss Q2 FY27",
+     "v": "−₹5,531 cr",
+     "term": "Exceptional items"
+    }
+   ]
+  },
+  "HR": {
+   "measured": [
+    "Hiring speed",
+    "Shop-floor safety and training",
+    "Attrition"
+   ],
+   "skills": [
+    "Labour laws basics",
+    "Talent acquisition",
+    "HR analytics"
+   ],
+   "tip": "Talk about re-skilling workers for EVs and about factory safety.",
+   "kv": [
+    {
+     "k": "India sales Q2 FY27",
+     "v": "2.02 lakh",
+     "term": "Wholesale"
+    },
+    {
+     "k": "Leader",
+     "v": "Shailesh Chandra"
+    },
+    {
+     "k": "HQ",
+     "v": "Mumbai"
+    },
+    {
+     "k": "Sector",
+     "v": "Automobiles"
+    }
+   ]
+  },
+  "Sales": {
+   "measured": [
+    "Dealer sales targets",
+    "Dealer stock days",
+    "Customer satisfaction"
+   ],
+   "skills": [
+    "Dealer management",
+    "Negotiation",
+    "Basic vehicle finance"
+   ],
+   "tip": "Learn how a dealer earns: vehicle margin, finance, insurance, service and spares.",
+   "kv": [
+    {
+     "k": "India sales Q2 FY27",
+     "v": "2.02 lakh",
+     "term": "Wholesale"
+    },
+    {
+     "k": "Leader",
+     "v": "Shailesh Chandra"
+    },
+    {
+     "k": "HQ",
+     "v": "Mumbai"
+    },
+    {
+     "k": "Sector",
+     "v": "Automobiles"
+    }
+   ]
+  },
+  "Operations": {
+   "measured": [
+    "Cost per unit",
+    "Defects",
+    "On-time production"
+   ],
+   "skills": [
+    "Lean and Kaizen basics",
+    "Supply chain",
+    "Excel"
+   ],
+   "tip": "Learn 5S, Kaizen and just-in-time in simple words.",
+   "kv": [
+    {
+     "k": "India sales Q2 FY27",
+     "v": "2.02 lakh",
+     "term": "Wholesale"
+    },
+    {
+     "k": "Leader",
+     "v": "Shailesh Chandra"
+    },
+    {
+     "k": "HQ",
+     "v": "Mumbai"
+    },
+    {
+     "k": "Sector",
+     "v": "Automobiles"
+    }
+   ]
+  },
+  "Other": {
+   "measured": [
+    "Depends on the role"
+   ],
+   "skills": [
+    "Business basics",
+    "Communication",
+    "Excel"
+   ],
+   "tip": "Pick a role above to see role-specific preparation.",
+   "kv": [
+    {
+     "k": "India sales Q2 FY27",
+     "v": "2.02 lakh",
+     "term": "Wholesale"
+    },
+    {
+     "k": "Leader",
+     "v": "Shailesh Chandra"
+    },
+    {
+     "k": "HQ",
+     "v": "Mumbai"
+    },
+    {
+     "k": "Sector",
+     "v": "Automobiles"
+    }
+   ]
+  }
+ },
+ "interview": {
+  "steps_label": "Commonly reported by students for campus hiring. Not published officially, so confirm with your placement cell.",
+  "steps": [
+   {
+    "t": "Online test",
+    "d": "Aptitude, reasoning and English"
+   },
+   {
+    "t": "Group discussion",
+    "d": "For some roles, such as management trainee"
+   },
+   {
+    "t": "Personal interview",
+    "d": "Role knowledge, the company and HR questions"
+   }
+  ],
+  "questions": {
+   "Finance": [
+    {
+     "q": "The company's revenue rose 34% but it made a loss. Why?",
+     "a": "It took a one-time charge of ₹6,738 crore, mostly to restructure JLR. Without it, there was a small profit before tax."
+    },
+    {
+     "q": "Why does last year's Q2 show a profit of ₹76,170 crore?",
+     "a": "That was mostly a paper gain from splitting the truck business into a new company. It is not normal business profit."
+    }
+   ],
+   "Marketing": [
+    {
+     "q": "How would you convince a family to buy a Tata EV?",
+     "a": "Match range to daily travel, show running cost against petrol, explain home charging and battery warranty, and offer a weekend test drive."
+    },
+    {
+     "q": "Tata Motors is now two companies. How would you explain it simply?",
+     "a": "One makes cars and owns JLR. The other makes trucks and buses. Both belong to the Tata Group."
+    }
+   ],
+   "HR": [
+    {
+     "q": "How would you prepare factory workers for the move to EVs?",
+     "a": "Map the new skills, train in small batches with ITIs, certify people and give trained workers better roles."
+    }
+   ],
+   "Sales": [
+    {
+     "q": "A customer likes our vehicle but says the rival is cheaper. What do you say?",
+     "a": "Ask what matters most, compare total cost including fuel, service and resale, offer a test drive and explain finance options."
+    }
+   ],
+   "Operations": [
+    {
+     "q": "What does just-in-time mean and what is its risk?",
+     "a": "Parts arrive only when needed, so stock cost is low. The risk is that one delayed supplier can stop the line, so key parts need backup."
+    }
+   ],
+   "Other": [
+    {
+     "q": "What is the difference between wholesale and retail sales?",
+     "a": "Wholesale is vehicles sent to dealers; retail is vehicles sold to customers. A big gap means dealers are holding stock."
+    }
+   ],
+   "common": [
+    {
+     "q": "Who leads Tata Motors PV?",
+     "a": "Shailesh Chandra is MD & CEO; P. B. Balaji is CEO, Jaguar Land Rover; N. Chandrasekaran is Chairman."
+    },
+    {
+     "q": "What recent news caught your attention?",
+     "a": "For example: Loss of ₹5,531 crore after a ₹6,738 crore one-time charge."
+    },
+    {
+     "q": "Why Tata Motors PV?",
+     "a": "Use the 'Why us?' draft and add your own reason."
+    }
+   ]
+  },
+  "why_us": "Tata's cars have won Indian buyers with safety and electric technology: sales grew 40% last quarter and EVs nearly doubled. The company is also rebuilding JLR, so there is a lot to learn about turnarounds. I want to be part of this phase in [your role].",
+  "ask": [
+   "How do the India car teams and JLR teams learn from each other?",
+   "How is the company balancing petrol, CNG, hybrid and electric models?",
+   "What does success look like for a new joiner in the first six months?"
+  ],
+  "gd": [
+   {
+    "t": "Is India ready for electric vehicles?",
+    "for": "Running cost is low, choices are growing and city charging is improving.",
+    "against": "Price, charging outside cities and battery worries still slow buyers."
+   },
+   {
+    "t": "Should old vehicles be banned after a fixed age?",
+    "for": "It cuts pollution and improves road safety.",
+    "against": "A fitness test is fairer than age, and many families cannot afford a new vehicle."
+   }
+  ],
+  "avoid": [
+   "Don't say this company makes trucks and buses; that is now Tata Motors Ltd (commercial vehicles).",
+   "Don't quote last year's ₹76,170 crore profit as normal profit; it was a one-time gain.",
+   "Don't forget JLR; it brings most of the revenue."
+  ],
+  "night": [
+   "MD & CEO: Shailesh Chandra",
+   "HQ: Mumbai · NSE: TMPV",
+   "India sales Q2 FY27: 2.02 lakh (+40%)",
+   "EVs sold Q2 FY27: 47,150 (+90%)",
+   "Revenue Q2 FY27: ₹96,920 cr (+34%)",
+   "Rivals: Maruti Suzuki, Mahindra & Mahindra, Hyundai Motor India, JSW MG Motor",
+   "Read 2 headlines from the live news",
+   "Practise 'Why us?' in under 60 seconds",
+   "Keep 2 questions ready to ask them",
+   "Know your role's 3 key terms"
+  ]
+ },
+ "quiz": [
+  {
+   "q": "Who is MD & CEO?",
+   "o": [
+    "Girish Wagh",
+    "Shailesh Chandra",
+    "P. B. Balaji"
+   ],
+   "a": 1
+  },
+  {
+   "q": "Which luxury brands does it own?",
+   "o": [
+    "Audi and Skoda",
+    "Volvo and Polestar",
+    "Jaguar and Land Rover"
+   ],
+   "a": 2
+  },
+  {
+   "q": "What happened in October 2025?",
+   "o": [
+    "Cars and trucks split into two companies",
+    "It bought Kia",
+    "It left India"
+   ],
+   "a": 0
+  },
+  {
+   "q": "EV sales in Q2 FY27 grew by about:",
+   "o": [
+    "9%",
+    "90%",
+    "19%"
+   ],
+   "a": 1
+  },
+  {
+   "q": "Why was there a loss in Q2 FY27?",
+   "o": [
+    "Factory fire in Pune",
+    "Fall in India sales",
+    "One-time JLR restructuring charge"
+   ],
+   "a": 2
+  }
+ ],
+ "checked": "25 Dec 2026"
+}

@@ -1,0 +1,915 @@
+{
+ "id": "tcs",
+ "name": "Tata Consultancy Services (TCS)",
+ "short": "TS",
+ "color": "#1A4FA3",
+ "line": "India's largest IT services company, part of the Tata Group, with about 6 lakh employees",
+ "sector": "IT services",
+ "hq": "Mumbai, Maharashtra",
+ "listed": "NSE: TCS · BSE: 532540",
+ "website": "https://www.tcs.com",
+ "news_query": "TCS Tata Consultancy Services",
+ "src": {
+  "q2": {
+   "label": "Q2 FY27 results (Free Press Journal)",
+   "url": "https://www.freepressjournal.in/business/tcs-net-profit-up-025-to-13884-crore-in-q2-fy27-revenue-rises-to-73188-crore"
+  },
+  "q2b": {
+   "label": "Q2 FY27 results (Upstox)",
+   "url": "https://upstox.com/news/market-news/earnings/tcs-q2-results-net-profit-rises-15-to-13-884-crore-revenue-jumps-11-yo-y-tcv-rises-to-9-6-billion/article-201534/"
+  },
+  "q2c": {
+   "label": "Q2 FY27 results (YourStory)",
+   "url": "https://yourstory.com/enterprise-story/2026/10/tcs-reports-15-rise-in-net-profit-in-q2-of-fy27"
+  },
+  "fy": {
+   "label": "FY26 results (Business Today)",
+   "url": "https://www.businesstoday.in/markets/stocks/story/tcs-q4-results-2026-key-takeaways-quarterly-earnings-highlights-524896-2026-04-09"
+  },
+  "fyb": {
+   "label": "FY26 results (Deccan Herald)",
+   "url": "https://www.deccanherald.com/business/companies/tcs-q4-net-profit-jumps-1222-to-rs-13718-crore-3961962"
+  },
+  "lead": {
+   "label": "Leadership changes, July 2026 (People Matters)",
+   "url": "https://www.peoplematters.in/news/leadership/tcs-carries-out-biggest-reshuffle-since-2023-moves-leaders-across-bfsi-cybersecurity-energy-50799"
+  },
+  "hr": {
+   "label": "Workforce fell by 23,000 in FY26 (People Matters)",
+   "url": "https://www.peoplematters.in/news/compensation-benefits/tcs-ceo-salary-jumps-to-indian-rupee28-crore-company-workforce-shrinks-by-over-23000-49779"
+  },
+  "csr": {
+   "label": "India's top CSR spenders (India CSR)",
+   "url": "https://indiacsr.in/csr-spending-top-companies-invest-eliance-industries-ranks-first/"
+  },
+  "wiki": {
+   "label": "Wikipedia (with citations)",
+   "url": "https://en.wikipedia.org/wiki/Tata_Consultancy_Services"
+  }
+ },
+ "tiles": [
+  {
+   "v": 267021,
+   "fmt": "cr",
+   "label": "Revenue FY26",
+   "sub": "Year to Mar 2026 · +4.6%",
+   "term": "Revenue"
+  },
+  {
+   "v": 49210,
+   "fmt": "cr",
+   "label": "Net profit FY26",
+   "sub": "Year to Mar 2026",
+   "term": "Net profit"
+  },
+  {
+   "v": 598056,
+   "fmt": "num",
+   "label": "Employees",
+   "sub": "30 September 2026",
+   "term": "Headcount"
+  }
+ ],
+ "kpis": [
+  {
+   "v": "₹73,188 cr",
+   "k": "Revenue Q2 FY27",
+   "s": "+11.2%"
+  },
+  {
+   "v": "₹13,884 cr",
+   "k": "Net profit Q2 FY27",
+   "s": "+15%"
+  },
+  {
+   "v": "$9.6 bn",
+   "k": "Deals signed",
+   "s": "Q2 FY27"
+  },
+  {
+   "v": "13.3%",
+   "k": "Attrition",
+   "s": "last 12 months"
+  }
+ ],
+ "brief": [
+  {
+   "t": "TCS began in 1968 as a Tata division and is now India's largest IT services company. Tata Sons owns about 72%.",
+   "s": [
+    "wiki"
+   ]
+  },
+  {
+   "t": "K. Krithivasan is CEO & MD and N. Chandrasekaran is Chairman.",
+   "s": [
+    "lead",
+    "wiki"
+   ]
+  },
+  {
+   "t": "Q2 FY27 revenue rose 11.2% in rupees to ₹73,188 crore, and profit 15% to ₹13,884 crore.",
+   "s": [
+    "q2",
+    "q2b"
+   ]
+  },
+  {
+   "t": "AI work now runs at a yearly rate of over $3 billion.",
+   "s": [
+    "q2",
+    "q2c"
+   ]
+  },
+  {
+   "t": "Staff numbers fell by over 23,000 in FY26 but rose again to about 5.98 lakh by September 2026.",
+   "s": [
+    "hr",
+    "q2c"
+   ]
+  }
+ ],
+ "timeline": [
+  {
+   "y": "1968",
+   "t": "Starts as Tata Computer Systems.",
+   "s": [
+    "wiki"
+   ]
+  },
+  {
+   "y": "Aug 2004",
+   "t": "Lists on the stock market.",
+   "s": [
+    "wiki"
+   ]
+  },
+  {
+   "y": "2025",
+   "t": "Announces a cut of about 2% of its workforce.",
+   "s": [
+    "wiki"
+   ]
+  },
+  {
+   "y": "Mar 2026",
+   "t": "FY26 headcount ends at 5,84,519.",
+   "s": [
+    "fyb",
+    "hr"
+   ]
+  },
+  {
+   "y": "Jul 2026",
+   "t": "Makes its biggest leadership changes since 2023.",
+   "s": [
+    "lead"
+   ]
+  },
+  {
+   "y": "Oct 2026",
+   "t": "Q2 FY27 profit rises 15%.",
+   "s": [
+    "q2b",
+    "q2c"
+   ]
+  }
+ ],
+ "model": {
+  "how": "TCS builds, runs and improves technology for large companies in banking, retail, telecom and other fields, mostly in the US, UK and Europe. It earns by project, by team or by result, and keeps cost low through big delivery centres in India.",
+  "flow": [
+   "Wins long contracts from global clients",
+   "Teams in India and abroad do the work",
+   "Earns monthly fees, mostly in dollars",
+   "Profit after salaries, travel and technology"
+  ],
+  "facts": [
+   {
+    "k": "Operating margin Q2 FY27",
+    "v": "24.0%",
+    "term": "Operating margin",
+    "s": [
+     "q2c"
+    ]
+   },
+   {
+    "k": "Deals signed FY26",
+    "v": "$40.7 bn",
+    "term": "TCV",
+    "s": [
+     "fy"
+    ]
+   }
+  ]
+ },
+ "industry": {
+  "regulator": "No single regulator; MeitY (IT and data rules), data-protection law, and SEBI for the listed company",
+  "points": [
+   "Generative AI is the big change: clients want faster work at a lower price, but also new AI projects.",
+   "Growth in constant currency has been slow, so rupee growth can look better than the real picture.",
+   "TCS revenue grew 11.2% in rupees, but only 0.5% over the previous quarter in constant currency."
+  ],
+  "s": [
+   "q2",
+   "q2b"
+  ]
+ },
+ "people": [
+  {
+   "ini": "KK",
+   "name": "K. Krithivasan",
+   "role": "CEO & Managing Director",
+   "since": "since 2023",
+   "note": "Long-time TCS leader from the banking business.",
+   "s": [
+    "lead"
+   ]
+  },
+  {
+   "ini": "NC",
+   "name": "N. Chandrasekaran",
+   "role": "Chairman",
+   "since": "",
+   "note": "Former TCS CEO; his term as Tata Sons Chairman runs to February 2027.",
+   "s": [
+    "wiki"
+   ]
+  },
+  {
+   "ini": "AS",
+   "name": "Aarthi Subramanian",
+   "role": "President & COO",
+   "since": "",
+   "note": "Runs operations.",
+   "s": [
+    "fyb"
+   ]
+  }
+ ],
+ "people_changes": [],
+ "numbers": {
+  "fy": "FY 2025-26 (year to 31 Mar 2026, consolidated)",
+  "rows": [
+   {
+    "k": "Revenue FY26",
+    "v": "₹2,67,021 cr (+4.6%)",
+    "term": "Revenue",
+    "s": [
+     "fy",
+     "fyb"
+    ]
+   },
+   {
+    "k": "Net profit FY26",
+    "v": "₹49,210 cr",
+    "term": "Net profit",
+    "s": [
+     "fy",
+     "fyb"
+    ]
+   },
+   {
+    "k": "Employees, Mar 2026",
+    "v": "5,84,519",
+    "term": "Headcount",
+    "s": [
+     "fyb",
+     "hr"
+    ]
+   },
+   {
+    "k": "Revenue Q2 FY27",
+    "v": "₹73,188 cr (+11.2%)",
+    "term": "Revenue",
+    "s": [
+     "q2",
+     "q2b"
+    ]
+   },
+   {
+    "k": "Net profit Q2 FY27",
+    "v": "₹13,884 cr (+15%)",
+    "term": "Net profit",
+    "s": [
+     "q2",
+     "q2b"
+    ]
+   }
+  ],
+  "latest": {
+   "label": "Latest quarter: Q2 FY27 (Jul–Sep 2026, consolidated)",
+   "points": [
+    {
+     "t": "Profit rose 15% to ₹13,884 crore; revenue rose 11.2% to ₹73,188 crore.",
+     "s": [
+      "q2b",
+      "q2c"
+     ],
+     "term": "Net profit"
+    },
+    {
+     "t": "Deals worth $9.6 billion were signed.",
+     "s": [
+      "q2b",
+      "q2c"
+     ],
+     "term": "TCV"
+    },
+    {
+     "t": "AI revenue crossed a yearly rate of $3 billion.",
+     "s": [
+      "q2",
+      "q2c"
+     ],
+     "term": "Generative AI"
+    }
+   ]
+  },
+  "say": "TCS profit grew 15% last quarter, it signed deals of $9.6 billion, and AI work now runs at over $3 billion a year."
+ },
+ "rivals": {
+  "metric": "Main competitors",
+  "names": [
+   "Infosys",
+   "Accenture",
+   "HCLTech",
+   "Wipro",
+   "Cognizant"
+  ],
+  "note": "Accenture is larger worldwide; Infosys is the closest Indian rival."
+ },
+ "network": {
+  "rows": [
+   {
+    "k": "Employees (Sep 2026)",
+    "v": "5,98,056"
+   },
+   {
+    "k": "Parent",
+    "v": "Tata Sons (~72%)"
+   },
+   {
+    "k": "Head office",
+    "v": "Mumbai"
+   }
+  ],
+  "local": "TCS has offices across India, including Delhi-NCR and Chandigarh region hiring. Management Students can apply for its business-process and analyst roles.",
+  "s": [
+   "q2c",
+   "wiki"
+  ]
+ },
+ "employer": {
+  "rows": [
+   {
+    "k": "Employees (Mar 2026)",
+    "v": "5,84,519"
+   },
+   {
+    "k": "Change in FY26",
+    "v": "−23,000+"
+   }
+  ],
+  "note": "From the FY26 annual report, as reported by People Matters."
+ },
+ "csr": {
+  "t": "TCS is one of India's largest CSR spenders, with ₹949 crore in FY25. Its work focuses on education, skills and health.",
+  "s": [
+   "csr"
+  ]
+ },
+ "swot": {
+  "s": [
+   {
+    "t": "Largest Indian IT company with the Tata name",
+    "s": [
+     "wiki",
+     "q2b"
+    ]
+   },
+   {
+    "t": "Industry-leading margin of about 24–25%",
+    "s": [
+     "fy",
+     "q2c"
+    ]
+   }
+  ],
+  "w": [
+   {
+    "t": "Slow growth in constant currency",
+    "s": [
+     "q2",
+     "fy"
+    ]
+   },
+   {
+    "t": "Workforce shrank in FY26",
+    "s": [
+     "hr"
+    ]
+   }
+  ],
+  "o": [
+   {
+    "t": "AI services above $3 billion a year",
+    "s": [
+     "q2",
+     "q2c"
+    ]
+   },
+   {
+    "t": "Large deals",
+    "s": [
+     "q2b"
+    ]
+   }
+  ],
+  "t": [
+   {
+    "t": "AI can reduce routine work",
+    "s": [
+     "lead"
+    ]
+   },
+   {
+    "t": "US and Europe slowdown",
+    "s": [
+     "fy"
+    ]
+   }
+  ]
+ },
+ "bcg": null,
+ "bcg_note": "A BCG matrix needs share and growth for each service line from one official source, so we don't plot one. In interviews, compare AI work, cloud, consulting and older maintenance work.",
+ "frameworks": {
+  "porter": [
+   {
+    "k": "Rivalry",
+    "v": "Very high. Indian and global IT firms bid for the same contracts."
+   },
+   {
+    "k": "New entrants",
+    "v": "Medium. Starting is easy, but winning large global clients is hard."
+   },
+   {
+    "k": "Substitutes",
+    "v": "Rising. Clients' own centres in India and AI tools."
+   },
+   {
+    "k": "Buyer power",
+    "v": "High. Big clients negotiate hard on price."
+   },
+   {
+    "k": "Supplier power",
+    "v": "Medium. Skilled people and cloud partners matter most."
+   }
+  ],
+  "pestle": [
+   {
+    "k": "Political",
+    "v": "US visa and trade rules."
+   },
+   {
+    "k": "Economic",
+    "v": "Client budgets fall when the US or Europe slows."
+   },
+   {
+    "k": "Social",
+    "v": "Demand for new skills and flexible work."
+   },
+   {
+    "k": "Technological",
+    "v": "Generative AI, cloud and cyber security."
+   },
+   {
+    "k": "Legal",
+    "v": "Data privacy, contracts and AI rules."
+   },
+   {
+    "k": "Environmental",
+    "v": "Green data centres and net-zero targets."
+   }
+  ],
+  "fourp": [
+   {
+    "k": "Product",
+    "v": "Software services, cloud, AI, consulting, engineering and platforms."
+   },
+   {
+    "k": "Price",
+    "v": "Per person, fixed price or outcome-based."
+   },
+   {
+    "k": "Place",
+    "v": "Delivery centres in India and offices near clients."
+   },
+   {
+    "k": "Promotion",
+    "v": "Client events, analyst ratings and case studies."
+   }
+  ],
+  "ansoff": [
+   {
+    "k": "Market penetration",
+    "v": "More work from current clients."
+   },
+   {
+    "k": "Market development",
+    "v": "New countries and mid-size clients."
+   },
+   {
+    "k": "Product development",
+    "v": "AI services and platforms."
+   },
+   {
+    "k": "Diversification",
+    "v": "Data centres, chips or software products."
+   }
+  ],
+  "note": "Framework views are analysis built from the verified facts on this page, not company statements."
+ },
+ "glossary": {
+  "Revenue": "Total money earned from the business in a period, before costs.",
+  "Net profit": "What is left after all costs and taxes. The company's final earnings.",
+  "Consolidated": "Figures for the company together with its subsidiaries. 'Standalone' means the parent company alone.",
+  "EBITDA margin": "Operating profit before interest, tax and depreciation, as a % of sales. Shows how efficiently the core business runs.",
+  "Market share": "A company's sales as a % of the total sales of its industry.",
+  "Dividend": "Part of the profit paid to shareholders, per share.",
+  "Exceptional items": "One-time gains or costs, like selling a business. Remove them to see how the normal business is doing.",
+  "Attrition": "The % of employees who leave in a year. Also called employee turnover.",
+  "Volume growth": "Growth in the number of units sold, not just higher prices. The best sign of real demand.",
+  "Input costs": "What the company pays for raw materials, packing and fuel. When these rise faster than prices, margins fall.",
+  "Demerger": "Separating one business into a new, independent company.",
+  "BRSR": "Business Responsibility and Sustainability Report: an official yearly report on people, environment and governance that big listed companies must publish.",
+  "TCV": "Total Contract Value: the full value of deals signed in a period. It shows future work.",
+  "Constant currency": "Growth after removing the effect of exchange rates. It shows the real growth.",
+  "Operating margin": "Operating profit as a % of revenue. In IT, mainly decided by salaries, utilisation and pricing.",
+  "Utilisation": "The % of employees working on client projects at a time.",
+  "Bench": "Employees who are waiting for a project.",
+  "Guidance": "The company's own estimate of its growth for the coming quarter or year.",
+  "Headcount": "The total number of employees.",
+  "BFSI": "Banking, Financial Services and Insurance, the biggest client group for Indian IT.",
+  "GCC": "Global Capability Centre: an office a foreign company opens in India to do its own technology and business work.",
+  "Offshoring": "Doing a client's work from another country, such as India, at a lower cost.",
+  "Generative AI": "AI that creates text, code or images. It speeds up work and changes how IT projects are priced.",
+  "Buyback": "When a company buys its own shares from shareholders, returning cash to them."
+ },
+ "roles": {
+  "Finance": {
+   "measured": [
+    "Project margin",
+    "Billing on time",
+    "Forecast accuracy"
+   ],
+   "skills": [
+    "Excel",
+    "Revenue and margin analysis",
+    "Foreign-exchange basics"
+   ],
+   "tip": "Know revenue, margin and why constant-currency growth matters.",
+   "kv": [
+    {
+     "k": "Revenue Q2 FY27",
+     "v": "₹73,188 cr",
+     "term": "Revenue"
+    },
+    {
+     "k": "Net profit Q2 FY27",
+     "v": "₹13,884 cr",
+     "term": "Net profit"
+    },
+    {
+     "k": "Deals signed",
+     "v": "$9.6 bn",
+     "term": "TCV"
+    },
+    {
+     "k": "Attrition",
+     "v": "13.3%",
+     "term": "Attrition"
+    }
+   ]
+  },
+  "Marketing": {
+   "measured": [
+    "Qualified leads",
+    "Win support",
+    "Brand visibility"
+   ],
+   "skills": [
+    "B2B marketing",
+    "Content writing",
+    "Research"
+   ],
+   "tip": "Learn how business-to-business marketing differs from selling to consumers.",
+   "kv": [
+    {
+     "k": "Revenue Q2 FY27",
+     "v": "₹73,188 cr",
+     "term": "Revenue"
+    },
+    {
+     "k": "Net profit Q2 FY27",
+     "v": "₹13,884 cr",
+     "term": "Net profit"
+    },
+    {
+     "k": "Deals signed",
+     "v": "$9.6 bn",
+     "term": "TCV"
+    },
+    {
+     "k": "Attrition",
+     "v": "13.3%",
+     "term": "Attrition"
+    }
+   ]
+  },
+  "HR": {
+   "measured": [
+    "Time to hire",
+    "Attrition",
+    "Training completion"
+   ],
+   "skills": [
+    "Talent acquisition",
+    "HR analytics",
+    "Learning platforms"
+   ],
+   "tip": "Know headcount and attrition, and talk about re-skilling people for AI.",
+   "kv": [
+    {
+     "k": "Revenue Q2 FY27",
+     "v": "₹73,188 cr",
+     "term": "Revenue"
+    },
+    {
+     "k": "Leader",
+     "v": "K. Krithivasan"
+    },
+    {
+     "k": "HQ",
+     "v": "Mumbai"
+    },
+    {
+     "k": "Sector",
+     "v": "IT services"
+    }
+   ]
+  },
+  "Sales": {
+   "measured": [
+    "Deals won",
+    "Revenue per account",
+    "Pipeline"
+   ],
+   "skills": [
+    "Proposal writing",
+    "Presentation",
+    "Negotiation"
+   ],
+   "tip": "Non-tech graduates often start in pre-sales, inside sales or bid support. Know what an RFP is.",
+   "kv": [
+    {
+     "k": "Revenue Q2 FY27",
+     "v": "₹73,188 cr",
+     "term": "Revenue"
+    },
+    {
+     "k": "Leader",
+     "v": "K. Krithivasan"
+    },
+    {
+     "k": "HQ",
+     "v": "Mumbai"
+    },
+    {
+     "k": "Sector",
+     "v": "IT services"
+    }
+   ]
+  },
+  "Operations": {
+   "measured": [
+    "Service-level targets",
+    "Process accuracy",
+    "Automation savings"
+   ],
+   "skills": [
+    "Process mapping",
+    "Excel or Power BI",
+    "Project coordination"
+   ],
+   "tip": "Business-process, PMO and analyst roles suit Management Students. Give one process you improved.",
+   "kv": [
+    {
+     "k": "Revenue Q2 FY27",
+     "v": "₹73,188 cr",
+     "term": "Revenue"
+    },
+    {
+     "k": "Leader",
+     "v": "K. Krithivasan"
+    },
+    {
+     "k": "HQ",
+     "v": "Mumbai"
+    },
+    {
+     "k": "Sector",
+     "v": "IT services"
+    }
+   ]
+  },
+  "Other": {
+   "measured": [
+    "Depends on the role"
+   ],
+   "skills": [
+    "Business basics",
+    "Communication",
+    "Excel"
+   ],
+   "tip": "Pick a role above to see role-specific preparation.",
+   "kv": [
+    {
+     "k": "Revenue Q2 FY27",
+     "v": "₹73,188 cr",
+     "term": "Revenue"
+    },
+    {
+     "k": "Leader",
+     "v": "K. Krithivasan"
+    },
+    {
+     "k": "HQ",
+     "v": "Mumbai"
+    },
+    {
+     "k": "Sector",
+     "v": "IT services"
+    }
+   ]
+  }
+ },
+ "interview": {
+  "steps_label": "Commonly reported by students for campus hiring. Not published officially, so confirm with your placement cell.",
+  "steps": [
+   {
+    "t": "Online test",
+    "d": "Aptitude, reasoning and English"
+   },
+   {
+    "t": "Group discussion",
+    "d": "For some roles, such as management trainee"
+   },
+   {
+    "t": "Personal interview",
+    "d": "Role knowledge, the company and HR questions"
+   }
+  ],
+  "questions": {
+   "Finance": [
+    {
+     "q": "TCS revenue rose 11% in rupees. Is the business really growing 11%?",
+     "a": "No. Much of it came from a weaker rupee. In constant currency, growth was only 0.5% over the previous quarter."
+    },
+    {
+     "q": "What does TCV of $9.6 billion tell you?",
+     "a": "It is the full value of new deals signed. The money will come over several years, not in one quarter."
+    }
+   ],
+   "Marketing": [
+    {
+     "q": "How do you market IT services to a bank?",
+     "a": "Show proof from similar banks, bring experts, offer a small pilot and explain value in cost, speed or risk."
+    },
+    {
+     "q": "How would you improve TCS's image among freshers after job cuts?",
+     "a": "Be open about reasons, show training and AI projects, and let young employees tell their own stories."
+    }
+   ],
+   "HR": [
+    {
+     "q": "How would you re-skill employees for AI at TCS?",
+     "a": "Map current skills, set short learning paths, give real project practice and link certificates to better roles."
+    }
+   ],
+   "Sales": [
+    {
+     "q": "What is an RFP and what would you do when you receive one?",
+     "a": "A Request for Proposal is a client's written need. Read it, list questions, build a team, prepare solution and price, and submit before the deadline."
+    }
+   ],
+   "Operations": [
+    {
+     "q": "How would you improve a slow business process for a client?",
+     "a": "Map each step, find delays and rework, remove or automate steps, test with a small team and measure the time saved."
+    }
+   ],
+   "Other": [
+    {
+     "q": "What can Management Students do in an IT company?",
+     "a": "Business analyst, pre-sales, project support, HR, finance, marketing and process operations roles, all working with technical teams."
+    }
+   ],
+   "common": [
+    {
+     "q": "Who leads TCS?",
+     "a": "K. Krithivasan is CEO & Managing Director; N. Chandrasekaran is Chairman; Aarthi Subramanian is President & COO."
+    },
+    {
+     "q": "What recent news caught your attention?",
+     "a": "For example: Profit rose 15% to ₹13,884 crore; revenue rose 11.2% to ₹73,188 crore."
+    },
+    {
+     "q": "Why TCS?",
+     "a": "Use the 'Why us?' draft and add your own reason."
+    }
+   ]
+  },
+  "why_us": "TCS brings Tata values and world-class technology together, with nearly 6 lakh people serving clients everywhere. It offers strong training and exposure to AI projects now worth over $3 billion a year. I want to build my basics here and contribute to [your role].",
+  "ask": [
+   "How does TCS train freshers for AI-related work?",
+   "How is AI changing entry-level roles in your teams?",
+   "What does success look like for a new joiner in the first six months?"
+  ],
+  "gd": [
+   {
+    "t": "Will AI reduce IT jobs in India?",
+    "for": "Routine coding, testing and support can be automated.",
+    "against": "New work in AI, data, security and consulting will need trained people."
+   },
+   {
+    "t": "Work from office or hybrid work?",
+    "for": "Office helps freshers learn faster and build teams.",
+    "against": "Hybrid saves travel time and widens hiring to small towns."
+   }
+  ],
+  "avoid": [
+   "Don't call rupee growth 'real' growth; mention constant currency.",
+   "Don't say Rajesh Gopinathan is CEO; K. Krithivasan has led since 2023.",
+   "Don't quote employee numbers without the date; they changed a lot in 2026."
+  ],
+  "night": [
+   "CEO & Managing Director: K. Krithivasan",
+   "HQ: Mumbai · NSE: TCS",
+   "Revenue Q2 FY27: ₹73,188 cr (+11.2%)",
+   "Net profit Q2 FY27: ₹13,884 cr (+15%)",
+   "Deals signed: $9.6 bn (Q2 FY27)",
+   "Rivals: Infosys, Accenture, HCLTech, Wipro",
+   "Read 2 headlines from the live news",
+   "Practise 'Why us?' in under 60 seconds",
+   "Keep 2 questions ready to ask them",
+   "Know your role's 3 key terms"
+  ]
+ },
+ "quiz": [
+  {
+   "q": "Who is CEO & MD?",
+   "o": [
+    "Rajesh Gopinathan",
+    "K. Krithivasan",
+    "Salil Parekh"
+   ],
+   "a": 1
+  },
+  {
+   "q": "About how many employees did TCS have in Sep 2026?",
+   "o": [
+    "60,000",
+    "15 lakh",
+    "5.98 lakh"
+   ],
+   "a": 2
+  },
+  {
+   "q": "Who owns most of TCS?",
+   "o": [
+    "Tata Sons",
+    "The Government",
+    "Infosys"
+   ],
+   "a": 0
+  },
+  {
+   "q": "What does TCV mean?",
+   "o": [
+    "Total Cash Volume",
+    "Total Contract Value",
+    "Tata Company Value"
+   ],
+   "a": 1
+  },
+  {
+   "q": "Q2 FY27 profit was about:",
+   "o": [
+    "₹1,388 crore",
+    "₹49,210 crore",
+    "₹13,884 crore"
+   ],
+   "a": 2
+  }
+ ],
+ "checked": "25 Dec 2026"
+}

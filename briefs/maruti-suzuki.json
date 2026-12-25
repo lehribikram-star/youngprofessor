@@ -1,0 +1,884 @@
+{
+ "id": "maruti-suzuki",
+ "name": "Maruti Suzuki",
+ "short": "MS",
+ "color": "#1B3B8B",
+ "line": "India's largest carmaker, controlled by Japan's Suzuki, with models like Swift, Dzire, Brezza and Ertiga",
+ "sector": "Automobiles",
+ "hq": "New Delhi",
+ "listed": "NSE: MARUTI · BSE: 532500",
+ "website": "https://www.marutisuzuki.com",
+ "news_query": "Maruti Suzuki",
+ "src": {
+  "q2": {
+   "label": "Q2 and H1 FY27 results (Equity Bulls)",
+   "url": "https://www.equitybulls.com/news/377839/maruti-suzuki-india-limited-financial-results-q2-and-h1-fy-2026-27"
+  },
+  "q2b": {
+   "label": "Q2 FY27: profit down 27% despite record sales (Autocar Professional)",
+   "url": "https://www.autocarpro.in/news/maruti-suzuki-q2-net-profit-drops-27-percent-to-rs-2415-crore-amid-input-cost-inflation-135496"
+  },
+  "fy": {
+   "label": "FY26 results (Maruti Suzuki, official)",
+   "url": "https://www.marutisuzuki.com/corporate/media/press-releases/2026/april/maruti-suzuki-announces-financial-results-for-fy2025-26"
+  },
+  "fyb": {
+   "label": "FY26 results (JM Financial)",
+   "url": "https://www.jmfinancialservices.in/market-news-and-insights/1688088"
+  },
+  "ceo": {
+   "label": "90% of India's EV exports are ours: Takeuchi (Business Today)",
+   "url": "https://www.businesstoday.in/india-at-100/story/90-evs-exported-out-of-india-are-from-maruti-suzuki-md-ceo-hisashi-takeuchi-550707-2026-08-21"
+  },
+  "ev": {
+   "label": "Maruti driving Make in India, e-Vitara (Business Today)",
+   "url": "https://www.businesstoday.in/magazine/deep-dive/story/manufacturing-majors-maruti-suzuki-driving-make-in-india-552409-2026-08-31"
+  },
+  "csr": {
+   "label": "CSR report FY25 (India CSR)",
+   "url": "https://indiacsr.in/maruti-suzuki-india-spends-rs-158-crore-on-csr-in-fy-2025/"
+  },
+  "hr": {
+   "label": "Wikipedia (with citations)",
+   "url": "https://en.wikipedia.org/wiki/Maruti_Suzuki"
+  }
+ },
+ "tiles": [
+  {
+   "v": 174370,
+   "fmt": "cr",
+   "label": "Net sales FY26",
+   "sub": "Year to Mar 2026 · +20.2%",
+   "term": "Revenue"
+  },
+  {
+   "v": 14445,
+   "fmt": "cr",
+   "label": "Net profit FY26",
+   "sub": "Standalone · record",
+   "term": "Net profit"
+  },
+  {
+   "v": 2422713,
+   "fmt": "num",
+   "label": "Vehicles sold FY26",
+   "sub": "including exports",
+   "term": "Wholesale"
+  }
+ ],
+ "kpis": [
+  {
+   "v": "6.97 lakh",
+   "k": "Vehicles sold Q2 FY27",
+   "s": "+26.5% · record"
+  },
+  {
+   "v": "₹50,616 cr",
+   "k": "Net sales Q2 FY27",
+   "s": "₹40,136 cr a year ago"
+  },
+  {
+   "v": "₹2,415 cr",
+   "k": "Net profit Q2 FY27",
+   "s": "−26.9%"
+  },
+  {
+   "v": "55%",
+   "k": "Share of car exports",
+   "s": "from India, Q1 FY27"
+  }
+ ],
+ "brief": [
+  {
+   "t": "Set up in 1981 as Maruti Udyog; Japan's Suzuki Motor is the majority owner.",
+   "s": [
+    "hr"
+   ]
+  },
+  {
+   "t": "Hisashi Takeuchi is MD & CEO and R. C. Bhargava is Chairman.",
+   "s": [
+    "ceo",
+    "hr"
+   ]
+  },
+  {
+   "t": "Q2 FY27 sales volume hit a record 6.97 lakh vehicles, up 26.5%.",
+   "s": [
+    "q2",
+    "q2b"
+   ]
+  },
+  {
+   "t": "Even so, profit fell 27% to ₹2,415 crore, because raw materials cost more and investments lost value on paper.",
+   "s": [
+    "q2",
+    "q2b"
+   ]
+  },
+  {
+   "t": "Its first electric car, the e-Vitara, came to India in 2026, and Maruti makes most of the EVs exported from India.",
+   "s": [
+    "ev",
+    "ceo"
+   ]
+  }
+ ],
+ "timeline": [
+  {
+   "y": "1981",
+   "t": "Maruti Udyog is set up in February.",
+   "s": [
+    "hr"
+   ]
+  },
+  {
+   "y": "Dec 1983",
+   "t": "The Maruti 800 starts India's small-car story.",
+   "s": [
+    "hr"
+   ]
+  },
+  {
+   "y": "2003",
+   "t": "Lists on NSE and BSE.",
+   "s": [
+    "hr"
+   ]
+  },
+  {
+   "y": "2007",
+   "t": "The government sells its last shares.",
+   "s": [
+    "hr"
+   ]
+  },
+  {
+   "y": "2026",
+   "t": "Launches the e-Vitara, its first electric car in India.",
+   "s": [
+    "ev"
+   ]
+  },
+  {
+   "y": "Oct 2026",
+   "t": "Reports record quarterly sales but lower profit.",
+   "s": [
+    "q2",
+    "q2b"
+   ]
+  }
+ ],
+ "model": {
+  "how": "Maruti Suzuki makes cars in Haryana and Gujarat and sells them through a very large dealer network, plus exports. It earns from high volumes, good fuel efficiency, service and spares, and a low cost per car.",
+  "flow": [
+   "Buys steel, parts and batteries",
+   "Builds cars in Haryana and Gujarat",
+   "Sells through dealers and exports",
+   "Profit from cars, spares and service"
+  ],
+  "facts": [
+   {
+    "k": "Exports FY26",
+    "v": "4,47,774 vehicles",
+    "term": "Exports",
+    "s": [
+     "fy",
+     "fyb"
+    ]
+   },
+   {
+    "k": "Exports Q2 FY27",
+    "v": "1,08,119 vehicles",
+    "term": "Exports",
+    "s": [
+     "q2"
+    ]
+   }
+  ]
+ },
+ "industry": {
+  "regulator": "Ministry of Road Transport & Highways (safety and emission rules); SEBI for the listed company",
+  "points": [
+   "Lower GST from September 2025 made many vehicles cheaper and lifted demand.",
+   "Raw material costs rose in 2026, so many makers raised prices while margins came under pressure.",
+   "Small cars became cheaper after the GST cut, and rising raw material prices linked to the West Asia conflict hit profits in 2026."
+  ],
+  "s": [
+   "q2",
+   "q2b"
+  ]
+ },
+ "people": [
+  {
+   "ini": "HT",
+   "name": "Hisashi Takeuchi",
+   "role": "MD & CEO",
+   "since": "",
+   "note": "Backs a mix of EV, hybrid, CNG and biogas instead of only EVs.",
+   "s": [
+    "ceo",
+    "ev"
+   ]
+  },
+  {
+   "ini": "RB",
+   "name": "R. C. Bhargava",
+   "role": "Chairman",
+   "since": "",
+   "note": "Has been linked with the company since its early years.",
+   "s": [
+    "hr"
+   ]
+  }
+ ],
+ "people_changes": [],
+ "numbers": {
+  "fy": "FY 2025-26 (year to 31 Mar 2026, standalone)",
+  "rows": [
+   {
+    "k": "Net sales FY26",
+    "v": "₹1,74,370 cr (+20.2%)",
+    "term": "Revenue",
+    "s": [
+     "fy",
+     "fyb"
+    ]
+   },
+   {
+    "k": "Net profit FY26",
+    "v": "₹14,445 cr",
+    "term": "Net profit",
+    "s": [
+     "fy",
+     "fyb"
+    ]
+   },
+   {
+    "k": "Vehicles sold FY26",
+    "v": "24,22,713",
+    "term": "Wholesale",
+    "s": [
+     "fy"
+    ]
+   },
+   {
+    "k": "Dividend FY26",
+    "v": "₹140 per share",
+    "term": "Dividend",
+    "s": [
+     "fy"
+    ]
+   },
+   {
+    "k": "Net profit Q2 FY27",
+    "v": "₹2,415 cr (−26.9%)",
+    "term": "Net profit",
+    "s": [
+     "q2",
+     "q2b"
+    ]
+   }
+  ],
+  "latest": {
+   "label": "Latest quarter: Q2 FY27 (Jul–Sep 2026, standalone)",
+   "points": [
+    {
+     "t": "Record 6,96,654 vehicles sold, up 26.5%.",
+     "s": [
+      "q2",
+      "q2b"
+     ],
+     "term": "Wholesale"
+    },
+    {
+     "t": "Net profit fell 26.9% to ₹2,415 crore from ₹3,303 crore.",
+     "s": [
+      "q2",
+      "q2b"
+     ],
+     "term": "Net profit"
+    },
+    {
+     "t": "Paper losses on investments reduced other income.",
+     "s": [
+      "q2",
+      "q2b"
+     ],
+     "term": "Mark-to-market"
+    }
+   ]
+  },
+  "say": "Maruti sold a record 6.97 lakh vehicles last quarter, yet profit fell 27% because of costlier raw materials and paper losses on investments."
+ },
+ "rivals": {
+  "metric": "Main competitors",
+  "names": [
+   "Mahindra & Mahindra",
+   "Tata Motors",
+   "Hyundai Motor India",
+   "Toyota Kirloskar",
+   "Kia India"
+  ],
+  "note": "Mahindra and Tata have gained strongly in SUVs and EVs."
+ },
+ "network": {
+  "rows": [
+   {
+    "k": "Plants",
+    "v": "Haryana, Gujarat"
+   },
+   {
+    "k": "Yearly capacity",
+    "v": "22.5 lakh+"
+   },
+   {
+    "k": "Head office",
+    "v": "New Delhi"
+   }
+  ],
+  "local": "Plants at Gurugram and Manesar are close to Punjab and Chandigarh, so many campus students find roles there or at dealers.",
+  "s": [
+   "hr"
+  ]
+ },
+ "employer": null,
+ "csr": {
+  "t": "CSR work covers road safety, skill training, health care and village development. Maruti spent ₹158.48 crore in FY25, more than the law required.",
+  "s": [
+   "csr"
+  ]
+ },
+ "swot": {
+  "s": [
+   {
+    "t": "India's largest carmaker by volume",
+    "s": [
+     "q2b",
+     "hr"
+    ]
+   },
+   {
+    "t": "55% of India's car exports in Q1 FY27",
+    "s": [
+     "ceo",
+     "ev"
+    ]
+   }
+  ],
+  "w": [
+   {
+    "t": "Profit fell sharply in Q2 FY27",
+    "s": [
+     "q2",
+     "q2b"
+    ]
+   },
+   {
+    "t": "Started late in electric cars",
+    "s": [
+     "ev"
+    ]
+   }
+  ],
+  "o": [
+   {
+    "t": "Lower GST on small cars",
+    "s": [
+     "q2b"
+    ]
+   },
+   {
+    "t": "Exports and e-Vitara",
+    "s": [
+     "ceo",
+     "ev"
+    ]
+   }
+  ],
+  "t": [
+   {
+    "t": "Strong SUV and EV rivals",
+    "s": [
+     "ev"
+    ]
+   },
+   {
+    "t": "Raw material costs and global conflict",
+    "s": [
+     "q2"
+    ]
+   }
+  ]
+ },
+ "bcg": null,
+ "bcg_note": "A BCG matrix needs growth and relative share for each vehicle segment from one official source, so we don't plot one. In interviews, compare which segment is growing fastest.",
+ "frameworks": {
+  "porter": [
+   {
+    "k": "Rivalry",
+    "v": "Very high. Many brands launch new models every year."
+   },
+   {
+    "k": "New entrants",
+    "v": "Medium. Factories and dealer networks cost a lot, but EV makers are entering."
+   },
+   {
+    "k": "Substitutes",
+    "v": "Medium. Used vehicles, public transport and cabs."
+   },
+   {
+    "k": "Buyer power",
+    "v": "High. Buyers compare price, mileage and offers online."
+   },
+   {
+    "k": "Supplier power",
+    "v": "Medium. Steel, batteries and chips can become costly or scarce."
+   }
+  ],
+  "pestle": [
+   {
+    "k": "Political",
+    "v": "GST rates, EV incentives and trade deals."
+   },
+   {
+    "k": "Economic",
+    "v": "Loan rates, fuel prices and incomes drive demand."
+   },
+   {
+    "k": "Social",
+    "v": "People prefer SUVs, premium bikes and connected features."
+   },
+   {
+    "k": "Technological",
+    "v": "EVs, hybrids, software and driver-assistance features."
+   },
+   {
+    "k": "Legal",
+    "v": "Emission, safety and recycling rules."
+   },
+   {
+    "k": "Environmental",
+    "v": "Pressure to cut pollution and use cleaner fuel."
+   }
+  ],
+  "fourp": [
+   {
+    "k": "Product",
+    "v": "Models for different budgets, with petrol, CNG, hybrid or electric options."
+   },
+   {
+    "k": "Price",
+    "v": "Entry to premium price points, plus finance and exchange offers."
+   },
+   {
+    "k": "Place",
+    "v": "Dealers, service centres and online booking."
+   },
+   {
+    "k": "Promotion",
+    "v": "Launch events, cricket, test drives and festive offers."
+   }
+  ],
+  "ansoff": [
+   {
+    "k": "Market penetration",
+    "v": "More dealers and better finance offers."
+   },
+   {
+    "k": "Market development",
+    "v": "Exports and small towns."
+   },
+   {
+    "k": "Product development",
+    "v": "New EVs, SUVs or premium models."
+   },
+   {
+    "k": "Diversification",
+    "v": "Finance, charging and used vehicles."
+   }
+  ],
+  "note": "Framework views are analysis built from the verified facts on this page, not company statements."
+ },
+ "glossary": {
+  "Revenue": "Total money earned from the business in a period, before costs.",
+  "Net profit": "What is left after all costs and taxes. The company's final earnings.",
+  "Consolidated": "Figures for the company together with its subsidiaries. 'Standalone' means the parent company alone.",
+  "EBITDA margin": "Operating profit before interest, tax and depreciation, as a % of sales. Shows how efficiently the core business runs.",
+  "Market share": "A company's sales as a % of the total sales of its industry.",
+  "Dividend": "Part of the profit paid to shareholders, per share.",
+  "Exceptional items": "One-time gains or costs, like selling a business. Remove them to see how the normal business is doing.",
+  "Attrition": "The % of employees who leave in a year. Also called employee turnover.",
+  "Volume growth": "Growth in the number of units sold, not just higher prices. The best sign of real demand.",
+  "Input costs": "What the company pays for raw materials, packing and fuel. When these rise faster than prices, margins fall.",
+  "Demerger": "Separating one business into a new, independent company.",
+  "BRSR": "Business Responsibility and Sustainability Report: an official yearly report on people, environment and governance that big listed companies must publish.",
+  "EV": "Electric vehicle: runs on a battery and motor instead of petrol or diesel.",
+  "SUV": "Sport Utility Vehicle: a taller car with higher ground clearance, now the most popular car type in India.",
+  "Wholesale": "Vehicles sent from the company to dealers. 'Retail' means vehicles sold to final customers.",
+  "PLI": "Production Linked Incentive: a government scheme that pays companies for making advanced products, such as EVs, in India.",
+  "Localisation": "Buying or making parts in India instead of importing them. It cuts cost and risk.",
+  "Capex": "Capital expenditure: money spent on factories, machines and new models.",
+  "Exports": "Vehicles or goods made in India and sold in other countries.",
+  "Operating margin": "Operating profit as a % of revenue.",
+  "Mark-to-market": "Valuing investments at today's market price. A fall shows as a loss even if nothing is sold."
+ },
+ "roles": {
+  "Finance": {
+   "measured": [
+    "Cost per vehicle",
+    "Budget accuracy",
+    "Working capital"
+   ],
+   "skills": [
+    "Costing",
+    "Excel",
+    "Reading a P&L"
+   ],
+   "tip": "Know revenue, profit and margin, and explain how steel and battery prices affect them.",
+   "kv": [
+    {
+     "k": "Vehicles sold Q2 FY27",
+     "v": "6.97 lakh",
+     "term": "Wholesale"
+    },
+    {
+     "k": "Net sales Q2 FY27",
+     "v": "₹50,616 cr",
+     "term": "Revenue"
+    },
+    {
+     "k": "Net profit Q2 FY27",
+     "v": "₹2,415 cr",
+     "term": "Net profit"
+    },
+    {
+     "k": "Share of car exports",
+     "v": "55%",
+     "term": "Exports"
+    }
+   ]
+  },
+  "Marketing": {
+   "measured": [
+    "Enquiries and test drives",
+    "Market share",
+    "Launch success"
+   ],
+   "skills": [
+    "Customer segmentation",
+    "Digital campaigns",
+    "Product comparison"
+   ],
+   "tip": "Compare one model with its closest rival on three points.",
+   "kv": [
+    {
+     "k": "Vehicles sold Q2 FY27",
+     "v": "6.97 lakh",
+     "term": "Wholesale"
+    },
+    {
+     "k": "Net sales Q2 FY27",
+     "v": "₹50,616 cr",
+     "term": "Revenue"
+    },
+    {
+     "k": "Net profit Q2 FY27",
+     "v": "₹2,415 cr",
+     "term": "Net profit"
+    },
+    {
+     "k": "Share of car exports",
+     "v": "55%",
+     "term": "Exports"
+    }
+   ]
+  },
+  "HR": {
+   "measured": [
+    "Hiring speed",
+    "Shop-floor safety and training",
+    "Attrition"
+   ],
+   "skills": [
+    "Labour laws basics",
+    "Talent acquisition",
+    "HR analytics"
+   ],
+   "tip": "Talk about re-skilling workers for EVs and about factory safety.",
+   "kv": [
+    {
+     "k": "Vehicles sold Q2 FY27",
+     "v": "6.97 lakh",
+     "term": "Wholesale"
+    },
+    {
+     "k": "Leader",
+     "v": "Hisashi Takeuchi"
+    },
+    {
+     "k": "HQ",
+     "v": "New Delhi"
+    },
+    {
+     "k": "Sector",
+     "v": "Automobiles"
+    }
+   ]
+  },
+  "Sales": {
+   "measured": [
+    "Dealer sales targets",
+    "Dealer stock days",
+    "Customer satisfaction"
+   ],
+   "skills": [
+    "Dealer management",
+    "Negotiation",
+    "Basic vehicle finance"
+   ],
+   "tip": "Learn how a dealer earns: vehicle margin, finance, insurance, service and spares.",
+   "kv": [
+    {
+     "k": "Vehicles sold Q2 FY27",
+     "v": "6.97 lakh",
+     "term": "Wholesale"
+    },
+    {
+     "k": "Leader",
+     "v": "Hisashi Takeuchi"
+    },
+    {
+     "k": "HQ",
+     "v": "New Delhi"
+    },
+    {
+     "k": "Sector",
+     "v": "Automobiles"
+    }
+   ]
+  },
+  "Operations": {
+   "measured": [
+    "Cost per unit",
+    "Defects",
+    "On-time production"
+   ],
+   "skills": [
+    "Lean and Kaizen basics",
+    "Supply chain",
+    "Excel"
+   ],
+   "tip": "Learn 5S, Kaizen and just-in-time in simple words.",
+   "kv": [
+    {
+     "k": "Vehicles sold Q2 FY27",
+     "v": "6.97 lakh",
+     "term": "Wholesale"
+    },
+    {
+     "k": "Leader",
+     "v": "Hisashi Takeuchi"
+    },
+    {
+     "k": "HQ",
+     "v": "New Delhi"
+    },
+    {
+     "k": "Sector",
+     "v": "Automobiles"
+    }
+   ]
+  },
+  "Other": {
+   "measured": [
+    "Depends on the role"
+   ],
+   "skills": [
+    "Business basics",
+    "Communication",
+    "Excel"
+   ],
+   "tip": "Pick a role above to see role-specific preparation.",
+   "kv": [
+    {
+     "k": "Vehicles sold Q2 FY27",
+     "v": "6.97 lakh",
+     "term": "Wholesale"
+    },
+    {
+     "k": "Leader",
+     "v": "Hisashi Takeuchi"
+    },
+    {
+     "k": "HQ",
+     "v": "New Delhi"
+    },
+    {
+     "k": "Sector",
+     "v": "Automobiles"
+    }
+   ]
+  }
+ },
+ "interview": {
+  "steps_label": "Commonly reported by students for campus hiring. Not published officially, so confirm with your placement cell.",
+  "steps": [
+   {
+    "t": "Online test",
+    "d": "Aptitude, reasoning and English"
+   },
+   {
+    "t": "Group discussion",
+    "d": "For some roles, such as management trainee"
+   },
+   {
+    "t": "Personal interview",
+    "d": "Role knowledge, the company and HR questions"
+   }
+  ],
+  "questions": {
+   "Finance": [
+    {
+     "q": "Maruti had record sales but profit fell 27%. Explain.",
+     "a": "Raw materials became costlier, and other income dropped because investments lost value on paper. Volume alone does not guarantee profit."
+    },
+    {
+     "q": "What is the difference between operating profit and other income?",
+     "a": "Operating profit comes from making and selling cars. Other income comes from investments and can swing with markets."
+    }
+   ],
+   "Marketing": [
+    {
+     "q": "How would you sell a small car to a buyer who wants an SUV?",
+     "a": "Ask about parking, mileage, budget and family size, compare monthly cost, and offer a test drive of both."
+    },
+    {
+     "q": "How should Maruti promote its first EV?",
+     "a": "Use trust in its service network, clear range and charging facts, and test drives with families."
+    }
+   ],
+   "HR": [
+    {
+     "q": "How would you prepare factory workers for the move to EVs?",
+     "a": "Map the new skills, train in small batches with ITIs, certify people and give trained workers better roles."
+    }
+   ],
+   "Sales": [
+    {
+     "q": "A customer likes our vehicle but says the rival is cheaper. What do you say?",
+     "a": "Ask what matters most, compare total cost including fuel, service and resale, offer a test drive and explain finance options."
+    }
+   ],
+   "Operations": [
+    {
+     "q": "What does just-in-time mean and what is its risk?",
+     "a": "Parts arrive only when needed, so stock cost is low. The risk is that one delayed supplier can stop the line, so key parts need backup."
+    }
+   ],
+   "Other": [
+    {
+     "q": "What is the difference between wholesale and retail sales?",
+     "a": "Wholesale is vehicles sent to dealers; retail is vehicles sold to customers. A big gap means dealers are holding stock."
+    }
+   ],
+   "common": [
+    {
+     "q": "Who leads Maruti Suzuki?",
+     "a": "Hisashi Takeuchi is MD & CEO; R. C. Bhargava is Chairman."
+    },
+    {
+     "q": "What recent news caught your attention?",
+     "a": "For example: Record 6,96,654 vehicles sold, up 26.5%."
+    },
+    {
+     "q": "Why Maruti Suzuki?",
+     "a": "Use the 'Why us?' draft and add your own reason."
+    }
+   ]
+  },
+  "why_us": "Maruti helped millions of Indian families buy their first car, and it just had its best-ever quarter by volume. It is also taking Indian-made EVs to the world. I want to learn manufacturing, dealers and customers at this scale and contribute to [your role].",
+  "ask": [
+   "How is the company planning to protect margins when raw materials get costlier?",
+   "How is the company balancing petrol, CNG, hybrid and electric models?",
+   "What does success look like for a new joiner in the first six months?"
+  ],
+  "gd": [
+   {
+    "t": "Is India ready for electric vehicles?",
+    "for": "Running cost is low, choices are growing and city charging is improving.",
+    "against": "Price, charging outside cities and battery worries still slow buyers."
+   },
+   {
+    "t": "Should old vehicles be banned after a fixed age?",
+    "for": "It cuts pollution and improves road safety.",
+    "against": "A fitness test is fairer than age, and many families cannot afford a new vehicle."
+   }
+  ],
+  "avoid": [
+   "Don't say profit rose in Q2 FY27; sales rose but profit fell.",
+   "Don't call it a government company; the government sold its last shares years ago.",
+   "Don't say Maruti has no electric car; the e-Vitara is on sale."
+  ],
+  "night": [
+   "MD & CEO: Hisashi Takeuchi",
+   "HQ: New Delhi · NSE: MARUTI",
+   "Vehicles sold Q2 FY27: 6.97 lakh (+26.5% · record)",
+   "Net sales Q2 FY27: ₹50,616 cr (₹40,136 cr a year ago)",
+   "Net profit Q2 FY27: ₹2,415 cr (−26.9%)",
+   "Rivals: Mahindra & Mahindra, Tata Motors, Hyundai Motor India, Toyota Kirloskar",
+   "Read 2 headlines from the live news",
+   "Practise 'Why us?' in under 60 seconds",
+   "Keep 2 questions ready to ask them",
+   "Know your role's 3 key terms"
+  ]
+ },
+ "quiz": [
+  {
+   "q": "Who is MD & CEO?",
+   "o": [
+    "R. C. Bhargava",
+    "Hisashi Takeuchi",
+    "Tarun Garg"
+   ],
+   "a": 1
+  },
+  {
+   "q": "Which company controls Maruti Suzuki?",
+   "o": [
+    "Toyota",
+    "Tata Motors",
+    "Suzuki Motor"
+   ],
+   "a": 2
+  },
+  {
+   "q": "Vehicles sold in Q2 FY27 were about:",
+   "o": [
+    "6.97 lakh",
+    "69,000",
+    "24 lakh"
+   ],
+   "a": 0
+  },
+  {
+   "q": "Its first electric car is:",
+   "o": [
+    "Nexon EV",
+    "e-Vitara",
+    "Creta Electric"
+   ],
+   "a": 1
+  },
+  {
+   "q": "Profit in Q2 FY27:",
+   "o": [
+    "Rose about 27%",
+    "Stayed flat",
+    "Fell about 27%"
+   ],
+   "a": 2
+  }
+ ],
+ "checked": "25 Dec 2026"
+}

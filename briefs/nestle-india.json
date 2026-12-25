@@ -1,0 +1,874 @@
+{
+ "id": "nestle-india",
+ "name": "Nestlé India",
+ "short": "NI",
+ "color": "#63513D",
+ "line": "Food company behind Maggi, Nescafé and KitKat in India, majority-owned by Switzerland's Nestlé",
+ "sector": "FMCG",
+ "hq": "Gurugram, Haryana",
+ "listed": "NSE: NESTLEIND · BSE: 500790",
+ "website": "https://www.nestle.in",
+ "news_query": "Nestle India",
+ "src": {
+  "q2": {
+   "label": "Q2 FY27 results (Free Press Journal)",
+   "url": "https://www.freepressjournal.in/business/nestl-india-reports-standalone-q2-fy27-profit-of-102677-crore-up-363-year-on-year"
+  },
+  "q2b": {
+   "label": "Q2 FY27 results and stock reaction (Business Today)",
+   "url": "https://www.businesstoday.in/markets/stocks/story/nestle-india-q2-earnings-net-profit-at-rs-1026-crore-stock-plunges-561779-2026-10-15"
+  },
+  "q2c": {
+   "label": "Q2 ad spends up 46% (exchange4media)",
+   "url": "https://www.exchange4media.com/marketing-news/nestle-india-hikes-ad-spends-46-in-q2-fy27-159175.html"
+  },
+  "fy": {
+   "label": "FY26 and Q4 results (Free Press Journal)",
+   "url": "https://www.freepressjournal.in/business/nestl-india-profit-rises-27-to-1111-crore-revenue-climbs-to-6766-crore-on-strong-sequential-growth"
+  },
+  "fyb": {
+   "label": "FY26: cost savings put into ads and digital (BestMediaInfo)",
+   "url": "https://bestmediainfo.com/mediainfo/mediainfo-marketing/nestle-india-reinvests-cost-savings-into-advertising-digital-and-consumer-activation-12012506"
+  },
+  "ceo": {
+   "label": "Manish Tiwary takes over as MD, Aug 2025 (exchange4media)",
+   "url": "https://www.exchange4media.com/people-movement-news/manish-tiwary-to-formally-take-over-as-nestle-india-md-on-august-1-145761.html"
+  },
+  "bts": {
+   "label": "Company page and board (Business Today)",
+   "url": "https://www.businesstoday.in/stocks/nestle-india-ltd-nestleind-share-price-361628"
+  },
+  "csr": {
+   "label": "CSR report FY25 (India CSR)",
+   "url": "https://indiacsr.in/nestle-india-csr-spending-report-rs-76-62-cr-fy25/"
+  },
+  "csr2": {
+   "label": "Project Serve Safe Food (CSRBOX)",
+   "url": "https://csrbox.org/India_CSR_Project_Nestle-India-Limited-Project-Serve-Safe-Food-pan-india_15443"
+  },
+  "wiki": {
+   "label": "Wikipedia (with citations)",
+   "url": "https://en.wikipedia.org/wiki/Nestl%C3%A9_India"
+  }
+ },
+ "tiles": [
+  {
+   "v": 23155,
+   "fmt": "cr",
+   "label": "Revenue FY26",
+   "sub": "Year to Mar 2026 · +14.6%",
+   "term": "Revenue"
+  },
+  {
+   "v": 3499,
+   "fmt": "cr",
+   "label": "Net profit FY26",
+   "sub": "Year to Mar 2026 · +9.1%",
+   "term": "Net profit"
+  },
+  {
+   "v": 1027,
+   "fmt": "cr",
+   "label": "Net profit Q2 FY27",
+   "sub": "Jul–Sep 2026 · standalone",
+   "term": "Net profit"
+  }
+ ],
+ "kpis": [
+  {
+   "v": "₹6,782 cr",
+   "k": "Total sales Q2 FY27",
+   "s": "+20.5%"
+  },
+  {
+   "v": "₹1,027 cr",
+   "k": "Net profit Q2 FY27",
+   "s": "+36.3%"
+  },
+  {
+   "v": "+46%",
+   "k": "Advertising spend",
+   "s": "Q2 FY27 vs last year"
+  },
+  {
+   "v": "23.8%",
+   "k": "EBITDA margin",
+   "s": "Q2 FY27"
+  }
+ ],
+ "brief": [
+  {
+   "t": "Nestlé India makes Maggi, Nescafé, KitKat, Munch and Milkmaid. Its Swiss parent Nestlé owns about 62.8%.",
+   "s": [
+    "wiki",
+    "bts"
+   ]
+  },
+  {
+   "t": "Manish Tiwary, who earlier led Amazon's India consumer business, has been Managing Director since 1 August 2025 and is also Chairman.",
+   "s": [
+    "ceo",
+    "q2b"
+   ]
+  },
+  {
+   "t": "Q2 FY27 (Jul–Sep 2026) sales rose about 20% to ₹6,782 crore with double-digit volume growth; profit rose 36% to ₹1,027 crore.",
+   "s": [
+    "q2",
+    "q2c"
+   ]
+  },
+  {
+   "t": "It raised advertising and marketing spend by 46% in the quarter. The share price still fell about 9% on results day.",
+   "s": [
+    "q2",
+    "q2b",
+    "q2c"
+   ]
+  },
+  {
+   "t": "FY26 revenue was about ₹23,155 crore and net profit about ₹3,499 crore.",
+   "s": [
+    "fy",
+    "fyb"
+   ]
+  }
+ ],
+ "timeline": [
+  {
+   "y": "1912",
+   "t": "Nestlé's links with India begin through a trading company.",
+   "s": [
+    "bts"
+   ]
+  },
+  {
+   "y": "1959",
+   "t": "Nestlé India is set up as a company on 28 March.",
+   "s": [
+    "wiki"
+   ]
+  },
+  {
+   "y": "2016",
+   "t": "Starts Project Serve Safe Food to train street-food vendors.",
+   "s": [
+    "csr2"
+   ]
+  },
+  {
+   "y": "Aug 2025",
+   "t": "Manish Tiwary takes over from Suresh Narayanan as MD.",
+   "s": [
+    "ceo"
+   ]
+  },
+  {
+   "y": "Oct 2026",
+   "t": "Reports 36% profit growth for Q2 FY27 on double-digit volume growth.",
+   "s": [
+    "q2",
+    "q2b"
+   ]
+  }
+ ],
+ "model": {
+  "how": "Nestlé India buys milk, coffee, wheat and cocoa, makes packaged foods and drinks in its own factories, and sells them through shops, supermarkets and apps. It earns from strong brands that people buy again and again.",
+  "flow": [
+   "Buys milk, coffee, wheat and cocoa",
+   "Makes foods and drinks in its factories",
+   "Sells through distributors, shops and apps",
+   "Profit after costs, ads, royalty and tax"
+  ],
+  "facts": [
+   {
+    "k": "Sales growth Q2 FY27",
+    "v": "+20.5%",
+    "term": "Revenue",
+    "s": [
+     "q2",
+     "q2c"
+    ]
+   },
+   {
+    "k": "Parent's stake",
+    "v": "About 62.8%",
+    "s": [
+     "wiki"
+    ]
+   }
+  ]
+ },
+ "industry": {
+  "regulator": "FSSAI (food), BIS standards, and ASCI for advertising",
+  "points": [
+   "Demand depends on rural incomes, inflation and GST rates.",
+   "Quick-commerce apps and new digital-first brands are changing how everyday products are sold.",
+   "Nestlé put cost savings back into advertising and digital in FY26; ask how that affects long-term growth."
+  ],
+  "s": [
+   "fyb",
+   "q2c"
+  ]
+ },
+ "people": [
+  {
+   "ini": "MT",
+   "name": "Manish Tiwary",
+   "role": "Chairman & Managing Director",
+   "since": "since 1 Aug 2025",
+   "note": "Came from Amazon India; has also worked in consumer goods.",
+   "s": [
+    "ceo",
+    "q2"
+   ]
+  }
+ ],
+ "people_changes": [
+  {
+   "t": "Suresh Narayanan retired on 31 July 2025 after leading the company through the Maggi crisis and recovery.",
+   "s": [
+    "ceo",
+    "wiki"
+   ]
+  }
+ ],
+ "numbers": {
+  "fy": "FY 2025-26 (year to 31 Mar 2026, consolidated)",
+  "rows": [
+   {
+    "k": "Revenue FY26",
+    "v": "₹23,155 cr (+14.6%)",
+    "term": "Revenue",
+    "s": [
+     "fy",
+     "fyb"
+    ]
+   },
+   {
+    "k": "Net profit FY26",
+    "v": "₹3,499 cr (+9.1%)",
+    "term": "Net profit",
+    "s": [
+     "fy"
+    ]
+   },
+   {
+    "k": "Net profit Q2 FY27 (standalone)",
+    "v": "₹1,027 cr (+36.3%)",
+    "term": "Net profit",
+    "s": [
+     "q2",
+     "q2b"
+    ]
+   },
+   {
+    "k": "Total sales Q2 FY27 (standalone)",
+    "v": "₹6,782 cr (+20.5%)",
+    "term": "Revenue",
+    "s": [
+     "q2b",
+     "q2c"
+    ]
+   }
+  ],
+  "latest": {
+   "label": "Latest quarter: Q2 FY27 (Jul–Sep 2026, standalone)",
+   "points": [
+    {
+     "t": "Profit rose 36.3% to ₹1,027 crore from ₹753 crore a year ago.",
+     "s": [
+      "q2",
+      "q2b"
+     ],
+     "term": "Net profit"
+    },
+    {
+     "t": "Growth came from all product groups, with double-digit volume growth.",
+     "s": [
+      "q2",
+      "q2c"
+     ],
+     "term": "Volume growth"
+    },
+    {
+     "t": "Advertising and marketing spend rose 46%.",
+     "s": [
+      "q2",
+      "q2c"
+     ],
+     "term": "Brand equity"
+    }
+   ]
+  },
+  "say": "Nestlé India's sales grew about 20% last quarter with double-digit volume growth, and it still raised ad spending by 46%."
+ },
+ "rivals": {
+  "metric": "Main competitors",
+  "names": [
+   "ITC",
+   "Hindustan Unilever",
+   "Britannia",
+   "Tata Consumer Products",
+   "Mondelez India"
+  ],
+  "note": "ITC (YiPPee!) in noodles, HUL (Bru) and Tata in coffee, Mondelez (Cadbury) in chocolates."
+ },
+ "network": {
+  "rows": [
+   {
+    "k": "Parent's stake",
+    "v": "About 62.8%"
+   },
+   {
+    "k": "Main brands",
+    "v": "Maggi, Nescafé, KitKat"
+   },
+   {
+    "k": "Head office",
+    "v": "Gurugram"
+   }
+  ],
+  "local": "Nestlé has long links with Punjab: its Moga factory buys milk from farmers in the region. Sales roles cover distributors and shops across North India.",
+  "s": [
+   "wiki"
+  ]
+ },
+ "employer": null,
+ "csr": {
+  "t": "Project Serve Safe Food has trained around 92,800 street-food vendors in hygiene across 26 states and four union territories. Nestlé India reported CSR spending of ₹76.62 crore for FY25.",
+  "s": [
+   "csr",
+   "csr2"
+  ]
+ },
+ "swot": {
+  "s": [
+   {
+    "t": "Very strong brands such as Maggi and Nescafé",
+    "s": [
+     "wiki"
+    ]
+   },
+   {
+    "t": "Double-digit volume growth in Q2 FY27",
+    "s": [
+     "q2"
+    ]
+   }
+  ],
+  "w": [
+   {
+    "t": "Depends heavily on a few big brands",
+    "s": [
+     "wiki"
+    ]
+   },
+   {
+    "t": "Share price fell about 9% on Q2 results day, showing very high expectations",
+    "s": [
+     "q2b"
+    ]
+   }
+  ],
+  "o": [
+   {
+    "t": "Wider rural reach and online channels",
+    "s": [
+     "q2c"
+    ]
+   },
+   {
+    "t": "Premium coffee and new products",
+    "s": [
+     "fyb"
+    ]
+   }
+  ],
+  "t": [
+   {
+    "t": "Food inflation and commodity costs",
+    "s": [
+     "q2c"
+    ]
+   },
+   {
+    "t": "Health worries about packaged food",
+    "s": [
+     "wiki"
+    ]
+   }
+  ]
+ },
+ "bcg": null,
+ "bcg_note": "A BCG matrix needs market-share data for each category, which is not published in one official place, so we don't plot one. In interviews, discuss which category is growing fastest and why.",
+ "frameworks": {
+  "porter": [
+   {
+    "k": "Rivalry",
+    "v": "Very high. Many national, regional and new digital brands fight for shelf space."
+   },
+   {
+    "k": "New entrants",
+    "v": "Medium. D2C brands start easily online, but national distribution is hard to build."
+   },
+   {
+    "k": "Substitutes",
+    "v": "High. Shoppers switch between brands and private labels easily."
+   },
+   {
+    "k": "Buyer power",
+    "v": "Rising. Modern trade and quick-commerce apps negotiate harder on margins."
+   },
+   {
+    "k": "Supplier power",
+    "v": "Medium. Prices of palm oil, crude-linked chemicals and crops swing costs."
+   }
+  ],
+  "pestle": [
+   {
+    "k": "Political",
+    "v": "GST rates and government rural schemes affect demand."
+   },
+   {
+    "k": "Economic",
+    "v": "Inflation and rural incomes drive volumes."
+   },
+   {
+    "k": "Social",
+    "v": "Young consumers want premium, natural and convenient products."
+   },
+   {
+    "k": "Technological",
+    "v": "Quick commerce, e-commerce and AI-led consumer insights."
+   },
+   {
+    "k": "Legal",
+    "v": "Food safety, labelling and advertising rules."
+   },
+   {
+    "k": "Environmental",
+    "v": "Plastic packaging and water use are under scrutiny."
+   }
+  ],
+  "fourp": [
+   {
+    "k": "Product",
+    "v": "Many brands across price points and pack sizes."
+   },
+   {
+    "k": "Price",
+    "v": "Low-price small packs for rural India, premium variants for cities."
+   },
+   {
+    "k": "Place",
+    "v": "Kirana shops, modern trade, e-commerce and quick commerce."
+   },
+   {
+    "k": "Promotion",
+    "v": "TV and digital advertising, influencers, in-store displays."
+   }
+  ],
+  "ansoff": [
+   {
+    "k": "Market penetration",
+    "v": "Reach more shops and households with existing brands."
+   },
+   {
+    "k": "Market development",
+    "v": "Grow in rural India and exports."
+   },
+   {
+    "k": "Product development",
+    "v": "Premium and health-focused variants."
+   },
+   {
+    "k": "Diversification",
+    "v": "New categories and acquisitions of digital-first brands."
+   }
+  ],
+  "note": "Framework views are analysis built from the verified facts on this page, not company statements."
+ },
+ "glossary": {
+  "FMCG": "Fast-Moving Consumer Goods: everyday products like soap, tea, biscuits, sold quickly at low prices.",
+  "Net profit": "What is left after all costs and taxes. The company's final earnings.",
+  "EBITDA margin": "Operating profit before interest, tax and depreciation, as a % of sales. Shows how efficiently the core business runs.",
+  "Underlying sales growth": "Sales growth after removing one-off effects (like acquisitions or tax changes). Shows real demand.",
+  "Underlying volume growth": "Growth in the number of units sold, not just higher prices. The best sign of real consumer demand.",
+  "Distribution reach": "How many shops and outlets stock the company's products.",
+  "General trade": "Small neighbourhood kirana shops, the backbone of FMCG sales in India.",
+  "Modern trade": "Supermarkets and organised retail chains like DMart or Reliance Smart.",
+  "Quick commerce": "10–30 minute delivery apps like Blinkit, Zepto and Swiggy Instamart.",
+  "Premiumisation": "Consumers moving to higher-priced, better products, which raises profit per unit.",
+  "Brand equity": "The value a brand adds because people know, trust and prefer it.",
+  "Demerger": "Separating one business into a new, independent company.",
+  "Segment": "A separate business line reported on its own in the company's results.",
+  "Attrition": "The % of employees who leave in a year. Also called employee turnover.",
+  "Dividend": "Part of the profit paid to shareholders, per share.",
+  "BRSR": "Business Responsibility and Sustainability Report: an official yearly report on people, environment and governance that big listed companies must publish.",
+  "Revenue": "Total money earned from the business in a period, before costs.",
+  "Consolidated": "Figures for the company together with its subsidiaries. 'Standalone' means the parent company alone.",
+  "Market share": "A company's sales as a % of the total sales of its industry.",
+  "Exceptional items": "One-time gains or costs, like selling a business. Remove them to see how the normal business is doing.",
+  "Volume growth": "Growth in the number of units sold, not just higher prices. The best sign of real demand.",
+  "Input costs": "What the company pays for raw materials, packing and fuel. When these rise faster than prices, margins fall."
+ },
+ "roles": {
+  "Finance": {
+   "measured": [
+    "Accuracy of monthly closing",
+    "Cost savings found",
+    "Quality of business analysis"
+   ],
+   "skills": [
+    "Excel and financial modelling",
+    "Reading a P&L",
+    "Costing and margin analysis"
+   ],
+   "tip": "Know revenue, profit and margin, and why volume growth matters more than price growth.",
+   "kv": [
+    {
+     "k": "Total sales Q2 FY27",
+     "v": "₹6,782 cr",
+     "term": "Revenue"
+    },
+    {
+     "k": "Net profit Q2 FY27",
+     "v": "₹1,027 cr",
+     "term": "Net profit"
+    },
+    {
+     "k": "Advertising spend",
+     "v": "+46%",
+     "term": "Brand equity"
+    },
+    {
+     "k": "EBITDA margin",
+     "v": "23.8%",
+     "term": "EBITDA margin"
+    }
+   ]
+  },
+  "Marketing": {
+   "measured": [
+    "Market share and brand growth",
+    "Campaign results",
+    "New product success"
+   ],
+   "skills": [
+    "Consumer insight",
+    "Brand positioning",
+    "Digital and quick-commerce marketing"
+   ],
+   "tip": "Pick one brand you use, know its target customer, and suggest one idea to grow it.",
+   "kv": [
+    {
+     "k": "Total sales Q2 FY27",
+     "v": "₹6,782 cr",
+     "term": "Revenue"
+    },
+    {
+     "k": "Net profit Q2 FY27",
+     "v": "₹1,027 cr",
+     "term": "Net profit"
+    },
+    {
+     "k": "Advertising spend",
+     "v": "+46%",
+     "term": "Brand equity"
+    },
+    {
+     "k": "EBITDA margin",
+     "v": "23.8%",
+     "term": "EBITDA margin"
+    }
+   ]
+  },
+  "HR": {
+   "measured": [
+    "Hiring quality and speed",
+    "Retention of key talent",
+    "Engagement scores"
+   ],
+   "skills": [
+    "Talent acquisition",
+    "Performance management",
+    "HR analytics"
+   ],
+   "tip": "FMCG companies value leadership and frontline sales talent. Talk about building capability in sales teams.",
+   "kv": [
+    {
+     "k": "Total sales Q2 FY27",
+     "v": "₹6,782 cr",
+     "term": "Revenue"
+    },
+    {
+     "k": "Leader",
+     "v": "Manish Tiwary"
+    },
+    {
+     "k": "HQ",
+     "v": "Gurugram"
+    },
+    {
+     "k": "Sector",
+     "v": "FMCG"
+    }
+   ]
+  },
+  "Sales": {
+   "measured": [
+    "Secondary sales and distribution reach",
+    "New outlets added",
+    "Collections and stock levels"
+   ],
+   "skills": [
+    "Distributor management",
+    "Retail negotiation",
+    "Data-based beat planning"
+   ],
+   "tip": "Expect 'How will you increase sales in a town where our brand is weak?' Talk about outlets, displays and schemes.",
+   "kv": [
+    {
+     "k": "Total sales Q2 FY27",
+     "v": "₹6,782 cr",
+     "term": "Revenue"
+    },
+    {
+     "k": "Leader",
+     "v": "Manish Tiwary"
+    },
+    {
+     "k": "HQ",
+     "v": "Gurugram"
+    },
+    {
+     "k": "Sector",
+     "v": "FMCG"
+    }
+   ]
+  },
+  "Operations": {
+   "measured": [
+    "On-time, in-full delivery",
+    "Inventory days",
+    "Cost per unit"
+   ],
+   "skills": [
+    "Supply chain basics",
+    "Excel",
+    "Process improvement"
+   ],
+   "tip": "Talk about reducing stock-outs and wastage across many small shops.",
+   "kv": [
+    {
+     "k": "Total sales Q2 FY27",
+     "v": "₹6,782 cr",
+     "term": "Revenue"
+    },
+    {
+     "k": "Leader",
+     "v": "Manish Tiwary"
+    },
+    {
+     "k": "HQ",
+     "v": "Gurugram"
+    },
+    {
+     "k": "Sector",
+     "v": "FMCG"
+    }
+   ]
+  },
+  "Other": {
+   "measured": [
+    "Depends on the role"
+   ],
+   "skills": [
+    "Business basics",
+    "Communication",
+    "Excel"
+   ],
+   "tip": "Pick a role above to see role-specific preparation.",
+   "kv": [
+    {
+     "k": "Total sales Q2 FY27",
+     "v": "₹6,782 cr",
+     "term": "Revenue"
+    },
+    {
+     "k": "Leader",
+     "v": "Manish Tiwary"
+    },
+    {
+     "k": "HQ",
+     "v": "Gurugram"
+    },
+    {
+     "k": "Sector",
+     "v": "FMCG"
+    }
+   ]
+  }
+ },
+ "interview": {
+  "steps_label": "Commonly reported by students for campus hiring. Not published officially, so confirm with your placement cell.",
+  "steps": [
+   {
+    "t": "Online test",
+    "d": "Aptitude, reasoning and English"
+   },
+   {
+    "t": "Group discussion",
+    "d": "For some roles, such as management trainee"
+   },
+   {
+    "t": "Personal interview",
+    "d": "Role knowledge, the company and HR questions"
+   }
+  ],
+  "questions": {
+   "Finance": [
+    {
+     "q": "Nestlé India's profit grew faster than sales in Q2 FY27. What does that tell you?",
+     "a": "Sales rose about 20% and profit 36%. It means costs grew slower than sales overall, even with 46% more spending on ads."
+    },
+    {
+     "q": "Why did the share fall 9% even with good results?",
+     "a": "Share prices reflect expectations. If investors expected even more, or worry about future costs, a good result can still disappoint."
+    }
+   ],
+   "Marketing": [
+    {
+     "q": "Why would a company raise ad spending by 46%?",
+     "a": "To win new users while demand is strong, support new products and protect its brands from rivals."
+    },
+    {
+     "q": "Suggest one idea to grow Nescafé among college students.",
+     "a": "Low-price cold-coffee packs, campus sampling and short recipe videos, measured by repeat purchase."
+    }
+   ],
+   "HR": [
+    {
+     "q": "How would you keep good salespeople at Nestlé India?",
+     "a": "Fair territories, quick incentive payouts, training, and a clear path from sales officer to area manager."
+    }
+   ],
+   "Sales": [
+    {
+     "q": "How would you increase Nestlé India's sales in a town where the brand is weak?",
+     "a": "Map the shops, add new outlets, fix display and stock, run a small trade scheme and track sales by beat every week."
+    }
+   ],
+   "Operations": [
+    {
+     "q": "How would you reduce stock-outs in small shops?",
+     "a": "Better demand forecasting, tracking distributor stock daily, fixed delivery days and faster replenishment."
+    }
+   ],
+   "Other": [
+    {
+     "q": "What is general trade, modern trade and quick commerce?",
+     "a": "General trade is kirana shops, modern trade is supermarket chains, and quick commerce is 10 to 30 minute delivery apps. Each needs different packs and margins."
+    }
+   ],
+   "common": [
+    {
+     "q": "Who leads Nestlé India?",
+     "a": "Manish Tiwary is Chairman & Managing Director."
+    },
+    {
+     "q": "What recent news caught your attention?",
+     "a": "For example: Profit rose 36.3% to ₹1,027 crore from ₹753 crore a year ago."
+    },
+    {
+     "q": "Why Nestlé India?",
+     "a": "Use the 'Why us?' draft and add your own reason."
+    }
+   ]
+  },
+  "why_us": "Maggi and Nescafé are part of daily life in Indian homes and hostels. Nestlé India grew sales by about 20% last quarter while investing heavily in its brands, so it is a great place to learn how trusted brands grow. I want to bring my curiosity about consumers and my hard work to [your role].",
+  "ask": [
+   "Which category are you most excited about for the next two years: coffee, noodles or chocolates?",
+   "How is quick commerce changing the way your sales teams work?",
+   "What does success look like for a new joiner in the first six months?"
+  ],
+  "gd": [
+   {
+    "t": "Will quick commerce kill the kirana store?",
+    "for": "City shoppers like 10-minute delivery and app offers.",
+    "against": "Kiranas know their customers, give credit and still serve most of small-town India."
+   },
+   {
+    "t": "Should food brands print bigger health warnings on packs?",
+    "for": "Clear labels help people make healthy choices.",
+    "against": "One label can mislead; portion size and habits matter more."
+   }
+  ],
+  "avoid": [
+   "Don't name Suresh Narayanan as the current head; Manish Tiwary took over on 1 August 2025.",
+   "Don't mix up Nestlé India (listed here) with the global Nestlé.",
+   "Don't say Cadbury is a Nestlé brand; it belongs to Mondelez."
+  ],
+  "night": [
+   "Chairman & Managing Director: Manish Tiwary",
+   "HQ: Gurugram · NSE: NESTLEIND",
+   "Total sales Q2 FY27: ₹6,782 cr (+20.5%)",
+   "Net profit Q2 FY27: ₹1,027 cr (+36.3%)",
+   "Advertising spend: +46% (Q2 FY27 vs last year)",
+   "Rivals: ITC, Hindustan Unilever, Britannia, Tata Consumer Products",
+   "Read 2 headlines from the live news",
+   "Practise 'Why us?' in under 60 seconds",
+   "Keep 2 questions ready to ask them",
+   "Know your role's 3 key terms"
+  ]
+ },
+ "quiz": [
+  {
+   "q": "Who heads Nestlé India?",
+   "o": [
+    "Suresh Narayanan",
+    "Manish Tiwary",
+    "Rohit Jawa"
+   ],
+   "a": 1
+  },
+  {
+   "q": "Which of these is a Nestlé brand?",
+   "o": [
+    "YiPPee!",
+    "Bournvita",
+    "KitKat"
+   ],
+   "a": 2
+  },
+  {
+   "q": "Q2 FY27 profit was about:",
+   "o": [
+    "₹1,027 crore",
+    "₹3,499 crore",
+    "₹230 crore"
+   ],
+   "a": 0
+  },
+  {
+   "q": "By how much did ad spending rise in Q2 FY27?",
+   "o": [
+    "6%",
+    "46%",
+    "90%"
+   ],
+   "a": 1
+  },
+  {
+   "q": "Nestlé India's headquarters is in:",
+   "o": [
+    "Mumbai",
+    "Kolkata",
+    "Gurugram"
+   ],
+   "a": 2
+  }
+ ],
+ "checked": "25 Dec 2026"
+}

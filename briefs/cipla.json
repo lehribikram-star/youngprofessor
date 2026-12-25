@@ -1,0 +1,898 @@
+{
+ "id": "cipla",
+ "name": "Cipla",
+ "short": "CI",
+ "color": "#0072BC",
+ "line": "One of India's oldest drug makers, known for affordable medicines and asthma inhalers",
+ "sector": "Pharma",
+ "hq": "Mumbai, Maharashtra",
+ "listed": "NSE: CIPLA · BSE: 500087",
+ "website": "https://www.cipla.com",
+ "news_query": "Cipla",
+ "src": {
+  "q2": {
+   "label": "Q2 FY27 results (Upstox)",
+   "url": "https://upstox.com/news/market-news/stocks/cipla-q2-fy-27-results-net-profit-declines-35-yo-y-firm-invests-423-crore-in-r-and-d/article-202461/"
+  },
+  "q2b": {
+   "label": "Q2 FY27 results (The Week)",
+   "url": "https://www.theweek.in/news/biz-tech/2026/10/27/cipla-q2-profit-falls-35-per-cent-to-indian-rupee878-crore-as-revenue-declines-2-per-cent.html"
+  },
+  "fy": {
+   "label": "FY26 results (DSIJ)",
+   "url": "https://insights.dsij.in/dsijarticledetail/low-pe-pharma-giant-jumps-over-4-after-q4fy26-results-pat-declines-55-announces-rs-13-per-share-dividend-id021-57064"
+  },
+  "fyb": {
+   "label": "FY26 results (Kotak Neo)",
+   "url": "https://www.kotakneo.com/news/market-news/cipla-q4-results-profit-falls-55-percent-revenue-dips-fy26/"
+  },
+  "fyc": {
+   "label": "Record FY26 revenue (Indian Pharma Post)",
+   "url": "https://www.indianpharmapost.com/news/lite/cipla-achieves-highest-ever-annual-revenue-of-rs-28163-crore-in-fy26-20213"
+  },
+  "ceo": {
+   "label": "Achin Gupta to succeed Umang Vohra (Medical Dialogues)",
+   "url": "https://medicaldialogues.in/news/industry/pharma/cipla-profit-up-37-percent-at-rs-1353-crore-in-q2-157878"
+  },
+  "csr": {
+   "label": "Top 50 companies for CSR 2023 (The CSR Journal)",
+   "url": "https://thecsrjournal.in/top-companies-india-csr-sustainability-2023-3/"
+  },
+  "hr": {
+   "label": "Wikipedia (with citations)",
+   "url": "https://en.wikipedia.org/wiki/Cipla"
+  }
+ },
+ "tiles": [
+  {
+   "v": 28163,
+   "fmt": "cr",
+   "label": "Revenue FY26",
+   "sub": "Year to Mar 2026 · +2% · record",
+   "term": "Revenue"
+  },
+  {
+   "v": 3879,
+   "fmt": "cr",
+   "label": "Net profit FY26",
+   "sub": "Year to Mar 2026 · −26%",
+   "term": "Net profit"
+  },
+  {
+   "v": 878,
+   "fmt": "cr",
+   "label": "Net profit Q2 FY27",
+   "sub": "Jul–Sep 2026 · −35%",
+   "term": "Net profit"
+  }
+ ],
+ "kpis": [
+  {
+   "v": "₹7,404 cr",
+   "k": "Revenue Q2 FY27",
+   "s": "−2.4%"
+  },
+  {
+   "v": "₹878 cr",
+   "k": "Net profit Q2 FY27",
+   "s": "−35%"
+  },
+  {
+   "v": "18.7%",
+   "k": "EBITDA margin",
+   "s": "Q2 FY27 (25% a year ago)"
+  },
+  {
+   "v": "₹423 cr",
+   "k": "R&D spend",
+   "s": "Q2 FY27"
+  }
+ ],
+ "brief": [
+  {
+   "t": "Dr K. A. Hamied started Cipla in Mumbai in 1935. It is known for affordable medicines and inhalers for breathing problems.",
+   "s": [
+    "hr",
+    "fyc"
+   ]
+  },
+  {
+   "t": "Achin Gupta has been MD & Global CEO since 1 April 2026, after Umang Vohra.",
+   "s": [
+    "ceo",
+    "q2b"
+   ]
+  },
+  {
+   "t": "Q2 FY27 revenue fell 2.4% to ₹7,404 crore and profit fell 35% to ₹878 crore.",
+   "s": [
+    "q2",
+    "q2b"
+   ]
+  },
+  {
+   "t": "There was some improvement from the previous quarter: revenue rose 4% and margin improved to 18.7%.",
+   "s": [
+    "q2b"
+   ]
+  },
+  {
+   "t": "FY26 revenue was a record ₹28,163 crore, but profit fell 26%.",
+   "s": [
+    "fy",
+    "fyc"
+   ]
+  }
+ ],
+ "timeline": [
+  {
+   "y": "1935",
+   "t": "Khwaja Abdul Hamied starts Cipla.",
+   "s": [
+    "hr"
+   ]
+  },
+  {
+   "y": "1972",
+   "t": "His son Yusuf Hamied takes charge.",
+   "s": [
+    "hr"
+   ]
+  },
+  {
+   "y": "2015",
+   "t": "Buys US companies InvaGen and Exelan.",
+   "s": [
+    "hr"
+   ]
+  },
+  {
+   "y": "2020",
+   "t": "Launches remdesivir in India during COVID.",
+   "s": [
+    "hr"
+   ]
+  },
+  {
+   "y": "Apr 2026",
+   "t": "Achin Gupta becomes MD & Global CEO.",
+   "s": [
+    "ceo"
+   ]
+  },
+  {
+   "y": "Oct 2026",
+   "t": "Q2 FY27 profit falls 35%.",
+   "s": [
+    "q2",
+    "q2b"
+   ]
+  }
+ ],
+ "model": {
+  "how": "Cipla sells medicines in India (prescription, trade generics and consumer health), in North America, and in Africa. When a high-value US product loses its advantage, profit falls until new products replace it.",
+  "flow": [
+   "Develops generic and respiratory medicines",
+   "Makes them in approved factories",
+   "Sells in India, US, Africa and other markets",
+   "Invests about 7% of revenue in research"
+  ],
+  "facts": [
+   {
+    "k": "North America revenue FY26",
+    "v": "$780 million",
+    "s": [
+     "fyb",
+     "fyc"
+    ]
+   },
+   {
+    "k": "R&D spend FY26",
+    "v": "₹1,974 cr (7%)",
+    "term": "R&D",
+    "s": [
+     "fyc"
+    ]
+   }
+  ]
+ },
+ "industry": {
+  "regulator": "CDSCO (drug approvals and quality), NPPA (medicine prices), and the USFDA for US sales",
+  "points": [
+   "The US is a big market, but prices of old generics fall every year and factories face USFDA inspections.",
+   "India growth comes from long-term illness medicines and more doctor coverage.",
+   "Cipla's North America sales weakened, while its India business kept growing."
+  ],
+  "s": [
+   "fyb",
+   "q2b"
+  ]
+ },
+ "people": [
+  {
+   "ini": "AG",
+   "name": "Achin Gupta",
+   "role": "MD & Global CEO",
+   "since": "since 1 Apr 2026",
+   "note": "Earlier led Cipla's India business.",
+   "s": [
+    "ceo",
+    "q2b"
+   ]
+  },
+  {
+   "ini": "YH",
+   "name": "Yusuf Hamied",
+   "role": "Chairman",
+   "since": "",
+   "note": "Known worldwide for low-cost HIV medicines.",
+   "s": [
+    "hr"
+   ]
+  }
+ ],
+ "people_changes": [
+  {
+   "t": "Umang Vohra's term as MD & Global CEO ended on 31 March 2026.",
+   "s": [
+    "ceo"
+   ]
+  }
+ ],
+ "numbers": {
+  "fy": "FY 2025-26 (year to 31 Mar 2026, consolidated)",
+  "rows": [
+   {
+    "k": "Revenue FY26",
+    "v": "₹28,163 cr (+2%)",
+    "term": "Revenue",
+    "s": [
+     "fyb",
+     "fyc"
+    ]
+   },
+   {
+    "k": "Net profit FY26",
+    "v": "₹3,879 cr (−26%)",
+    "term": "Net profit",
+    "s": [
+     "fy"
+    ]
+   },
+   {
+    "k": "Final dividend FY26",
+    "v": "₹13 per share",
+    "term": "Dividend",
+    "s": [
+     "fy",
+     "fyb"
+    ]
+   },
+   {
+    "k": "Revenue Q2 FY27",
+    "v": "₹7,404 cr (−2.4%)",
+    "term": "Revenue",
+    "s": [
+     "q2",
+     "q2b"
+    ]
+   },
+   {
+    "k": "Net profit Q2 FY27",
+    "v": "₹878 cr (−35%)",
+    "term": "Net profit",
+    "s": [
+     "q2",
+     "q2b"
+    ]
+   }
+  ],
+  "latest": {
+   "label": "Latest quarter: Q2 FY27 (Jul–Sep 2026, consolidated)",
+   "points": [
+    {
+     "t": "Profit fell 35% to ₹878 crore from ₹1,351 crore.",
+     "s": [
+      "q2",
+      "q2b"
+     ],
+     "term": "Net profit"
+    },
+    {
+     "t": "Revenue fell 2.4% to ₹7,404 crore, but was 4% higher than the previous quarter.",
+     "s": [
+      "q2",
+      "q2b"
+     ],
+     "term": "Revenue"
+    },
+    {
+     "t": "EBITDA margin was 18.7%, against 25% a year ago.",
+     "s": [
+      "q2b"
+     ],
+     "term": "EBITDA margin"
+    }
+   ]
+  },
+  "say": "Cipla's profit fell 35% from last year, mainly because of weakness abroad, but its margin improved from the previous quarter under a new CEO."
+ },
+ "rivals": {
+  "metric": "Main competitors",
+  "names": [
+   "Sun Pharma",
+   "Dr. Reddy's",
+   "Lupin",
+   "Zydus Lifesciences",
+   "GSK India"
+  ],
+  "note": "Lupin and GSK are strong in respiratory medicines; Sun leads the overall India market."
+ },
+ "network": {
+  "rows": [
+   {
+    "k": "Employees (Mar 2024)",
+    "v": "27,764"
+   },
+   {
+    "k": "Founded",
+    "v": "1935"
+   },
+   {
+    "k": "Head office",
+    "v": "Mumbai"
+   }
+  ],
+  "local": "Cipla has a plant at Baddi in Himachal Pradesh, near Punjab. Field roles cover doctors and chemists across the region.",
+  "s": [
+   "hr"
+  ]
+ },
+ "employer": {
+  "rows": [
+   {
+    "k": "Employees (Mar 2024)",
+    "v": "27,764"
+   }
+  ],
+  "note": "From Wikipedia, which cites the annual report."
+ },
+ "csr": {
+  "t": "Cipla is known for palliative care: it supported Saath-Saath, India's first national palliative care helpline, and lung-rehabilitation centres.",
+  "s": [
+   "csr"
+  ]
+ },
+ "swot": {
+  "s": [
+   {
+    "t": "Strong name in respiratory care and affordable medicine",
+    "s": [
+     "hr",
+     "fyc"
+    ]
+   },
+   {
+    "t": "Record FY26 revenue",
+    "s": [
+     "fyc"
+    ]
+   }
+  ],
+  "w": [
+   {
+    "t": "Profit fell in FY26 and Q2 FY27",
+    "s": [
+     "fy",
+     "q2"
+    ]
+   },
+   {
+    "t": "Weak North America sales",
+    "s": [
+     "fyb"
+    ]
+   }
+  ],
+  "o": [
+   {
+    "t": "New US products and steady India growth",
+    "s": [
+     "fyc",
+     "q2b"
+    ]
+   },
+   {
+    "t": "Trade generics and consumer health",
+    "s": [
+     "fyc"
+    ]
+   }
+  ],
+  "t": [
+   {
+    "t": "US price cuts and factory checks",
+    "s": [
+     "fyb"
+    ]
+   },
+   {
+    "t": "Many rivals in generics",
+    "s": [
+     "hr"
+    ]
+   }
+  ]
+ },
+ "bcg": null,
+ "bcg_note": "A BCG matrix needs share and growth for each therapy from one official source, so we don't plot one. In interviews, compare India, the US and speciality medicines.",
+ "frameworks": {
+  "porter": [
+   {
+    "k": "Rivalry",
+    "v": "High. Many companies sell the same molecule."
+   },
+   {
+    "k": "New entrants",
+    "v": "Medium. Approvals and trust with doctors take years."
+   },
+   {
+    "k": "Substitutes",
+    "v": "Medium. Other brands, generics and AYUSH products."
+   },
+   {
+    "k": "Buyer power",
+    "v": "Medium. US buyers are large; in India the doctor decides."
+   },
+   {
+    "k": "Supplier power",
+    "v": "Medium. Some raw materials come mainly from China."
+   }
+  ],
+  "pestle": [
+   {
+    "k": "Political",
+    "v": "Price control, Jan Aushadhi and US trade policy."
+   },
+   {
+    "k": "Economic",
+    "v": "Exchange rates and US price falls affect profit."
+   },
+   {
+    "k": "Social",
+    "v": "More lifestyle illness means more long-term medicine."
+   },
+   {
+    "k": "Technological",
+    "v": "Biosimilars, new drugs and AI in research."
+   },
+   {
+    "k": "Legal",
+    "v": "Patents, clinical trials and marketing rules."
+   },
+   {
+    "k": "Environmental",
+    "v": "Waste water and chemical safety at plants."
+   }
+  ],
+  "fourp": [
+   {
+    "k": "Product",
+    "v": "Prescription brands, generics, speciality and consumer health products."
+   },
+   {
+    "k": "Price",
+    "v": "Controlled for essential medicines; market-based for others."
+   },
+   {
+    "k": "Place",
+    "v": "Stockists, chemists, hospitals, tenders and exports."
+   },
+   {
+    "k": "Promotion",
+    "v": "Medical representatives, scientific meetings and samples within rules."
+   }
+  ],
+  "ansoff": [
+   {
+    "k": "Market penetration",
+    "v": "Reach more doctors with current brands."
+   },
+   {
+    "k": "Market development",
+    "v": "New countries and small towns."
+   },
+   {
+    "k": "Product development",
+    "v": "Speciality medicines and new forms."
+   },
+   {
+    "k": "Diversification",
+    "v": "Consumer health and devices."
+   }
+  ],
+  "note": "Framework views are analysis built from the verified facts on this page, not company statements."
+ },
+ "glossary": {
+  "Revenue": "Total money earned from the business in a period, before costs.",
+  "Net profit": "What is left after all costs and taxes. The company's final earnings.",
+  "Consolidated": "Figures for the company together with its subsidiaries. 'Standalone' means the parent company alone.",
+  "EBITDA margin": "Operating profit before interest, tax and depreciation, as a % of sales. Shows how efficiently the core business runs.",
+  "Market share": "A company's sales as a % of the total sales of its industry.",
+  "Dividend": "Part of the profit paid to shareholders, per share.",
+  "Exceptional items": "One-time gains or costs, like selling a business. Remove them to see how the normal business is doing.",
+  "Attrition": "The % of employees who leave in a year. Also called employee turnover.",
+  "Volume growth": "Growth in the number of units sold, not just higher prices. The best sign of real demand.",
+  "Input costs": "What the company pays for raw materials, packing and fuel. When these rise faster than prices, margins fall.",
+  "Demerger": "Separating one business into a new, independent company.",
+  "BRSR": "Business Responsibility and Sustainability Report: an official yearly report on people, environment and governance that big listed companies must publish.",
+  "Generic medicine": "A medicine with the same active ingredient as a branded one, sold after the patent ends at a lower price.",
+  "USFDA": "US Food and Drug Administration. It inspects factories that sell medicines in the US.",
+  "API": "Active Pharmaceutical Ingredient: the chemical in a medicine that does the work.",
+  "R&D": "Research and Development: finding and testing new or better medicines.",
+  "Biosimilar": "A close copy of a complex biological medicine, made after its patent ends.",
+  "Chronic therapy": "Medicines for long-term illness like diabetes or blood pressure. Patients buy them every month.",
+  "Prescription business": "Medicines sold when a doctor writes a prescription.",
+  "CDSCO": "Central Drugs Standard Control Organisation: India's national drug regulator.",
+  "Trade generics": "Low-cost medicines sold through chemists without promotion to doctors.",
+  "Adjusted profit": "Profit after leaving out one-time items, to show the normal business."
+ },
+ "roles": {
+  "Finance": {
+   "measured": [
+    "Product profitability",
+    "Budget control",
+    "Working capital"
+   ],
+   "skills": [
+    "Excel",
+    "Costing",
+    "Foreign-exchange basics"
+   ],
+   "tip": "Know the share of India and the US in sales, and why one-time items change profit.",
+   "kv": [
+    {
+     "k": "Revenue Q2 FY27",
+     "v": "₹7,404 cr",
+     "term": "Revenue"
+    },
+    {
+     "k": "Net profit Q2 FY27",
+     "v": "₹878 cr",
+     "term": "Net profit"
+    },
+    {
+     "k": "EBITDA margin",
+     "v": "18.7%",
+     "term": "EBITDA margin"
+    },
+    {
+     "k": "R&D spend",
+     "v": "₹423 cr",
+     "term": "R&D"
+    }
+   ]
+  },
+  "Marketing": {
+   "measured": [
+    "Prescription share",
+    "Brand growth",
+    "Launch success"
+   ],
+   "skills": [
+    "Brand planning",
+    "Medical basics",
+    "Data analysis"
+   ],
+   "tip": "Learn how a brand manager supports medical representatives within ethical rules.",
+   "kv": [
+    {
+     "k": "Revenue Q2 FY27",
+     "v": "₹7,404 cr",
+     "term": "Revenue"
+    },
+    {
+     "k": "Net profit Q2 FY27",
+     "v": "₹878 cr",
+     "term": "Net profit"
+    },
+    {
+     "k": "EBITDA margin",
+     "v": "18.7%",
+     "term": "EBITDA margin"
+    },
+    {
+     "k": "R&D spend",
+     "v": "₹423 cr",
+     "term": "R&D"
+    }
+   ]
+  },
+  "HR": {
+   "measured": [
+    "Field-force attrition",
+    "Training",
+    "Compliance"
+   ],
+   "skills": [
+    "Bulk hiring",
+    "Learning design",
+    "HR analytics"
+   ],
+   "tip": "Talk about training and keeping medical representatives.",
+   "kv": [
+    {
+     "k": "Revenue Q2 FY27",
+     "v": "₹7,404 cr",
+     "term": "Revenue"
+    },
+    {
+     "k": "Leader",
+     "v": "Achin Gupta"
+    },
+    {
+     "k": "HQ",
+     "v": "Mumbai"
+    },
+    {
+     "k": "Sector",
+     "v": "Pharma"
+    }
+   ]
+  },
+  "Sales": {
+   "measured": [
+    "Doctor calls",
+    "Prescription growth",
+    "Chemist stock"
+   ],
+   "skills": [
+    "Communication",
+    "Product knowledge",
+    "Territory planning"
+   ],
+   "tip": "Practise a two-minute product talk to a busy doctor.",
+   "kv": [
+    {
+     "k": "Revenue Q2 FY27",
+     "v": "₹7,404 cr",
+     "term": "Revenue"
+    },
+    {
+     "k": "Leader",
+     "v": "Achin Gupta"
+    },
+    {
+     "k": "HQ",
+     "v": "Mumbai"
+    },
+    {
+     "k": "Sector",
+     "v": "Pharma"
+    }
+   ]
+  },
+  "Operations": {
+   "measured": [
+    "Batch quality",
+    "On-time supply",
+    "Audit results"
+   ],
+   "skills": [
+    "GMP basics",
+    "Supply chain",
+    "Documentation"
+   ],
+   "tip": "Say why documents matter in pharma: if it is not written, it did not happen.",
+   "kv": [
+    {
+     "k": "Revenue Q2 FY27",
+     "v": "₹7,404 cr",
+     "term": "Revenue"
+    },
+    {
+     "k": "Leader",
+     "v": "Achin Gupta"
+    },
+    {
+     "k": "HQ",
+     "v": "Mumbai"
+    },
+    {
+     "k": "Sector",
+     "v": "Pharma"
+    }
+   ]
+  },
+  "Other": {
+   "measured": [
+    "Depends on the role"
+   ],
+   "skills": [
+    "Business basics",
+    "Communication",
+    "Excel"
+   ],
+   "tip": "Pick a role above to see role-specific preparation.",
+   "kv": [
+    {
+     "k": "Revenue Q2 FY27",
+     "v": "₹7,404 cr",
+     "term": "Revenue"
+    },
+    {
+     "k": "Leader",
+     "v": "Achin Gupta"
+    },
+    {
+     "k": "HQ",
+     "v": "Mumbai"
+    },
+    {
+     "k": "Sector",
+     "v": "Pharma"
+    }
+   ]
+  }
+ },
+ "interview": {
+  "steps_label": "Commonly reported by students for campus hiring. Not published officially, so confirm with your placement cell.",
+  "steps": [
+   {
+    "t": "Online test",
+    "d": "Aptitude, reasoning and English"
+   },
+   {
+    "t": "Group discussion",
+    "d": "For some roles, such as management trainee"
+   },
+   {
+    "t": "Personal interview",
+    "d": "Role knowledge, the company and HR questions"
+   }
+  ],
+  "questions": {
+   "Finance": [
+    {
+     "q": "Cipla had record FY26 revenue but profit fell 26%. Why?",
+     "a": "High-margin sales in North America dropped and costs rose, so more revenue came from lower-margin products."
+    },
+    {
+     "q": "What is a healthy way to read Q2 FY27?",
+     "a": "Compare with last year (down 35%) and with the last quarter (better revenue and margin). Both are true and tell different things."
+    }
+   ],
+   "Marketing": [
+    {
+     "q": "How would you reduce fear about inhalers in India?",
+     "a": "Show that an inhaler sends a small dose straight to the lungs, use doctor demos and local-language videos."
+    },
+    {
+     "q": "How would you use Cipla's 'affordable medicine' history today?",
+     "a": "Tell true patient stories, keep prices fair and connect it with long-term care."
+    }
+   ],
+   "HR": [
+    {
+     "q": "How would you reduce attrition of medical representatives?",
+     "a": "Realistic targets, good managers, quick expense payments, product training and a clear path to area manager."
+    }
+   ],
+   "Sales": [
+    {
+     "q": "How would you introduce a brand to a busy doctor in one minute?",
+     "a": "One patient type, one clear benefit, the proof, the dose and a polite request to try it in suitable patients."
+    }
+   ],
+   "Operations": [
+    {
+     "q": "Why is quality so important in pharma operations?",
+     "a": "A mistake can harm patients and stop exports. Follow GMP, check every batch and keep honest records."
+    }
+   ],
+   "Other": [
+    {
+     "q": "What is a generic medicine?",
+     "a": "It has the same active ingredient as the original brand and is sold after the patent ends, usually at a much lower price."
+    }
+   ],
+   "common": [
+    {
+     "q": "Who leads Cipla?",
+     "a": "Achin Gupta is MD & Global CEO; Yusuf Hamied is Chairman."
+    },
+    {
+     "q": "What recent news caught your attention?",
+     "a": "For example: Profit fell 35% to ₹878 crore from ₹1,351 crore."
+    },
+    {
+     "q": "Why Cipla?",
+     "a": "Use the 'Why us?' draft and add your own reason."
+    }
+   ]
+  },
+  "why_us": "Cipla's belief that medicine should be affordable has helped people around the world for 90 years. It is now rebuilding growth under a new CEO, so effort will matter. I want to work in a company with purpose and contribute to [your role].",
+  "ask": [
+   "Which new products or therapy areas will drive the next phase of growth?",
+   "Which therapy area is the company most excited about now?",
+   "What does success look like for a new joiner in the first six months?"
+  ],
+  "gd": [
+   {
+    "t": "Should doctors prescribe only generic names?",
+    "for": "Patients can choose cheaper medicine.",
+    "against": "Quality can differ between makers and patients may get confused at the shop."
+   },
+   {
+    "t": "Should medicine prices be controlled?",
+    "for": "It keeps essential medicines affordable.",
+    "against": "Very low prices can reduce research and supply."
+   }
+  ],
+  "avoid": [
+   "Don't name Umang Vohra as CEO; Achin Gupta took over on 1 April 2026.",
+   "Don't hide the profit fall; know the reason and the plan.",
+   "Don't say Cipla is a foreign company; it was founded in Mumbai."
+  ],
+  "night": [
+   "MD & Global CEO: Achin Gupta",
+   "HQ: Mumbai · NSE: CIPLA",
+   "Revenue Q2 FY27: ₹7,404 cr (−2.4%)",
+   "Net profit Q2 FY27: ₹878 cr (−35%)",
+   "EBITDA margin: 18.7% (Q2 FY27 (25% a year ago))",
+   "Rivals: Sun Pharma, Dr. Reddy's, Lupin, Zydus Lifesciences",
+   "Read 2 headlines from the live news",
+   "Practise 'Why us?' in under 60 seconds",
+   "Keep 2 questions ready to ask them",
+   "Know your role's 3 key terms"
+  ]
+ },
+ "quiz": [
+  {
+   "q": "Who is MD & Global CEO?",
+   "o": [
+    "Umang Vohra",
+    "Achin Gupta",
+    "Kirti Ganorkar"
+   ],
+   "a": 1
+  },
+  {
+   "q": "Cipla started in:",
+   "o": [
+    "1975",
+    "1995",
+    "1935"
+   ],
+   "a": 2
+  },
+  {
+   "q": "Cipla is best known for:",
+   "o": [
+    "Respiratory medicines",
+    "Vaccines only",
+    "Eye care"
+   ],
+   "a": 0
+  },
+  {
+   "q": "Profit in Q2 FY27:",
+   "o": [
+    "Rose 35%",
+    "Fell 35%",
+    "Did not change"
+   ],
+   "a": 1
+  },
+  {
+   "q": "Who founded Cipla?",
+   "o": [
+    "Dilip Shanghvi",
+    "Kallam Anji Reddy",
+    "Khwaja Abdul Hamied"
+   ],
+   "a": 2
+  }
+ ],
+ "checked": "25 Dec 2026"
+}

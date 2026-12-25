@@ -1,0 +1,903 @@
+{
+ "id": "accenture",
+ "name": "Accenture",
+ "short": "AC",
+ "color": "#A100FF",
+ "line": "Global consulting and technology company with a very large workforce in India",
+ "sector": "Consulting",
+ "hq": "Dublin, Ireland (large offices in Bengaluru, Mumbai, Gurugram and other Indian cities)",
+ "listed": "NYSE: ACN · not listed in India",
+ "website": "https://www.accenture.com/in-en",
+ "news_query": "Accenture India",
+ "src": {
+  "q1": {
+   "label": "Q1 FY27 results, Sep–Nov 2026 (Accenture, SEC filing)",
+   "url": "https://www.sec.gov/Archives/edgar/data/0001467373/000146737326000056/q1fy27earnings8-kexhibit.htm"
+  },
+  "q1b": {
+   "label": "Q1 FY27 earnings summary (Stock Analysis)",
+   "url": "https://stockanalysis.com/news/acn-q1-fy2027-earnings-beat/"
+  },
+  "fy": {
+   "label": "FY26 results (Accenture, SEC filing)",
+   "url": "https://www.sec.gov/Archives/edgar/data/0001467373/000146737326000037/q4fy26earnings8-kexhibit.htm"
+  },
+  "fyb": {
+   "label": "FY26 results (Finviz / Business Wire)",
+   "url": "https://finviz.com/news/397511/accenture-reports-fourth-quarter-and-full-year-fiscal-2026-results"
+  },
+  "fyc": {
+   "label": "FY26: AI demand and hiring view (Constellation Research)",
+   "url": "https://www.constellationr.com/index%2Ephp/insights/news/accentures-q4-results-indicate-enterprise-ai-broadening"
+  },
+  "ai": {
+   "label": "AI and data team grows to nearly 1.1 lakh (NewsBytes)",
+   "url": "https://www.newsbytesapp.com/news/business/accenture-expands-ai-and-data-team-to-nearly-110000-people/tldr"
+  },
+  "ind": {
+   "label": "Pradeep Prabhala leads India Market Unit (Communications Today)",
+   "url": "https://www.communicationstoday.co.in/accenture-names-pradeep-prabhala-as-india-market-unit-lead/"
+  },
+  "ind2": {
+   "label": "India Market Unit lead (Social Samosa)",
+   "url": "https://www.socialsamosa.com/industry-updates/accenture-pradeep-prabhala-india-market-unit-lead-12184844"
+  },
+  "vij": {
+   "label": "Leadership appointments in India (Business Wire)",
+   "url": "https://www.businesswire.com/news/home/20230504006136/en/Accenture-Announces-Leadership-Appointments-in-India"
+  },
+  "wiki": {
+   "label": "Wikipedia (with citations)",
+   "url": "https://en.wikipedia.org/wiki/Accenture"
+  }
+ },
+ "tiles": [
+  {
+   "v": 815000,
+   "fmt": "num",
+   "label": "Employees worldwide",
+   "sub": "November 2026",
+   "term": "Headcount"
+  },
+  {
+   "v": 74,
+   "fmt": "num",
+   "label": "Revenue FY26 ($ billion)",
+   "sub": "$74.2 bn · year to Aug 2026",
+   "term": "Fiscal year"
+  },
+  {
+   "v": 110000,
+   "fmt": "num",
+   "label": "AI and data team",
+   "sub": "nearly 1.1 lakh, Oct 2026",
+   "term": "Generative AI"
+  }
+ ],
+ "kpis": [
+  {
+   "v": "$19.44 bn",
+   "k": "Revenue Q1 FY27",
+   "s": "Sep–Nov 2026 · +4%"
+  },
+  {
+   "v": "$21.45 bn",
+   "k": "New bookings Q1 FY27",
+   "s": "+2%"
+  },
+  {
+   "v": "17.2%",
+   "k": "Operating margin",
+   "s": "Q1 FY27"
+  },
+  {
+   "v": "3–6%",
+   "k": "FY27 growth guidance",
+   "s": "local currency"
+  }
+ ],
+ "brief": [
+  {
+   "t": "Accenture advises companies and also builds and runs their technology. It became independent of Arthur Andersen and took its present name in 2001.",
+   "s": [
+    "wiki"
+   ]
+  },
+  {
+   "t": "Julie Sweet is Chair and CEO. In India, Pradeep Prabhala has led the India Market Unit since 1 September 2026, and Ajay Vij is the country managing director.",
+   "s": [
+    "fyb",
+    "ind",
+    "vij"
+   ]
+  },
+  {
+   "t": "FY26 (year to August 2026) revenue was $74.2 billion, up 6%.",
+   "s": [
+    "fy",
+    "fyb"
+   ]
+  },
+  {
+   "t": "In Q1 FY27 (Sep–Nov 2026), revenue rose 4% to $19.44 billion.",
+   "s": [
+    "q1",
+    "q1b"
+   ]
+  },
+  {
+   "t": "It has about 8.15 lakh people, including nearly 1.1 lakh in AI and data.",
+   "s": [
+    "q1",
+    "ai"
+   ]
+  }
+ ],
+ "timeline": [
+  {
+   "y": "1989",
+   "t": "Andersen Consulting, its earlier form, is set up.",
+   "s": [
+    "wiki"
+   ]
+  },
+  {
+   "y": "2001",
+   "t": "The Accenture name is adopted and it lists in New York.",
+   "s": [
+    "wiki"
+   ]
+  },
+  {
+   "y": "Aug 2026",
+   "t": "FY26 ends with revenue of $74.2 billion.",
+   "s": [
+    "fy",
+    "fyb"
+   ]
+  },
+  {
+   "y": "Sep 2026",
+   "t": "Pradeep Prabhala starts as India Market Unit lead.",
+   "s": [
+    "ind",
+    "ind2"
+   ]
+  },
+  {
+   "y": "Dec 2026",
+   "t": "Reports Q1 FY27 revenue of $19.44 billion.",
+   "s": [
+    "q1",
+    "q1b"
+   ]
+  }
+ ],
+ "model": {
+  "how": "Companies hire Accenture for two things: advice and change projects (consulting), and running their technology or processes every day (managed services). Teams in India deliver a big part of this work for clients around the world.",
+  "flow": [
+   "Clients ask for advice or technology",
+   "Consulting teams design the solution",
+   "Teams in India and elsewhere build and run it",
+   "Earns project fees and long-term contracts"
+  ],
+  "facts": [
+   {
+    "k": "New bookings FY26",
+    "v": "$84.5 bn",
+    "term": "Bookings",
+    "s": [
+     "fy",
+     "fyb"
+    ]
+   },
+   {
+    "k": "Asia Pacific revenue FY26",
+    "v": "$10.7 bn",
+    "term": "Revenue",
+    "s": [
+     "fy"
+    ]
+   }
+  ]
+ },
+ "industry": {
+  "regulator": "Depends on the service: data and contract laws for consulting and technology; professional bodies for audit and tax",
+  "points": [
+   "Clients want help with AI, cost cutting and new regulations.",
+   "Consulting firms use India both as a market and as a place that serves clients all over the world.",
+   "Accenture says it still plans to hire more entry-level people, but their work is changing because of AI."
+  ],
+  "s": [
+   "fyc"
+  ]
+ },
+ "people": [
+  {
+   "ini": "JS",
+   "name": "Julie Sweet",
+   "role": "Chair & CEO (global)",
+   "since": "",
+   "note": "Has pushed the company towards AI.",
+   "s": [
+    "fyb",
+    "wiki"
+   ]
+  },
+  {
+   "ini": "PP",
+   "name": "Pradeep Prabhala",
+   "role": "Lead, India Market Unit",
+   "since": "since 1 Sep 2026",
+   "note": "Former McKinsey partner; began his career at Hindustan Unilever.",
+   "s": [
+    "ind",
+    "ind2"
+   ]
+  },
+  {
+   "ini": "AV",
+   "name": "Ajay Vij",
+   "role": "Country Managing Director, India",
+   "since": "since 2023",
+   "note": "Looks after corporate services and sustainability in India.",
+   "s": [
+    "vij"
+   ]
+  }
+ ],
+ "people_changes": [
+  {
+   "t": "Pradeep Prabhala replaced Sandeep Dutta as India Market Unit lead in September 2026.",
+   "s": [
+    "ind",
+    "vij"
+   ]
+  }
+ ],
+ "numbers": {
+  "fy": "Fiscal year 2026 (year to 31 Aug 2026, global)",
+  "rows": [
+   {
+    "k": "Revenue FY26",
+    "v": "$74.2 bn (+6%)",
+    "term": "Revenue",
+    "s": [
+     "fy",
+     "fyb"
+    ]
+   },
+   {
+    "k": "New bookings FY26",
+    "v": "$84.5 bn",
+    "term": "Bookings",
+    "s": [
+     "fy"
+    ]
+   },
+   {
+    "k": "Revenue Q1 FY27",
+    "v": "$19.44 bn (+4%)",
+    "term": "Revenue",
+    "s": [
+     "q1",
+     "q1b"
+    ]
+   },
+   {
+    "k": "Operating margin Q1 FY27",
+    "v": "17.2%",
+    "term": "Operating margin",
+    "s": [
+     "q1"
+    ]
+   }
+  ],
+  "latest": {
+   "label": "Latest quarter: Q1 FY27 (Sep–Nov 2026, global)",
+   "points": [
+    {
+     "t": "Revenue rose 4% to $19.44 billion.",
+     "s": [
+      "q1",
+      "q1b"
+     ],
+     "term": "Revenue"
+    },
+    {
+     "t": "Earnings per share rose 15% to $4.06.",
+     "s": [
+      "q1",
+      "q1b"
+     ],
+     "term": "Net profit"
+    },
+    {
+     "t": "The company expects 3–6% growth for FY27 in local currency.",
+     "s": [
+      "q1"
+     ],
+     "term": "Guidance"
+    }
+   ]
+  },
+  "say": "Accenture's revenue grew 4% to $19.4 billion last quarter, and it has nearly 1.1 lakh people working in AI and data."
+ },
+ "rivals": {
+  "metric": "Main competitors",
+  "names": [
+   "Deloitte",
+   "TCS",
+   "Infosys",
+   "IBM Consulting",
+   "Capgemini"
+  ],
+  "note": "Deloitte, PwC, EY and KPMG in consulting; Indian IT firms in technology services."
+ },
+ "network": {
+  "rows": [
+   {
+    "k": "Employees worldwide",
+    "v": "8.15 lakh"
+   },
+   {
+    "k": "India business lead",
+    "v": "Pradeep Prabhala"
+   },
+   {
+    "k": "Head office",
+    "v": "Dublin"
+   }
+  ],
+  "local": "India offices include Gurugram and Noida, which are close to Punjab. Accenture does not publish its India headcount in results, so we do not quote one.",
+  "s": [
+   "q1",
+   "ind"
+  ]
+ },
+ "employer": null,
+ "csr": {
+  "t": "We have not yet confirmed this company's CSR projects with two trusted sources, so we have left them out. Read the CSR section of its latest annual report before your interview.",
+  "s": []
+ },
+ "swot": {
+  "s": [
+   {
+    "t": "Works from strategy to daily operations",
+    "s": [
+     "fy"
+    ]
+   },
+   {
+    "t": "Nearly 1.1 lakh AI and data specialists",
+    "s": [
+     "ai"
+    ]
+   }
+  ],
+  "w": [
+   {
+    "t": "Growth guidance is moderate at 3–6%",
+    "s": [
+     "q1"
+    ]
+   },
+   {
+    "t": "Growth slowed to 4% in Q1 FY27 from 6% in FY26",
+    "s": [
+     "q1",
+     "fy"
+    ]
+   }
+  ],
+  "o": [
+   {
+    "t": "AI projects for large clients",
+    "s": [
+     "fyc"
+    ]
+   },
+   {
+    "t": "Growth in India as a market",
+    "s": [
+     "ind",
+     "ind2"
+    ]
+   }
+  ],
+  "t": [
+   {
+    "t": "AI may reduce billable hours",
+    "s": [
+     "fyc"
+    ]
+   },
+   {
+    "t": "Indian IT firms and the Big Four",
+    "s": [
+     "fyc"
+    ]
+   }
+  ]
+ },
+ "bcg": null,
+ "bcg_note": "A BCG matrix needs share and growth for each service line from one official source, so we don't plot one. In interviews, compare AI work, cloud, consulting and older maintenance work.",
+ "frameworks": {
+  "porter": [
+   {
+    "k": "Rivalry",
+    "v": "Very high. Indian and global IT firms bid for the same contracts."
+   },
+   {
+    "k": "New entrants",
+    "v": "Medium. Starting is easy, but winning large global clients is hard."
+   },
+   {
+    "k": "Substitutes",
+    "v": "Rising. Clients' own centres in India and AI tools."
+   },
+   {
+    "k": "Buyer power",
+    "v": "High. Big clients negotiate hard on price."
+   },
+   {
+    "k": "Supplier power",
+    "v": "Medium. Skilled people and cloud partners matter most."
+   }
+  ],
+  "pestle": [
+   {
+    "k": "Political",
+    "v": "US visa and trade rules."
+   },
+   {
+    "k": "Economic",
+    "v": "Client budgets fall when the US or Europe slows."
+   },
+   {
+    "k": "Social",
+    "v": "Demand for new skills and flexible work."
+   },
+   {
+    "k": "Technological",
+    "v": "Generative AI, cloud and cyber security."
+   },
+   {
+    "k": "Legal",
+    "v": "Data privacy, contracts and AI rules."
+   },
+   {
+    "k": "Environmental",
+    "v": "Green data centres and net-zero targets."
+   }
+  ],
+  "fourp": [
+   {
+    "k": "Product",
+    "v": "Software services, cloud, AI, consulting, engineering and platforms."
+   },
+   {
+    "k": "Price",
+    "v": "Per person, fixed price or outcome-based."
+   },
+   {
+    "k": "Place",
+    "v": "Delivery centres in India and offices near clients."
+   },
+   {
+    "k": "Promotion",
+    "v": "Client events, analyst ratings and case studies."
+   }
+  ],
+  "ansoff": [
+   {
+    "k": "Market penetration",
+    "v": "More work from current clients."
+   },
+   {
+    "k": "Market development",
+    "v": "New countries and mid-size clients."
+   },
+   {
+    "k": "Product development",
+    "v": "AI services and platforms."
+   },
+   {
+    "k": "Diversification",
+    "v": "Data centres, chips or software products."
+   }
+  ],
+  "note": "Framework views are analysis built from the verified facts on this page, not company statements."
+ },
+ "glossary": {
+  "Revenue": "Total money earned from the business in a period, before costs.",
+  "Net profit": "What is left after all costs and taxes. The company's final earnings.",
+  "Consolidated": "Figures for the company together with its subsidiaries. 'Standalone' means the parent company alone.",
+  "EBITDA margin": "Operating profit before interest, tax and depreciation, as a % of sales. Shows how efficiently the core business runs.",
+  "Market share": "A company's sales as a % of the total sales of its industry.",
+  "Dividend": "Part of the profit paid to shareholders, per share.",
+  "Exceptional items": "One-time gains or costs, like selling a business. Remove them to see how the normal business is doing.",
+  "Attrition": "The % of employees who leave in a year. Also called employee turnover.",
+  "Volume growth": "Growth in the number of units sold, not just higher prices. The best sign of real demand.",
+  "Input costs": "What the company pays for raw materials, packing and fuel. When these rise faster than prices, margins fall.",
+  "Demerger": "Separating one business into a new, independent company.",
+  "BRSR": "Business Responsibility and Sustainability Report: an official yearly report on people, environment and governance that big listed companies must publish.",
+  "TCV": "Total Contract Value: the full value of deals signed in a period. It shows future work.",
+  "Constant currency": "Growth after removing the effect of exchange rates. It shows the real growth.",
+  "Operating margin": "Operating profit as a % of revenue. In IT, mainly decided by salaries, utilisation and pricing.",
+  "Utilisation": "The % of employees working on client projects at a time.",
+  "Bench": "Employees who are waiting for a project.",
+  "Guidance": "The company's own estimate of its growth for the coming quarter or year.",
+  "Headcount": "The total number of employees.",
+  "BFSI": "Banking, Financial Services and Insurance, the biggest client group for Indian IT.",
+  "GCC": "Global Capability Centre: an office a foreign company opens in India to do its own technology and business work.",
+  "Offshoring": "Doing a client's work from another country, such as India, at a lower cost.",
+  "Generative AI": "AI that creates text, code or images. It speeds up work and changes how IT projects are priced.",
+  "Buyback": "When a company buys its own shares from shareholders, returning cash to them.",
+  "Bookings": "New contracts signed by clients in a period.",
+  "Big Four": "The four largest professional-services networks: Deloitte, PwC, EY and KPMG.",
+  "Managed services": "Running a part of a client's work every day for a fee, such as IT, finance or HR operations.",
+  "Local currency": "Growth after removing the effect of exchange rates.",
+  "Member firm": "A separate firm in each country that works under the same global brand.",
+  "Case interview": "An interview where you solve a business problem aloud, step by step.",
+  "Fiscal year": "A company's 12-month accounting year. It may not start in April."
+ },
+ "roles": {
+  "Finance": {
+   "measured": [
+    "Project margin",
+    "Billing on time",
+    "Forecast accuracy"
+   ],
+   "skills": [
+    "Excel",
+    "Revenue and margin analysis",
+    "Foreign-exchange basics"
+   ],
+   "tip": "Know revenue, margin and why constant-currency growth matters.",
+   "kv": [
+    {
+     "k": "Revenue Q1 FY27",
+     "v": "$19.44 bn",
+     "term": "Revenue"
+    },
+    {
+     "k": "New bookings Q1 FY27",
+     "v": "$21.45 bn",
+     "term": "Bookings"
+    },
+    {
+     "k": "Operating margin",
+     "v": "17.2%",
+     "term": "Operating margin"
+    },
+    {
+     "k": "FY27 growth guidance",
+     "v": "3–6%",
+     "term": "Guidance"
+    }
+   ]
+  },
+  "Marketing": {
+   "measured": [
+    "Qualified leads",
+    "Win support",
+    "Brand visibility"
+   ],
+   "skills": [
+    "B2B marketing",
+    "Content writing",
+    "Research"
+   ],
+   "tip": "Learn how business-to-business marketing differs from selling to consumers.",
+   "kv": [
+    {
+     "k": "Revenue Q1 FY27",
+     "v": "$19.44 bn",
+     "term": "Revenue"
+    },
+    {
+     "k": "New bookings Q1 FY27",
+     "v": "$21.45 bn",
+     "term": "Bookings"
+    },
+    {
+     "k": "Operating margin",
+     "v": "17.2%",
+     "term": "Operating margin"
+    },
+    {
+     "k": "FY27 growth guidance",
+     "v": "3–6%",
+     "term": "Guidance"
+    }
+   ]
+  },
+  "HR": {
+   "measured": [
+    "Time to hire",
+    "Attrition",
+    "Training completion"
+   ],
+   "skills": [
+    "Talent acquisition",
+    "HR analytics",
+    "Learning platforms"
+   ],
+   "tip": "Know headcount and attrition, and talk about re-skilling people for AI.",
+   "kv": [
+    {
+     "k": "Revenue Q1 FY27",
+     "v": "$19.44 bn",
+     "term": "Revenue"
+    },
+    {
+     "k": "Leader",
+     "v": "Julie Sweet"
+    },
+    {
+     "k": "HQ",
+     "v": "Dublin"
+    },
+    {
+     "k": "Sector",
+     "v": "Consulting"
+    }
+   ]
+  },
+  "Sales": {
+   "measured": [
+    "Deals won",
+    "Revenue per account",
+    "Pipeline"
+   ],
+   "skills": [
+    "Proposal writing",
+    "Presentation",
+    "Negotiation"
+   ],
+   "tip": "Non-tech graduates often start in pre-sales, inside sales or bid support. Know what an RFP is.",
+   "kv": [
+    {
+     "k": "Revenue Q1 FY27",
+     "v": "$19.44 bn",
+     "term": "Revenue"
+    },
+    {
+     "k": "Leader",
+     "v": "Julie Sweet"
+    },
+    {
+     "k": "HQ",
+     "v": "Dublin"
+    },
+    {
+     "k": "Sector",
+     "v": "Consulting"
+    }
+   ]
+  },
+  "Operations": {
+   "measured": [
+    "Service-level targets",
+    "Process accuracy",
+    "Automation savings"
+   ],
+   "skills": [
+    "Process mapping",
+    "Excel or Power BI",
+    "Project coordination"
+   ],
+   "tip": "Business-process, PMO and analyst roles suit Management Students. Give one process you improved.",
+   "kv": [
+    {
+     "k": "Revenue Q1 FY27",
+     "v": "$19.44 bn",
+     "term": "Revenue"
+    },
+    {
+     "k": "Leader",
+     "v": "Julie Sweet"
+    },
+    {
+     "k": "HQ",
+     "v": "Dublin"
+    },
+    {
+     "k": "Sector",
+     "v": "Consulting"
+    }
+   ]
+  },
+  "Other": {
+   "measured": [
+    "Depends on the role"
+   ],
+   "skills": [
+    "Business basics",
+    "Communication",
+    "Excel"
+   ],
+   "tip": "Pick a role above to see role-specific preparation.",
+   "kv": [
+    {
+     "k": "Revenue Q1 FY27",
+     "v": "$19.44 bn",
+     "term": "Revenue"
+    },
+    {
+     "k": "Leader",
+     "v": "Julie Sweet"
+    },
+    {
+     "k": "HQ",
+     "v": "Dublin"
+    },
+    {
+     "k": "Sector",
+     "v": "Consulting"
+    }
+   ]
+  }
+ },
+ "interview": {
+  "steps_label": "Commonly reported by students for campus hiring. Not published officially, so confirm with your placement cell.",
+  "steps": [
+   {
+    "t": "Online test",
+    "d": "Aptitude, reasoning and English"
+   },
+   {
+    "t": "Group discussion",
+    "d": "For some roles, such as management trainee"
+   },
+   {
+    "t": "Personal interview",
+    "d": "Role knowledge, the company and HR questions"
+   }
+  ],
+  "questions": {
+   "Finance": [
+    {
+     "q": "What is the difference between bookings and revenue?",
+     "a": "Bookings are new contracts signed. Revenue is money earned for work done. High bookings suggest future revenue."
+    },
+    {
+     "q": "Accenture's FY26 ended in August. How does it affect comparison?",
+     "a": "Its year runs September to August, while Indian firms use April to March. Compare the right months."
+    }
+   ],
+   "Marketing": [
+    {
+     "q": "How would you market a consulting service?",
+     "a": "Share useful research, show proof from real client results and build trust through events and personal contact."
+    },
+    {
+     "q": "Suggest one idea to sell AI services to an Indian mid-size company.",
+     "a": "Offer a fixed-price six-week pilot on one problem, such as customer calls, with a clear result to measure."
+    }
+   ],
+   "HR": [
+    {
+     "q": "Why do consulting firms have high attrition and how would you reduce it?",
+     "a": "Long hours and many outside offers. Balance workloads, give early learning, honest feedback and clear promotion rules."
+    }
+   ],
+   "Sales": [
+    {
+     "q": "How do consulting firms win clients?",
+     "a": "Relationships, a strong point of view, proof from past work and a clear proposal that shows value for money."
+    }
+   ],
+   "Operations": [
+    {
+     "q": "A client's order processing takes 10 days. How will you find the problem?",
+     "a": "Map the steps, measure waiting time at each, find the biggest delay, test a fix and track the new time."
+    }
+   ],
+   "Other": [
+    {
+     "q": "How would you estimate the number of tea stalls in your city?",
+     "a": "Start with population, split by area, assume one stall for a number of people, add offices and stations, then check if the total feels right."
+    }
+   ],
+   "common": [
+    {
+     "q": "Who leads Accenture?",
+     "a": "Julie Sweet is Chair & CEO (global); Pradeep Prabhala is Lead, India Market Unit; Ajay Vij is Country Managing Director, India."
+    },
+    {
+     "q": "What recent news caught your attention?",
+     "a": "For example: Revenue rose 4% to $19.44 billion."
+    },
+    {
+     "q": "Why Accenture?",
+     "a": "Use the 'Why us?' draft and add your own reason."
+    }
+   ]
+  },
+  "why_us": "Accenture lets a fresher see how strategy, technology and daily operations connect across industries. With nearly 1.1 lakh AI and data people and a renewed focus on India, there is much to learn. I bring structure, curiosity and teamwork to [your role].",
+  "ask": [
+   "How is AI changing what new joiners do in their first year?",
+   "How is AI changing entry-level roles in your teams?",
+   "What does success look like for a new joiner in the first six months?"
+  ],
+  "gd": [
+   {
+    "t": "Will AI reduce IT jobs in India?",
+    "for": "Routine coding, testing and support can be automated.",
+    "against": "New work in AI, data, security and consulting will need trained people."
+   },
+   {
+    "t": "Work from office or hybrid work?",
+    "for": "Office helps freshers learn faster and build teams.",
+    "against": "Hybrid saves travel time and widens hiring to small towns."
+   }
+  ],
+  "avoid": [
+   "Don't call Accenture an Indian or a Big Four company; it is based in Dublin.",
+   "Don't quote an India employee number unless you have an official source.",
+   "Don't mix its fiscal year (September to August) with India's."
+  ],
+  "night": [
+   "Chair & CEO (global): Julie Sweet",
+   "HQ: Dublin · NYSE: ACN",
+   "Revenue Q1 FY27: $19.44 bn (Sep–Nov 2026 · +4%)",
+   "New bookings Q1 FY27: $21.45 bn (+2%)",
+   "Operating margin: 17.2% (Q1 FY27)",
+   "Rivals: Deloitte, TCS, Infosys, IBM Consulting",
+   "Read 2 headlines from the live news",
+   "Practise 'Why us?' in under 60 seconds",
+   "Keep 2 questions ready to ask them",
+   "Know your role's 3 key terms"
+  ]
+ },
+ "quiz": [
+  {
+   "q": "Who is the global Chair & CEO?",
+   "o": [
+    "Pradeep Prabhala",
+    "Julie Sweet",
+    "Joe Ucuzoglu"
+   ],
+   "a": 1
+  },
+  {
+   "q": "Accenture's head office is in:",
+   "o": [
+    "New York",
+    "Bengaluru",
+    "Dublin"
+   ],
+   "a": 2
+  },
+  {
+   "q": "FY26 revenue was about:",
+   "o": [
+    "$74.2 billion",
+    "$7.4 billion",
+    "$742 billion"
+   ],
+   "a": 0
+  },
+  {
+   "q": "Its fiscal year ends in:",
+   "o": [
+    "March",
+    "August",
+    "December"
+   ],
+   "a": 1
+  },
+  {
+   "q": "What are managed services?",
+   "o": [
+    "Selling computers",
+    "Hiring drivers",
+    "Running a client's work every day for a fee"
+   ],
+   "a": 2
+  }
+ ],
+ "checked": "25 Dec 2026"
+}
