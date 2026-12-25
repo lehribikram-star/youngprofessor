@@ -957,6 +957,34 @@ body.menu-open{overflow:hidden}
   .mail{font-size:22px!important;word-break:break-all}
   .btn{padding:13px 22px;font-size:14.5px}
 }
+/* My book (25 Dec 2026): cover + buy links only, never any inside pages */
+.bk{scroll-margin-top:24px;padding-block:96px;background:radial-gradient(620px 420px at 22% 50%,rgba(227,22,30,.13),transparent 70%),var(--bg2);border-block:1px solid var(--line)}
+.bk .wrap{display:grid;grid-template-columns:minmax(0,340px) minmax(0,1fr);gap:clamp(40px,7vw,96px);align-items:center}
+.bk-cover{display:block;border-radius:3px 8px 8px 3px;overflow:hidden;box-shadow:0 34px 60px -22px rgba(0,0,0,.85),0 0 0 1px rgba(255,255,255,.07);transition:transform .5s var(--ease)}
+.bk-cover:hover{transform:translateY(-6px)}
+.bk-cover img{width:100%;height:auto}
+.bk h2{margin-bottom:14px}
+.bk-sub{font-family:var(--serif);font-style:italic;font-size:clamp(20px,2.2vw,25px);line-height:1.4;margin:0 0 10px;color:var(--ink)}
+.bk-by{color:var(--muted);margin:0 0 26px}
+.bk-k{font-weight:700;font-size:15px;margin:0 0 12px}
+.bk-hook{font-family:var(--serif);font-size:clamp(21px,2.3vw,27px);line-height:1.3;margin:0 0 8px}
+.bk-pitch{color:var(--muted);max-width:54ch;margin:0 0 28px}
+.bk-stores{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px;max-width:620px}
+.bk-st{display:flex;flex-direction:column;border-radius:14px;overflow:hidden;background:#fff;color:#1C1412;text-decoration:none;transition:transform .3s var(--ease),box-shadow .3s var(--ease)}
+.bk-lg{flex:1;display:flex;align-items:center;justify-content:center;gap:10px;min-height:84px;padding:0 16px}
+.bk-lg img{width:auto;height:auto;max-width:100%}
+.amz .bk-lg img{height:36px;margin-top:8px}.fk .bk-lg img{height:50px}.np .bk-lg img{height:46px}
+.np .bk-lg b{font-size:16px;line-height:1.15}
+.bk-go{display:block;font-weight:700;font-size:15px;white-space:nowrap}
+.bk-go i{font-style:normal;display:inline-block;transition:transform .3s var(--ease)}
+.bk-st .bk-go{background:var(--red);color:#fff;text-align:center;padding:11px 10px}
+.bk-st:hover,.bk-st:focus-visible{transform:translateY(-4px);box-shadow:0 18px 34px -14px var(--redglow)}
+.bk-st:hover .bk-go i,.bk-eb:hover .bk-go i{transform:translateX(5px)}
+.bk-eb{display:flex;align-items:center;justify-content:space-between;gap:20px;max-width:620px;margin-top:14px;padding:16px 20px;border:1px solid var(--line2);border-radius:14px;text-decoration:none;color:var(--muted);font-size:15px;line-height:1.45;transition:border-color .3s}
+.bk-eb b{display:block;color:var(--ink)}.bk-eb .bk-go{color:var(--red2)}
+.bk-eb:hover{border-color:var(--red)}
+@media(max-width:1120px){.menu{gap:0}.menu a{padding:8px 6px;font-size:13px}.menu a.sz-pill{padding:8px 12px}}
+@media(max-width:760px){.bk{padding-block:64px}.bk .wrap{grid-template-columns:1fr;gap:36px}.bk-cover{width:min(250px,70vw);margin-inline:auto}.bk-stores{grid-template-columns:1fr;gap:12px}.bk-st{flex-direction:row;align-items:stretch}.bk-lg{min-height:72px;justify-content:flex-start;padding:0 18px}.bk-st .bk-go{display:flex;align-items:center;gap:7px;padding:0 18px}.bk-eb{flex-direction:column;align-items:flex-start;gap:8px}}
 </style>
 </head>
 <body>
@@ -997,6 +1025,7 @@ if(d.readyState==='loading')d.addEventListener('DOMContentLoaded',start);else st
     <a class="logo" href="#top" aria-label="youngprofessor.in home"><img class="lmark" src="logo-mark.webp" alt="" width="40" height="40"><span>young<em>professor</em>.in</span></a>
     <ul class="menu">
       <li><a href="#about">About</a></li>
+      <li><a href="#book">My Book</a></li>
       <li><a href="#expertise">Specialisations</a></li>
       <li><a href="#journey">Journey</a></li>
       <li><a href="#research">Research</a></li>
@@ -1016,6 +1045,7 @@ if(d.readyState==='loading')d.addEventListener('DOMContentLoaded',start);else st
     <a href="placement.html"><b>📄 Placement Prep</b><span>LinkedIn, CV, interviews, offers</span></a>
   </div>
   <nav class="dz-links" aria-label="Sections">
+    <a href="#book">My Book</a>
     <a href="#about">About</a>
     <a href="#expertise">Specialisations</a>
     <a href="#journey">Journey</a>
@@ -1068,6 +1098,26 @@ if(d.readyState==='loading')d.addEventListener('DOMContentLoaded',start);else st
 </div>
 
 <main>
+<section class="bk" id="book" aria-labelledby="bk-t">
+  <div class="wrap">
+    <a class="bk-cover rv" href="https://amzn.in/d/02ydqUqM" target="_blank" rel="noopener" aria-label="Buy Choose Your Side, Darling on Amazon"><picture><source srcset="book-cover.webp" type="image/webp"><img src="book-cover.jpg" alt="Front cover of Choose Your Side, Darling by Dr. Bikram Paul" width="800" height="1136" loading="lazy"></picture></a>
+    <div class="rv d2">
+      <p class="label">My first book</p>
+      <h2 id="bk-t">Choose Your Side, <em>Darling</em></h2>
+      <p class="bk-sub">A short story about choosing between the heart and the mind.</p>
+      <p class="bk-by">By Dr. Bikram Paul</p>
+      <p class="bk-hook">For everyone who was ever called “too much.”</p>
+      <p class="bk-pitch">Ten short scenes. One sitting. You will finish it in an evening, and I hope it stays with you much longer.</p>
+      <p class="bk-k">Get your copy. Tap a store to buy:</p>
+      <div class="bk-stores">
+        <a class="bk-st amz" href="https://amzn.in/d/02ydqUqM" target="_blank" rel="noopener" aria-label="Buy the paperback on Amazon"><span class="bk-lg"><img src="store-amazon.webp" alt="" width="420" height="127"></span><span class="bk-go">Buy now <i aria-hidden="true">→</i></span></a>
+        <a class="bk-st fk" href="https://dl.flipkart.com/s/cwhQCZNNNN" target="_blank" rel="noopener" aria-label="Buy the paperback on Flipkart"><span class="bk-lg"><img src="store-flipkart.webp" alt="" width="205" height="70"></span><span class="bk-go">Buy now <i aria-hidden="true">→</i></span></a>
+        <a class="bk-st np" href="https://notionpress.com/in/read/choose-your-side-darling" target="_blank" rel="noopener" aria-label="Buy the paperback on Notion Press"><span class="bk-lg"><img src="store-notionpress.webp" alt="" width="160" height="160"><b>Notion Press</b></span><span class="bk-go">Buy now <i aria-hidden="true">→</i></span></a>
+      </div>
+      <a class="bk-eb" href="https://payhip.com/b/D1ICU" target="_blank" rel="noopener"><span><b>Want to start reading today?</b>Get the e-book and download it right away.</span><span class="bk-go">Buy the e-book <i aria-hidden="true">→</i></span></a>
+    </div>
+  </div>
+</section>
 <section class="sec" id="about">
   <div class="wrap">
     <div class="stats rv">
