@@ -387,6 +387,36 @@ a.room:not(.sug) .rtop>p{font-family:var(--serif);font-style:italic;font-size:18
   </div>
 </section>
 <div id="zoneTools"></div>
+<!-- NEXT PROFESSOR (UGC NET premium): hidden from students until launch.
+     To see it yourself: open student.html?preview=next
+     To open it for everyone: delete the word hidden in the next line. -->
+<section class="npd" id="nextprof" aria-labelledby="npdT" hidden>
+<style>
+.npd{background:#0B0706;border-block:1px solid #F4B93A55;padding:64px 0;color:#F6EFE8}
+.npd .wrap{display:grid;grid-template-columns:1.05fr 1fr;gap:28px 64px;align-items:center}
+.npd h2{font:400 clamp(44px,7vw,84px)/.95 "DM Serif Display",Georgia,serif;margin:0;color:#fff}.npd h2 span{display:block}.npd h2 b{font-weight:400;color:#F4B93A}.npd h2 i{font-style:normal;opacity:.4}
+.npd .tg{font:400 clamp(20px,2.4vw,28px)/1.25 "DM Serif Display",Georgia,serif;margin:16px 0 22px}
+.npd ul{list-style:none;margin:0;padding:0}.npd li{padding:16px 0;border-top:1px solid #ffffff24;line-height:1.5}.npd li:last-child{border-bottom:1px solid #ffffff24}.npd li b{display:block;font:400 24px/1.2 "DM Serif Display",Georgia,serif;color:#F4B93A}
+.npd .go{display:inline-flex;align-items:center;min-height:52px;padding:0 26px;border-radius:12px;background:#F4B93A;color:#15110E;font-weight:800;text-decoration:none}.npd .go:hover{background:#ffcb57}
+.npd .fr{display:block;margin-top:12px;font-size:15px;color:#CDBFB3}.npd .own{grid-column:1/-1;margin:0;padding:10px 14px;border:1px dashed #F4B93A;border-radius:10px;color:#F4B93A;font-weight:700}
+@media(max-width:800px){.npd{padding:48px 0}.npd .wrap{grid-template-columns:1fr}}
+</style>
+  <div class="wrap">
+    <p class="own" id="npdOwn" hidden>Preview for you only. Students cannot see this part of the page.</p>
+    <div>
+      <h2 id="npdT" aria-label="Next Professor"><span aria-hidden="true"><b>NE</b><i>X</i><b>T</b></span><span aria-hidden="true">Professor</span></h2>
+      <p class="tg">Student today. Professor NEXT.</p>
+      <a class="go" href="https://next-professor.youngprofessor-in.workers.dev/">Open Next Professor</a>
+      <small class="fr">UGC NET Paper 2, Management. Chapter 1 of every subject is free.</small>
+    </div>
+    <ul>
+      <li><b>Read</b>Eleven books on screen. Highlight, write notes, fold a page and keep your ribbon.</li>
+      <li><b>Practise</b>Questions for every subject and chapter, with the reason after each answer.</li>
+      <li><b>Mock test</b>The full Paper 2 on screen with a clock, a question palette and your score at the end.</li>
+    </ul>
+  </div>
+<script>if(/[?&]preview=next\b/.test(location.search)){document.getElementById('nextprof').hidden=false;document.getElementById('npdOwn').hidden=false;addEventListener('load',function(){setTimeout(function(){document.getElementById('nextprof').scrollIntoView()},1500)})}</script>
+</section>
 
 <main>
 <section class="sec" id="lessons" hidden>
